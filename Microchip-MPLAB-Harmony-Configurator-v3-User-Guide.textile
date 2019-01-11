@@ -1,13 +1,13 @@
-h1. Introduction
+h1. Preambule
 
 This document describes how to install, configure, and use the MPLAB® Harmony Configurator (MHC) software tool before developing an embedded application designed with PIC® and SAM® microcontrollers.
 
 h1. Recommended Reading
 
-This user's guide provides references to MHC operation only. The following Microchip documents are available and recommended as supplemental reference resources, which are available for download from the Microchip web site: http://www.microchip.com.
+This user's guide provides references to MHC operation only. The following Microchip documents are available and recommended as supplemental reference resources, which are available for download from the Microchip web site: "Microchip Technology":http://www.microchip.com.
 
-•	MPLAB® Harmony Configurator Release Notes
-•	MPLAB® X IDE User’s Guide
+* MPLAB® Harmony Configurator Release Notes
+* MPLAB® X IDE User’s Guide
 
 
 Table of Contents
