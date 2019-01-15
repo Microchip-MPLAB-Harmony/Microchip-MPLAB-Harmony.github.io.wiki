@@ -146,7 +146,7 @@ h2. Configuration Settings
 Follow these steps for configuration settings:
 
 # In the right pane, under Configuration Settings enter details for Name, Device Family, Device Filter, and then choose Target Device.
-# Click Finish to launch the MHC.
+# Click __Finish__ to launch the MHC.
   !images/mhc_user_guide/figure_3.10.png(Figure 3-10. Configuration Settings)! 
  
   *Note:* Based on the selected Target Device, the corresponding Board Support Package (BSP) will be selected. The BSP assigns device pins to various board functions and sets up the device's clock tree based on the board's clock source.
@@ -158,10 +158,10 @@ Follow these steps to launch the MHC:
   !images/mhc_user_guide/figure_3.11.png(Figure 3-11. Launch MHC)! 
 # The MPLAB Harmony Launcher window will be displayed. Select default settings and then click Launch.
   !images/mhc_user_guide/figure_3.12.png(Figure 3-12. MHC Harmony Launcher)! 
-# The Configuration Database Setup window will be displayed, which shows the selected and configured Harmony packages. Users can change the device family and CMSIS pack, if needed, and then click Launch to open MHC plug-in.
+# The Configuration Database Setup window will be displayed, which shows the selected and configured Harmony packages. Users can change the device family and CMSIS pack, if needed, and then click *Launch* to open MHC plug-in.
   !images/mhc_user_guide/figure_3.13.png(Figure 3-13. Configuration Database Setup)! 
 # The sample project MHC plugin main window will be displayed.
-  !images/mhc_user_guide/figure_3.13.png(Figure 4-4. MHC Main Window (Sample Project))! 
+  !images/mhc_user_guide/figure_4.4.png(Figure 3-14. MHC Main Window (Sample Project))! 
   
  
 # Operating Areas
@@ -175,40 +175,45 @@ The MHC Graphical User Interface consists of following six major operating areas
 * Console: Displays the MHC operation results
 
 The following figure displays the MHC graphical user interface showing six operating areas.
-Figure 5-1. MHC Operating Areas
- 
+  !images/mhc_user_guide/figure_5.1.png(Figure 5-1. MHC Operating Areas)! 
 
-Note: The components shown under components are based on the Microcontroller selected while creating the project. All operating areas are dockable. Each can be dragged and dropped into another position, even out of the MPLAB® X IDE main window. However, closing the IDE however will close all MHC windows, including the ones moved outside the IDE.
+*Note:* The components shown under components are based on the Microcontroller selected while creating the project. All operating areas are dockable. Each can be dragged and dropped into another position, even out of the MPLAB® X IDE main window. However, closing the IDE however will close all MHC windows, including the ones moved outside the IDE.
 
 h2. Active Components, Project Graph and Configuration Options
-Active Component and Project Graph displays all the instantiated components. By default, the below essential components from the Chip Specific Package (CSP) repo will get auto instantiated. 
+
+Active Component and Project Graph displays all the instantiated components. By default, the below essential components from the Chip Specific Package (CSP) repo will get auto instantiated.
 * System: The CSP System component is used for the device and project specific configurations.
 * CMSIS Pack: The Cortex Microcontroller Software Interface Standard (CMSIS) Pack is a vendor-independent hardware abstraction layer for the Cortex®-M processor series and defines generic tool interfaces.
 * Device Family Pack (DFP): This is the Microchip® Device Family Pack retrieves the device specific information and instantiates the same.
 
 The following figure displays Active Components and Project Graph Area. Along with above mentioned default components, it consists of other active components like BSP, Harmony Core, I2C Driver, TWIHS, USART, SDTIO and FreeRTOS which are activated/instantiated by user. 
 
-Figure 5-2. Active Components and Project Graph Areas
+  !images/mhc_user_guide/figure_5.2.png(Figure 5-2. Active Components and Project Graph Areas)! 
+
  
 The following figure displays the project configuration of selected active “System” component. User can modify/configure activated component by selecting a component under Active component or under Project Graph. This way user can do the configuration of selected component.
 
-Figure 5-3. Configuration Options
+  !images/mhc_user_guide/figure_5.3.png(Figure 5-3. Configuration Options)! 
+
  
 h3.	Remove component
+
 To remove a component available in Active component area, follow these steps:
 # Select it (for example, FreeRTOS) in Active Component Area or in Project Graph Area then click button  . 
 # A pop-up window will display asking whether to deactivate a component. The following figure deactivating the FreeRTOS component. 
-# Click Yes to deactivate the FreeRTOS component.
+# Click __Yes__ to deactivate the FreeRTOS component.
 
-Figure 5-4. Deactivate an active System Component from Project
+  !images/mhc_user_guide/figure_5.4.png(Figure 5-4. Deactivate an active System Component from Project)! 
+
  
-Note: As the “System” component is the main component in CSP, except “System” all other components can be deactivated.
+*Note:* As the “System” component is the main component in CSP, except “System” all other components can be deactivated.
 
 h2.	Available Components
+
 This section displays the available components of the project. Available component list varies based on the Harmony Core repo synchronization and the Microcontroller selected while creating the project. 
 
-To instantiate a component, from the available components, double click on any available component. After the component is instantiated, the instantiated component will be displayed in the Project Graph Area. Refer Section 3.3 “Project Graph” for additional information. The following sections cover available components and description, and for GUI see figure below.
- 
+To instantiate a component, from the available components, double click on any available component. After the component is instantiated, the instantiated component will be displayed in the Project Graph Area. Refer __Section 3.3 "Project Graph"__ for additional information. The following sections cover available components and description, and for GUI see figure below.
+
 # Board Support Packages (BSPs): Includes default or board specific BSP.
 # Harmony Core: Includes Harmony Core Services i.e., Drivers and System Services.
 # Peripheral: Includes available peripherals like USART, TWIHS, TC and so on.
@@ -217,38 +222,40 @@ To instantiate a component, from the available components, double click on any a
 
 Similarly, if users sync USB or TCP/IP repositories then the respective Middleware Software section shall be displayed under the available components section.
 
-Figure 4-5. Available Components Area
-
+  !images/mhc_user_guide/figure_5.5.png(Figure 5-5. Available Components Area)! 
  
 h2. Project Graph
+
 The Project Graph displays all the instantiated component blocks. In Figure 4-6 BSP, USART and STDIO modules from Peripherals (CSP), I2C module from Harmony Core Driver, and FreeRTOS from Third-Party Software components are activated. MHC uses concept of Capability and Dependency for easy instantiation of modules. 
 
 h3. Generic Capability and Dependency
+
 A generic capability has a common name that identifies an interface that can be provided by a component but does not have an implementation of its own.  One or more other components must implement the capability as shown in the following figure.
-Figure 5-6. Project Graph Area
+  !images/mhc_user_guide/figure_5.6.png(Figure 5-6. Project Graph Area)! 
+
  
-* Point 1: Indicates the concept of Generic capabilities and dependency, i.e. FreeRTOS has exposed a generic capability on “RTOS” on which Harmony Core Service has created a generic dependency, up on satisfying these generic dependencies the color will turn to Green. Non-required dependencies are indicated as Yellow and indicate optional functionality that will not inhibit the operation of the component if absent. Required dependencies will display as Red, indicating that an error will likely occur during generation, compilation, or at runtime if the dependency is not satisfied. Similarly, Harmony Core Service has exposed a generic capability “Core Service” on which I2C driver has created a generic dependency. Generic dependencies connect automatically to generic capabilities and no connector line is required to bind the two.
+* *Point 1:* Indicates the concept of Generic capabilities and dependency, i.e. FreeRTOS has exposed a generic capability on “RTOS” on which Harmony Core Service has created a generic dependency, up on satisfying these generic dependencies the color will turn to Green. Non-required dependencies are indicated as Yellow and indicate optional functionality that will not inhibit the operation of the component if absent. Required dependencies will display as Red, indicating that an error will likely occur during generation, compilation, or at runtime if the dependency is not satisfied. Similarly, Harmony Core Service has exposed a generic capability “Core Service” on which I2C driver has created a generic dependency. Generic dependencies connect automatically to generic capabilities and no connector line is required to bind the two.
 
-* Point 2: Indicates how I2C dependency is satisfied by binding with the capability TWIHS0. The left side block is a capability i.e. TWIHS0 and the right-side block is a dependency i.e. “Instance 0” I2C.
+* *Point 2:* Indicates how I2C dependency is satisfied by binding with the capability TWIHS0. The left side block is a capability i.e. TWIHS0 and the right-side block is a dependency i.e. “Instance 0” I2C.
 
-* Point 3: Indicates how a new component can be generated at run-time, that is, by clicking button   creates a new generator database component.  A generator database component can create unique instances of itself as needed.  This is for things like components like bit-bang drivers that are defined in software, and thus can be added several times to a project if desired. Similarly, by clicking button deletes a component instantly.
+* *Point 3:* Indicates how a new component can be generated at run-time, that is, by clicking button   creates a new generator database component.  A generator database component can create unique instances of itself as needed.  This is for things like components like bit-bang drivers that are defined in software, and thus can be added several times to a project if desired. Similarly, by clicking button deletes a component instantly.
 
-* Point 4: Indicates the available capability of I2C driver. As mention above a non-required dependency is indicated as Yellow and indicates optional functionality that will not inhibit the operation of the component if absent. 
+* *Point 4:* Indicates the available capability of I2C driver. As mention above a non-required dependency is indicated as Yellow and indicates optional functionality that will not inhibit the operation of the component if absent. 
 
-* Point 5: Options to create, disband, add selected, view selected and configure group or container respectively. This is explained in detail in Section 5.3.2 Project Group Creation.
+* *Point 5:* Options to create, disband, add selected, view selected and configure group or container respectively. This is explained in detail in Section 5.3.2 Project Group Creation.
 
 The following figure illustrates the unsatisfied direct dependency for I2C driver. User can see the list of satisfiers for a direct dependency by right-clicking on Red color diamond button.
 
 Click button  to adjust the “Canvas Size” and button   for “Toggle Minimap”. 
-Figure 5-7. Project Graph Area: Component Generator and Satisfying a Direct Dependency
- 
+  !images/mhc_user_guide/figure_5.7.png(Figure 5-7. Project Graph Area: Component Generator and Satisfying a Direct Dependency)!
 
 h3. Multi-Dependency and Multi-Capability
-A component can have more than one dependency and capability respectively. The following figure illustrates the multi dependency and multi-capability feature of Harmony and shown with square block unlike a diamond block in single dependency. For example, in the below figure File System component is dependent on SD Card (SPI), SDHC and MEMORY components respectively whereas each of these exposes a DRV_MEDIA capability.
-Figure 5-8. Multi-Dependency and Multi-Capability feature.
 
+A component can have more than one dependency and capability respectively. The following figure illustrates the multi dependency and multi-capability feature of Harmony and shown with square block unlike a diamond block in single dependency. For example, in the below figure File System component is dependent on SD Card (SPI), SDHC and MEMORY components respectively whereas each of these exposes a DRV_MEDIA capability.
+  !images/mhc_user_guide/figure_5.8.png(Figure 5-8. Multi-Dependency and Multi-Capability feature)!
  
-h3. Container or Group Creation 
+h3. Container or Group Creation
+
 The following are different group options. The Root is the default group. See the below image.
 * Create Group or click: Creates a group. If user selects any component and clicks  ,then a pop-up is shown asking to automatically add selected components to the new group.
 * Disband Group or click: Deletes a selected group. User can delete one group at a time. If user selects any component and clicks  ,then a pop-up is shown asking to delete selected group.
@@ -256,12 +263,16 @@ The following are different group options. The Root is the default group. See th
 * View selected Group/Container or click: Select a group and click or double click a group to view the components grouped together in a container.
 * Configure Group Node or click: Select a group then click to display the connections of the components if any. On clicking   a pop-up window is displayed showing the tabular list of available nodes, select the nodes to display in the group.
 * Select Next Highest Group or click: Selects the next highest group available. Root is the default group. Select a group and click   or double click a group to view the components grouped together in a container then to select next highest group click   or to select a group under a drop down.
-Figure 5-9. Project Group or Container Options
+
+!images/mhc_user_guide/figure_5.9.png(Figure 5-9. Project Group or Container Options)!
+
  
 Multiple components added to group or container. This helps in simplifying the Project Graph view. The following figure illustrates the grouping of SPI Driver and SPI PLIB components. Similarly, user can create any number of group or container based on the requirement. Say for example separate container for TCP/IP and USB and so on. or based on the application need.
-Figure 5-10. An example of SPI Multi-Slave Group Options
+
+!images/mhc_user_guide/figure_5.10.png(Figure 5-10. An example of SPI Multi-Slave Group Options)!
  
-h2. MHC Plug-ins 
+h2. MHC Plug-ins
+
 MHC plug-in consists of following plug-ins/managers based on the device selection while creating the project. 
 
 * Clock Configuration: Enables to configure Master, Generic, Peripheral and System Clocks
@@ -271,14 +282,15 @@ MHC plug-in consists of following plug-ins/managers based on the device selectio
 * MPU Configuration: Enables to configure different zones of Memory Protection Unit
 
 To open the MHC plug-in, perform this action __MHC → Tools__ then click available plug-ins.
-Figure 5-11. MHC Plugins
+!images/mhc_user_guide/figure_5.11.png(Figure 5-11. MHC Plugins)!
+
 Note: MHC plugins availability will vary depending on the device selection while creating the project.
 
 h3. Clock Configuration
 
 In the MHC, select the Clock Diagram Tab and verify that the clock is configured correctly for the selected target board. The Clock Diagram tab allows for easy setup of the master, system and peripheral clocks. See image below.
 
-Figure 5-12. Clock Configuration 
+!images/mhc_user_guide/figure_5.12.png(Figure 5-11. Clock Configuration)!
 
 h3. Pin Configuration
 
@@ -287,40 +299,50 @@ The following color combinations are associated with the pins in the graphical o
 * Gray: This pin is not usable in the selected configuration, and there is no enabled module which has any functionality on that pin. The grayed-out locks on a white background indicates the pins that are locked out by selected system functions.
 * Blue: This pin is available and can be allocated to a module.
 * Green (with a lock): This pin is allocated and selected for a module. The name displayed against the pin is either the name of the pin in the module’s context or a custom name entered.
-Pin Diagram
+
+*Pin Diagram*
 It is the pictorial representation of the available, assigned and not available pins of the Microcontroller. See image below.
-Figure 5-13. Pin Diagram
+
+!images/mhc_user_guide/figure_5.13.png(Figure 5-13. Pin Diagram)!
+
  
-Pin Table
+*Pin Table*
 The pin table provides the Pin Manager Grid View. Using Pin Table users can perform these actions:
 * The device package can be selected from the drop-down list.
 * The package can be selected from the upper left side of the Pin Manager Table View.
 The Package drop-down list shows the LQFP144 package is selected and the selected package details are displayed in the Package View. The pin numbers in the Table View provides the pin numbers for the selected package. The three leftmost columns in the Table View indicate the module’s name, functionality name, and the direction.
 
-Figure 5-14. Pin Table 
-Pin Settings
+!images/mhc_user_guide/figure_5.14.png(Figure 5-14. Pin Table)!
+
+*Pin Settings*
 Pin settings enables the user to configure the pins. Users can provide custom name for pin, change the pin function, direction, latch and other properties, see image below.
-Figure 5-15. Pin Settings
+
+!images/mhc_user_guide/figure_5.15.png(Figure 5-15. Pin Settings)!
+
  
 h3. NVIC Configuration
 
 NVIC Manager allows users to enable or disable interrupts, change priority, and change names of interrupt handlers, see image below.
-Figure 4-16. NVIC Configuration
+
+!images/mhc_user_guide/figure_5.16.png(Figure 5-16. NVIC Configuration)!
 
 h3. DMA Configuration
 
 Users can add a channel and perform the channel settings, such as setting up source and destination address mode, interface identifier, data width, chunk size, and memory burst size. See image below.
-Figure 5-17. DMA Configuration
- 
+
+!images/mhc_user_guide/figure_5.17.png(Figure 5-17. DMA Configuration)!
+
 h3. MPU Configuration
 
 Users can configure MPU regions for memory spaces, such as ITCM, DTCM, Flash, SRAM, Peripherals, EBI, QSPI, USBHS and System. Users can also set the different attributes for these memory spaces. See image below:
-Figure 5-18. MPU Configuration
- 
+
+!images/mhc_user_guide/figure_5.18.png(Figure 5-18. MPU Configuration)!
+
 h3. Console
 The Console tab displays the MHC operation results.  See below image.
-Figure 5-19. Console Logs
- 
+
+!images/mhc_user_guide/figure_5.19.png(Figure 5-19. Console Logs)!
+
 h1. Generating Code
 
 The previous sections of this document cover installing MHC and operating areas. The following sections cover basic MHC operations and code generation process, which helps users to setup and configure MHC according to their needs.
@@ -331,26 +353,29 @@ After opening the MHC, the peripheral and library modules can be added to the pr
 # In the Available Components Area, select the peripheral or library module which needs to be configured by clicking on the module’s name. See below image.
 # Configure the peripheral as required for the application in the Configuration Options Area.
 # Configure the pins in the Pin Manager depending on the application requirements.
-Figure 6-1. Configurating Modules
- 
+
+!images/mhc_user_guide/figure_6.1.png(Figure 6-1. Configurating Modules)!
+
 h2. Code Generation
 
 To perform the following actions, press (MHC Generate button) in the Project Resources window. Users can see the code generation by pressing the MHC Console tab. See Section 5.4.6. “Console”.
 # Saving the MHC configuration file. See Figures 6-2 and 6-3.
 # Generating the project request, and changes merge strategy. See Figure 6-4.
 # Generating code for the peripheral or library module if the module’s configuration has changed since the last time MHC generated code for that module.
+
 If MHC attempts to regenerate a file on the disk that has been modified outside of MHC, the Merge [MHC] window is displayed. The Merge [MHC] window allows you to select whether to keep the modified file (default action), or to replace the modified content with the content generated by MHC.
 The Merge [MHC] window is discussed in Section 6.2.2 “The Merge [MHC] Window”.
 
 h3. Saving and Loading the MHC Configuration
+
 Saving and loading the MHC configuration is integrated into the MPLAB® X IDE Save and Load functions. The MHC configuration is saved whenever the Generate button is pressed  . You can also save the MHC configuration by clicking on the MPLAB® X IDE Save tool   or selecting Save from the File menu.
 The MHC configuration file is included in the MPLAB® X IDE project, under the Important Files folder. The configuration file uses the extension .xml. Double-clicking on the MHC configuration file will cause that MHC configuration to be loaded.
 
-Figure 6-2. Modified Configuration
+!images/mhc_user_guide/figure_6.2.png(Figure 6-2. Modified Configuration)!
  
-Figure 6-3. Save Database
+!images/mhc_user_guide/figure_6.3.png(Figure 6-3. Save Database)!
  
-Figure 6-4. Generate Project
+!images/mhc_user_guide/figure_6.4.png(Figure 6-4. Generate Project)!
  
 h3. The Merge [MHC] Window
 
@@ -364,7 +389,8 @@ The individual lines of MHC Updated Code can be selected to replace the edited c
 Note: Your edits will never be overwritten by the MHC generated code, except by explicit action in the Merge [MHC] window.
 
 When changes have been made both to a generated file and in the corresponding MHC UI within the Configuration Options, the Merge [MHC] window shown in Figure 5-5 will be displayed. The Merge [MHC] window allows you to resolve the conflicts between the newly generated file and the edits you have made to the file. 
-Figure 6-5. MHC Merge Tool
+
+!images/mhc_user_guide/figure_6.5.png(Figure 6-5. MHC Merge Tool)!
  
 h1. Generated Source and Header Files
 
