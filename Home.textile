@@ -1,3 +1,5 @@
+!=images/microchip_mplab_harmony_logo.png!
+
 Welcome to Microchip MPLAB Harmony v3 wiki!
 
 Let's get started with "Harmony Configurator":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide and "Create your first basic project with Harmony 3 CSP":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-Your-First-Peripheral-Library-Project for a good out-of-the-box experience.
