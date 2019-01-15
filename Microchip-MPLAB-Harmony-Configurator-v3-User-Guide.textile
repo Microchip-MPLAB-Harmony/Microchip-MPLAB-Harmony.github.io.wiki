@@ -134,38 +134,35 @@ The following procedures provide step-by-step instructions to download Harmony p
   !images/mhc_user_guide/figure_3.8.png(Figure 3-8. Download Catalog)! 
 
 h2. Project Settings
+
 In the New Project window, perform these settings:
 
-1.	Under the Name and Location, in the right pane, enter relevant information for Location, Folder, Name, and Path.
-2.	Click Next.
-Figure 3-9. Project Settings
- 
+# Under the Name and Location, in the right pane, enter relevant information for Location, Folder, Name, and Path.
+# Click Next.
+  !images/mhc_user_guide/figure_3.9.png(Figure 3-9. Project Settings)! 
 
 h2. Configuration Settings
+
 Follow these steps for configuration settings:
 
-1.	In the right pane, under Configuration Settings enter details for Name, Device Family, Device Filter, and then choose Target Device.
-2.	Click Finish to launch the MHC.
-
-  Figure 3-10. Configuration Settings
+# In the right pane, under Configuration Settings enter details for Name, Device Family, Device Filter, and then choose Target Device.
+# Click Finish to launch the MHC.
+  !images/mhc_user_guide/figure_3.10.png(Figure 3-10. Configuration Settings)! 
  
-  Note: Based on the selected Target Device, the corresponding Board Support Package (BSP) will be selected. The BSP assigns device pins to various board functions and sets up the device's clock tree based on the board's clock source.
+  *Note:* Based on the selected Target Device, the corresponding Board Support Package (BSP) will be selected. The BSP assigns device pins to various board functions and sets up the device's clock tree based on the board's clock source.
 
 h2. Launching MHC
 
 Follow these steps to launch the MHC:
 # Open the MHC plugin tool. If the project is already created then in the menu bar of the MPLAB® X IDE, go to __Tools → Embedded → MPLAB® Harmony 3 Configurator__.
-  Figure 3-11. Launch MHC
-
+  !images/mhc_user_guide/figure_3.11.png(Figure 3-11. Launch MHC)! 
 # The MPLAB Harmony Launcher window will be displayed. Select default settings and then click Launch.
-Figure 3-12. MHC Harmony Launcher
-
+  !images/mhc_user_guide/figure_3.12.png(Figure 3-12. MHC Harmony Launcher)! 
 # The Configuration Database Setup window will be displayed, which shows the selected and configured Harmony packages. Users can change the device family and CMSIS pack, if needed, and then click Launch to open MHC plug-in.
-
-  Figure 3-13. Configuration Database Setup
-
+  !images/mhc_user_guide/figure_3.13.png(Figure 3-13. Configuration Database Setup)! 
 # The sample project MHC plugin main window will be displayed.
-  Figure 4-4. MHC Main Window (Sample Project)
+  !images/mhc_user_guide/figure_3.13.png(Figure 4-4. MHC Main Window (Sample Project))! 
+  
  
 # Operating Areas
 The MHC Graphical User Interface consists of following six major operating areas.
