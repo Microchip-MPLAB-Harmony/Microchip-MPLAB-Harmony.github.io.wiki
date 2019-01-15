@@ -210,7 +210,7 @@ Figure 5-3. Configuration Options
 h3. Remove component
 
 To remove a component available in Active component area, follow these steps:
-# Select it (for example, FreeRTOS) in Active Component Area or in Project Graph Area then click button  . 
+# Select it (for example, FreeRTOS) in Active Component Area or in Project Graph Area then click on button !images/mhc_user_guide/btn_remove_component.png!. 
 # A pop-up window will display asking whether to deactivate a component. The following figure deactivating the FreeRTOS component. 
 # Click __Yes__ to deactivate the FreeRTOS component.
 
@@ -223,7 +223,7 @@ h2. Available Components
 
 This section displays the available components of the project. Available component list varies based on the Harmony Core repo synchronization and the Microcontroller selected while creating the project. 
 
-To instantiate a component, from the available components, double click on any available component. After the component is instantiated, the instantiated component will be displayed in the Project Graph Area. Refer __Section 3.3 "Project Graph"__ for additional information. The following sections cover available components and description, and for GUI see figure below.
+To instantiate a component, from the available components, double click on any available component. After the component is instantiated, the instantiated component will be displayed in the Project Graph Area. Refer "Section "Project Graph"":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#project-graph for additional information. The following sections cover available components and description, and for GUI see figure below.
 
 # Board Support Packages (BSPs): Includes default or board specific BSP.
 # Harmony Core: Includes Harmony Core Services i.e., Drivers and System Services.
@@ -250,7 +250,7 @@ Figure 5-6. Project Graph Area
 
 * *Point 2:* Indicates how I2C dependency is satisfied by binding with the capability TWIHS0. The left side block is a capability i.e. TWIHS0 and the right-side block is a dependency i.e. “Instance 0” I2C.
 
-* *Point 3:* Indicates how a new component can be generated at run-time, that is, by clicking button   creates a new generator database component.  A generator database component can create unique instances of itself as needed.  This is for things like components like bit-bang drivers that are defined in software, and thus can be added several times to a project if desired. Similarly, by clicking button deletes a component instantly.
+* *Point 3:* Indicates how a new component can be generated at run-time by clicking button !images/mhc_user_guide/btn_new_component.png! creates a new generator database component. A generator database component can create unique instances of itself as needed. This is for things like components like bit-bang drivers that are defined in software, and thus can be added several times to a project if desired. Similarly, by clicking button !images/mhc_user_guide/btn_delete_component.png! deletes a component instantly.
 
 * *Point 4:* Indicates the available capability of I2C driver. As mention above a non-required dependency is indicated as Yellow and indicates optional functionality that will not inhibit the operation of the component if absent. 
 
@@ -258,24 +258,28 @@ Figure 5-6. Project Graph Area
 
 The following figure illustrates the unsatisfied direct dependency for I2C driver. User can see the list of satisfiers for a direct dependency by right-clicking on Red color diamond button.
 
-Click button  to adjust the “Canvas Size” and button   for “Toggle Minimap”. 
+Click button !images/mhc_user_guide/btn_adjust_canvas.png! to adjust the “Canvas Size” and button !images/mhc_user_guide/btn_toggle-minimap.png! for “Toggle Minimap”.
+ 
 !images/mhc_user_guide/figure_5.7.png(Figure 5-7. Project Graph Area: Component Generator and Satisfying a Direct Dependency)!
 Figure 5-7. Project Graph Area: Component Generator and Satisfying a Direct Dependency
 
 h3. Multi-Dependency and Multi-Capability
 
-A component can have more than one dependency and capability respectively. The following figure illustrates the multi dependency and multi-capability feature of Harmony and shown with square block unlike a diamond block in single dependency. For example, in the below figure File System component is dependent on SD Card (SPI), SDHC and MEMORY components respectively whereas each of these exposes a DRV_MEDIA capability.
-  !images/mhc_user_guide/figure_5.8.png(Figure 5-8. Multi-Dependency and Multi-Capability feature)!
+A component can have more than one dependency and capability respectively. The following figure illustrates the multi dependency and multi-capability feature of Harmony and shown with square block unlike a diamond block in single dependency. For example, in the below figure File System component is dependent on *SD Card (SPI)*, *SDHC* and *MEMORY* components respectively whereas each of these exposes a *DRV_MEDIA* capability.
+
+!images/mhc_user_guide/figure_5.8.png(Figure 5-8. Multi-Dependency and Multi-Capability feature)!
+Figure 5-8. Multi-Dependency and Multi-Capability feature
  
 h3. Container or Group Creation
 
-The following are different group options. The Root is the default group. See the below image.
-* Create Group or click: Creates a group. If user selects any component and clicks  ,then a pop-up is shown asking to automatically add selected components to the new group.
-* Disband Group or click: Deletes a selected group. User can delete one group at a time. If user selects any component and clicks  ,then a pop-up is shown asking to delete selected group.
-* Add selected to Group/Container or click: Adds selected component in to a target container. On clicking   a pop-up with drop down menu option is shown asking user to select the target container.
-* View selected Group/Container or click: Select a group and click or double click a group to view the components grouped together in a container.
-* Configure Group Node or click: Select a group then click to display the connections of the components if any. On clicking   a pop-up window is displayed showing the tabular list of available nodes, select the nodes to display in the group.
-* Select Next Highest Group or click: Selects the next highest group available. Root is the default group. Select a group and click   or double click a group to view the components grouped together in a container then to select next highest group click   or to select a group under a drop down.
+The following are different group options. The Root is the default group. See the figure 5.9 below.
+
+* *Create Group* or click !images/mhc_user_guide/btn_create_group.png!: Creates a group. If user selects any component and clicks !images/mhc_user_guide/btn_create_group.png!, then a pop-up is shown asking to automatically add selected components to the new group.
+* *Disband Group* or click !images/mhc_user_guide/btn_disband_group.png!: Deletes a selected group. User can delete one group at a time. If user selects any component and clicks !images/mhc_user_guide/btn_disband_group.png!,then a pop-up is shown asking to delete selected group.
+* *Add selected to Group/Container* or click !images/mhc_user_guide/btn_add_to_group.png!: Adds selected component in to a target container. On clicking !images/mhc_user_guide/btn_add_to_group.png! a pop-up with drop down menu option is shown asking user to select the target container.
+* *View selected Group/Container* or click !images/mhc_user_guide/btn_view_group.png!: Select a group and click !images/mhc_user_guide/btn_view_group.png! or double click a group to view the components grouped together in a container.
+* *Configure Group Node* or click !images/mhc_user_guide/btn_configure_group.png!: Select a group then click !images/mhc_user_guide/btn_configure_group.png! to display the connections of the components if any. On clicking !images/mhc_user_guide/btn_configure_group.png! a pop-up window is displayed showing the tabular list of available nodes, select the nodes to display in the group.
+* *Select Next Highest Group* or click !images/mhc_user_guide/btn_select_next_group.png!: Selects the next highest group available. Root is the default group. Select a group and click !images/mhc_user_guide/btn_view_group.png! or double click a group to view the components grouped together in a container then to select next highest group click !images/mhc_user_guide/btn_select_next_group.png! or to select a group under a drop down !images/mhc_user_guide/btn_select_group.png!.
 
 !images/mhc_user_guide/figure_5.9.png(Figure 5-9. Project Group or Container Options)!
 
@@ -373,7 +377,7 @@ Figure 6-1. Configurating Modules
 
 h2. Code Generation
 
-To perform the following actions, press (MHC Generate button) in the Project Resources window. Users can see the code generation by pressing the MHC Console tab. See Section 5.4.6. “Console”.
+To perform the following actions, press !images/mhc_user_guide/btn_generate_code.png(MHC Generate button)! in the Project Resources window. Users can see the code generation by pressing the MHC Console tab. See "Section 5.4.6. __Console__":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#console.
 # Saving the MHC configuration file. See Figures 6-2 and 6-3.
 # Generating the project request, and changes merge strategy. See Figure 6-4.
 # Generating code for the peripheral or library module if the module’s configuration has changed since the last time MHC generated code for that module.
