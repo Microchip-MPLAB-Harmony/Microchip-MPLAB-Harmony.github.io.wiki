@@ -10,38 +10,27 @@ This user's guide provides references to MHC operation only. The following Micro
 * MPLAB® X IDE User’s Guide
 
 Table of Contents
-# Introduction
-## Installation
-## Installing MPLAB® Harmony Configurator from the Microchip Plugins Update Center
-## Updating MPLAB® Harmony Configurator
-# Setting Up MPLAB® X IDE and Launching MHC
-## Create New Project
-## Choose Project
-## Selecting a Framework
-## Project Settings
-## Configuration Settings
-# Launching MHC
-# Operating Areas
-## Active Components, Project Graph and Configuration Options
-### Remove component
-## Available Components
-## Project Graph
-### Generic Capability and Dependency
-### Multi-Dependency and Multi-Capability
-### Container or Group Creation
-## MHC Plug-ins
-### Clock Configuration
-### Pin Configuration
-### NVIC Configuration
-### DMA Configuration
-### MPU Configuration
-### Console
-# Generating Code
-## Selecting and Configurating Modules
-## Code Generation
-### Saving and Loading the MHC Configuration
-### The Merge [MHC] Window
-# Generated Source and Header Files
+# "Introduction":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#introduction
+## "Installation":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#installation
+## "Installing MPLAB® Harmony Configurator from the Microchip Plugins Update Center":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#installing-mplab-harmony-configurator-from-the-microchip-plugins-update-center
+## "Updating MPLAB® Harmony Configurator":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#updating-mplab-harmony-configurator
+# "Setting Up MPLAB® X IDE and Launching MHC":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#setting-up-mplab-x-ide-and-launching-mhc
+## "Create New Project":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#create-new-project
+## "Choose Project":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#choose-project
+## "Selecting a Framework":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#selecting-a-framework
+## "Project Settings":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#project-settings
+## "Configuration Settings":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#configuration-settings
+# "Launching MHC":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#launching-mhc
+# "Operating Areas":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#operating-areas
+## "Active Components, Project Graph and Configuration Options":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#active-components-project-graph-and-configuration-options
+## "Remove component":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#remove-component
+## "Available Components":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#available-components
+## "Project Graph":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide#project-graph
+## "MHC Plug-ins":
+# "Generating Code":
+## "Selecting and Configurating Modules":
+## "Code Generation":
+# "Generated Source and Header Files":
 
 h1. Introduction
 
@@ -182,7 +171,8 @@ Follow these steps to launch the MHC:
 # The sample project MHC plugin main window will be displayed.
   !images/mhc_user_guide/figure_4.4.png(Figure 3-14. MHC Main Window (Sample Project))!
   Figure 3-14. MHC Main Window (Sample Project)
-# Operating Areas
+
+h1. Operating Areas
 The MHC Graphical User Interface consists of following six major operating areas.
 
 * Active Components: Displays activated/instantiated components.
