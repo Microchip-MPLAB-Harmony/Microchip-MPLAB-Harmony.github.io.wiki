@@ -68,13 +68,17 @@ By default, MHC is not installed with MPLAB® X IDE, hence users need to downloa
 # In the MPLAB® X IDE, go to __Tools → Plugins__.
 # In the Plugins window, click Available Plugins.
   !images/mhc_user_guide/figure_2.1.png(Figure 2-1. Installing MPLAB® Harmony Configurator)!
+  Figure 2-1. Installing MPLAB® Harmony Configurator
 # Select MPLAB® Harmony Configurator 3 and click Install.
-# The Plugin installer opens. Click Next and check the License Agreement. After this step, the Plugin installer begins downloading the MHC plugin.
+# The Plugin installer opens. Click __Next__ and check the License Agreement. After this step, the Plugin installer begins downloading the MHC plugin.
   !images/mhc_user_guide/figure_2.2.png(Figure 2-2. MPLAB® Harmony Configurator Plugin Installer)!
+  Figure 2-2. MPLAB® Harmony Configurator Plugin Installer
   !images/mhc_user_guide/figure_2.3.png(Figure 2-3. MPLAB® Harmony Configurator Plugin Installer: License Agreement)!
+  Figure 2-3. MPLAB® Harmony Configurator Plugin Installer: License Agreement
 # When the MHC plugin download is complete, MPLAB® X IDE will ask to be restarted. Upon restart, the plugin is installed.
-  !images/mhc_user_guide/figure_2.4.png(Figure 2-4. MPLAB® Harmony Configurator Plugin Installer: Restart application to complete installation.)!
-# You can now open MHC on a new or already existing MPLAB® X IDE project. See Section 3 “Setting Up MPLAB® X IDE and Launching MHC.“
+  !images/mhc_user_guide/figure_2.4.png(Figure 2-4. MPLAB® Harmony Configurator Plugin Installer: Restart application to complete installation)!
+  Figure 2-4. MPLAB® Harmony Configurator Plugin Installer: Restart application to complete installation
+# You can now open MHC on a new or already existing MPLAB® X IDE project. See Section 3 __"Setting Up MPLAB® X IDE and Launching MHC."__
 
 h2. Updating MPLAB® Harmony Configurator
 
@@ -96,50 +100,60 @@ h2. Choose Project
 To choose new project, follow these steps:
 # Click !images/mhc_user_guide/btn_new_project.png(New Project button)!. The New Project window will be displayed.
 # Under Choose Project, select 32-Bit MPLAB® Harmony 3 Project.
-# Click *Next*.
+# Click __Next__.
  
 *Note:* If 32-Bit MPLAB® Harmony 3 Project is not displayed, please download and install MPLAB® Harmony 3 before continuing with these steps. 
 !images/mhc_user_guide/figure_3.1.png(Figure 3-1. Choosing a project)!
+Figure 3-1. Choosing a project
  
 h2. Selecting a Framework
 
-The Framework Downloader tool, Harmony Framework, is used to download or to configure a Harmony Packages. 
+The Framework Downloader tool is used to download or to configure a Harmony Packages. 
+
 The Framework Downloader tool can be launched using anyone of the following methods:
 * *Method 1:* While creating a new project from the New Project window, click Launch Framework Downloader button.
   !images/mhc_user_guide/figure_3.2.png(Figure 3-2. Launch Framework Downloader)!
+  Figure 3-2. Launch Framework Downloader
 
 * *Method 2:* From Tools > Embedded > MPLAB Harmony 3 Framework Downloader.
   !images/mhc_user_guide/figure_3.3.png(Figure 3-3. Launch Framework Downloader)!
+  Figure 3-3. Launch Framework Downloader
 
 *Downloading Harmony Packages:*
 The following procedures provide step-by-step instructions to download Harmony packages.
 
 # To select the framework, install path, create a directory path to download Harmony 3 packages and set the path.
 ## In MPLAB Harmony Framework Management Tool window, under Framework Install Path, choose required path using drop-down menu.
-## Click Next.
+## Click __Next__.
   !images/mhc_user_guide/figure_3.4.png(Figure 3-4. Framework Installation Path)! 
+  Figure 3-4. Framework Installation Path
 # Use default connection and test connection before proceeding to the next step. To pass the test connection:
 ## Under Steps, click Connection Settings.
 ## In the right-pane, under Connection Settings, enter information for Repository URL and Port, and then click Test Connection.
-## Click Next.
-  !images/mhc_user_guide/figure_3.5.png(Figure 3-5. Connection Settings)! 
+## Click __Next__.
+  !images/mhc_user_guide/figure_3.5.png(Figure 3-5. Connection Settings)!
+  Figure 3-5. Connection Settings
 # Download Catalog queries the catalog and lists all available repositories.
-## Click Next to Download Packages.
-  !images/mhc_user_guide/figure_3.6.png(Figure 3-6. Download Catalog)! 
+## Click __Next__ to Download Packages.
+  !images/mhc_user_guide/figure_3.6.png(Figure 3-6. Download Catalog)!
+  Figure 3-6. Download Catalog
 # Users can download one or many packages simultaneously.
 # Download Packages, all package-related information, such as name, address, and descriptions will be displayed.
 ## Choose required packages by selecting the check-box, and then click Download.
-  !images/mhc_user_guide/figure_3.7.png(Figure 3-7. Download Packages)! 
+  !images/mhc_user_guide/figure_3.7.png(Figure 3-7. Download Packages)!
+  Figure 3-7. Download Packages
 # Click Finish to proceed for project settings.
-  !images/mhc_user_guide/figure_3.8.png(Figure 3-8. Download Catalog)! 
+!images/mhc_user_guide/figure_3.8.png(Figure 3-8. Download Catalog)!
+Figure 3-8. Download Catalog
 
 h2. Project Settings
 
 In the New Project window, perform these settings:
 
 # Under the Name and Location, in the right pane, enter relevant information for Location, Folder, Name, and Path.
-# Click Next.
-  !images/mhc_user_guide/figure_3.9.png(Figure 3-9. Project Settings)! 
+# Click __Next__.
+!images/mhc_user_guide/figure_3.9.png(Figure 3-9. Project Settings)!
+Figure 3-9. Project Settings
 
 h2. Configuration Settings
 
@@ -147,9 +161,11 @@ Follow these steps for configuration settings:
 
 # In the right pane, under Configuration Settings enter details for Name, Device Family, Device Filter, and then choose Target Device.
 # Click __Finish__ to launch the MHC.
-  !images/mhc_user_guide/figure_3.10.png(Figure 3-10. Configuration Settings)! 
- 
-  *Note:* Based on the selected Target Device, the corresponding Board Support Package (BSP) will be selected. The BSP assigns device pins to various board functions and sets up the device's clock tree based on the board's clock source.
+
+!images/mhc_user_guide/figure_3.10.png(Figure 3-10. Configuration Settings)! 
+Figure 3-10. Configuration Settings
+
+*Note:* Based on the selected Target Device, the corresponding Board Support Package (BSP) will be selected. The BSP assigns device pins to various board functions and sets up the device's clock tree based on the board's clock source.
 
 h2. Launching MHC
 
@@ -166,7 +182,6 @@ Follow these steps to launch the MHC:
 # The sample project MHC plugin main window will be displayed.
   !images/mhc_user_guide/figure_4.4.png(Figure 3-14. MHC Main Window (Sample Project))!
   Figure 3-14. MHC Main Window (Sample Project)
- 
 # Operating Areas
 The MHC Graphical User Interface consists of following six major operating areas.
 
