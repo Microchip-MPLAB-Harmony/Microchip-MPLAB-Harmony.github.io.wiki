@@ -49,13 +49,13 @@ h1. Introduction
 
 The MPLAB® Harmony is a software framework consisting of compatible and interoperable libraries that include Peripherals, Drivers, Middleware, System Services, and Third-Party Libraries. The MPLAB® Harmony Configurator (MHC) is a GUI-based tool that provides an easy way to enable and configure various MPLAB® Harmony library components. The MHC is a plug-in to the MPLAB® X IDE and is included as part of the MPLAB® Harmony Software Framework installation. The MHC provides a GUI to:
 
-•	Enable and configure MPLAB® Harmony libraries
-•	Configure the system clock
-•	Assign pins to peripherals and configure various options available on the I/O pins
-•	Design a UI for displays using the Graphics Composer Suite
-•	Configure a new display using the Display Manager, and many more functionalities
+* Enable and configure MPLAB® Harmony libraries
+* Configure the system clock
+* Assign pins to peripherals and configure various options available on the I/O pins
+* Design a UI for displays using the Graphics Composer Suite
+* Configure a new display using the Display Manager, and many more functionalities
 
-The generated PLIBs or Drivers can be used in any Microchip PIC® and SAM® device application program. MHC requires a MPLAB®X IDE project to be created, or an existing project opened, before launching the MHC plugin. This is necessary as the MHC needs to know the device used in the project, to have access to device-specific information like registers, bits and configurations, and to set up the MHC GUI.
+The generated PLIBs or Drivers can be used in any Microchip PIC® and SAM® device application program. MHC requires a MPLAB® X IDE project to be created, or an existing project opened, before launching the MHC plugin. This is necessary as the MHC needs to know the device used in the project, to have access to device-specific information like registers, bits and configurations, and to set up the MHC GUI.
 
 The MHC generates source and header files based on selections made in the GUI. The generated files are added to the active project of MPLAB® X IDE.
 
@@ -69,18 +69,13 @@ By default, MHC is not installed with MPLAB® X IDE, hence users need to downloa
 
 # In the MPLAB® X IDE, go to __Tools → Plugins__.
 # In the Plugins window, click Available Plugins.
-Figure 2-1. Installing MPLAB® Harmony Configurator
- 
+  !images/mhc_user_guide/figure_2.1.png(Figure 2-1. Installing MPLAB® Harmony Configurator)!
 # Select MPLAB® Harmony Configurator 3 and click Install.
 # The Plugin installer opens. Click Next and check the License Agreement. After this step, the Plugin installer begins downloading the MHC plugin.
-Figure 2-2. MPLAB® Harmony Configurator Plugin Installer
-
-Figure 2-3. MPLAB® Harmony Configurator Plugin Installer: License Agreement
- 
+  !images/mhc_user_guide/figure_2.2.png(Figure 2-2. MPLAB® Harmony Configurator Plugin Installer)!
+  !images/mhc_user_guide/figure_2.3.png(Figure 2-3. MPLAB® Harmony Configurator Plugin Installer: License Agreement)!
 # When the MHC plugin download is complete, MPLAB® X IDE will ask to be restarted. Upon restart, the plugin is installed.
-Figure 2-4. MPLAB® Harmony Configurator Plugin Installer: Restart application to complete installation.
- 
-
+  !images/mhc_user_guide/figure_2.4.png(Figure 2-4. MPLAB® Harmony Configurator Plugin Installer: Restart application to complete installation.)!
 # You can now open MHC on a new or already existing MPLAB® X IDE project. See Section 3 “Setting Up MPLAB® X IDE and Launching MHC. “
 
 2.2.	Installing MPLAB® Harmony Configurator from the Microchip Website
