@@ -4,17 +4,15 @@ This document describes how to install, configure, and use the MPLAB® Harmony C
 
 h1. Recommended Reading
 
-This user's guide provides references to MHC operation only. The following Microchip documents are available and recommended as supplemental reference resources, which are available for download from the Microchip web site: "Microchip Technology":http://www.microchip.com.
+This user's guide provides references to MHC operation only. The following Microchip documents are available and recommended as supplemental reference resources, which are available for download from the Microchip web site: "Microchip Technology":http://www.microchip.com/harmony.
 
 * MPLAB® Harmony Configurator Release Notes
 * MPLAB® X IDE User’s Guide
-
 
 Table of Contents
 # Introduction
 ## Installation
 ## Installing MPLAB® Harmony Configurator from the Microchip Plugins Update Center
-## Installing MPLAB® Harmony Configurator from the Microchip Website
 ## Updating MPLAB® Harmony Configurator
 # Setting Up MPLAB® X IDE and Launching MHC
 ## Create New Project
@@ -78,79 +76,67 @@ By default, MHC is not installed with MPLAB® X IDE, hence users need to downloa
   !images/mhc_user_guide/figure_2.4.png(Figure 2-4. MPLAB® Harmony Configurator Plugin Installer: Restart application to complete installation.)!
 # You can now open MHC on a new or already existing MPLAB® X IDE project. See Section 3 “Setting Up MPLAB® X IDE and Launching MHC.“
 
-h2. Installing MPLAB® Harmony Configurator from the Microchip Website
-
-The MHC plugin can be downloaded from the Microchip website: http://www.microchip.com/mhc. Follow these steps for installing the MHC:
-1.	From the Microchip website, click Current Download, and then select the latest version of the .zip file to download.
-Figure 2-2. Downloading MHC from the Microchip Website
- 
-2.	Click Downloaded (1) to download the .zip file.
-3.	Extract the archive file that contains the MHC plug-in to a preferred location. To install the plug-in, follow these steps:
-4.	Open MPLAB® X IDE. From Tools > Plugins.
-5.	In the Plugins window, click Downloaded, and then click Add Plugins.
-Figure 2-3. Installing MHC from Downloaded File
- 
-
-6.	Navigate to the folder where .zip file is extracted, and then select the MHC plugin (file with .nbm extension).
-7.	Click Install and then restart MPLAB® X IDE. Upon restart, the plug-in is installed.
-
 h2. Updating MPLAB® Harmony Configurator
 
 Whenever a latest version of MHC is available, the MPLAB X IDE will display a notification on the IDE window. By clicking on it, users can launch the plugin update wizard. In the wizard, users need to click on the Install button to download and install the latest MHC plugin version.
 
 h1. Setting Up MPLAB® X IDE and Launching MHC
+
 To generate code using the MHC in MPLAB® X IDE, follow these steps:
+
 h2. Create New Project
+
 To create MPLAB® X IDE project, follow these steps:
-1.	From File > New Project or click   or open an existing project.
-2.	If multiple projects are open in MPLAB® X IDE, set one as the main (active) project by selecting “Set as Main Project” in the MPLAB® X IDE. For the active project, the MHC automatically includes the generated files.
+
+# From __File > New Project__ or click !images/mhc_user_guide/btn_new_project.png(New Project button)! or open an existing project.
+# If multiple projects are open in MPLAB® X IDE, set one as the main (active) project by selecting __"Set as Main Project"__ in the MPLAB® X IDE. For the active project, the MHC automatically includes the generated files.
+
 h2. Choose Project
+
 To choose new project, follow these steps:
-1.	Click   (New Project icon). The New Project window will be displayed.
-2.	Under Choose Project, select 32-Bit MPLAB® Harmony 3 Project.
-3.	Click Next. 
-Note: If 32-Bit MPLAB® Harmony 3 Project is not displayed, please download and install MPLAB® Harmony 3 before continuing with these steps. 
-Figure 3-1. Choosing a project
+# Click !images/mhc_user_guide/btn_new_project.png(New Project button)!. The New Project window will be displayed.
+# Under Choose Project, select 32-Bit MPLAB® Harmony 3 Project.
+# Click *Next*.
+ 
+*Note:* If 32-Bit MPLAB® Harmony 3 Project is not displayed, please download and install MPLAB® Harmony 3 before continuing with these steps. 
+!images/mhc_user_guide/figure_3.1.png(Figure 3-1. Choosing a project)!
  
 h2. Selecting a Framework
+
 The Framework Downloader tool, Harmony Framework, is used to download or to configure a Harmony Packages. 
 The Framework Downloader tool can be launched using anyone of the following methods:
-* Method 1: While creating a new project from the New Project window, click Launch Framework Downloader button.
-  Figure 3-2. Launch Framework Downloader (Method 1)
-* Method 2: From Tools > Embedded > MPLAB Harmony 3 Framework Downloader.
-  Figure 3-3. Method 2: Launch Framework Downloader (Method 2)
+* *Method 1:* While creating a new project from the New Project window, click Launch Framework Downloader button.
+  !images/mhc_user_guide/figure_3.2.png(Figure 3-2. Launch Framework Downloader)!
+
+* *Method 2:* From Tools > Embedded > MPLAB Harmony 3 Framework Downloader.
+  !images/mhc_user_guide/figure_3.3.png(Figure 3-3. Launch Framework Downloader)!
 
 Downloading Harmony Packages:
 The following procedures provide step-by-step instructions to download Harmony packages.
 
-1.	To select the framework, install path, create a directory path to download Harmony 3 packages and set the path.
-1.1.	In MPLAB Harmony Framework Management Tool window, under Framework Install Path, choose required path using drop-down menu.
-1.2.	Click Next.
+# To select the framework, install path, create a directory path to download Harmony 3 packages and set the path.
+## In MPLAB Harmony Framework Management Tool window, under Framework Install Path, choose required path using drop-down menu.
+## Click Next.
 
-Figure 3-4. Framework Installation Path
- 
+  !images/mhc_user_guide/figure_3.4.png(Figure 3-4. Framework Installation Path)! 
 
-2.	Use default connection and test connection before proceeding to the next step. To pass the test connection:
-2.1.	Under Steps, click Connection Settings.
-2.2.	In the right-pane, under Connection Settings, enter information for Repository URL and Port, and then click Test Connection.
-2.3.	Click Next.
-Figure 3-5. Connection Settings
- 
+# Use default connection and test connection before proceeding to the next step. To pass the test connection:
+## Under Steps, click Connection Settings.
+## In the right-pane, under Connection Settings, enter information for Repository URL and Port, and then click Test Connection.
+## Click Next.
+  !images/mhc_user_guide/figure_3.5.png(Figure 3-5. Connection Settings)! 
 
-3.	Download Catalog queries the catalog and lists all available repositories.
-3.1.	Click Next to Download Packages.
-Figure 3-6. Download Catalog
- 
+# Download Catalog queries the catalog and lists all available repositories.
+## Click Next to Download Packages.
+  !images/mhc_user_guide/figure_3.6.png(Figure 3-6. Download Catalog)! 
 
-4.	Users can download one or many packages simultaneously.
-5.	Download Packages, all package-related information, such as name, address, and descriptions will be displayed.
-5.1.	Choose required packages by selecting the check-box, and then click Download.
-Figure 3-7. Download Packages
- 
+# Users can download one or many packages simultaneously.
+# Download Packages, all package-related information, such as name, address, and descriptions will be displayed.
+## Choose required packages by selecting the check-box, and then click Download.
+  !images/mhc_user_guide/figure_3.7.png(Figure 3-7. Download Packages)! 
 
-6.	Click Finish to proceed for project settings.
-Figure 3-8. Download Catalog
- 
+# Click Finish to proceed for project settings.
+  !images/mhc_user_guide/figure_3.8.png(Figure 3-8. Download Catalog)! 
 
 h2. Project Settings
 In the New Project window, perform these settings:
