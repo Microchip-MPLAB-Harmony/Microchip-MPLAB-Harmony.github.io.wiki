@@ -1,1 +1,3 @@
-Welcome to the Microchip-MPLAB-Harmony.github.io wiki!
+Welcome to Microchip MPLAB Harmony v3 wiki!
+
+Let's get started with "Harmony Configurator":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide and Harmony User Guide for a good out-of-the-box experience.
