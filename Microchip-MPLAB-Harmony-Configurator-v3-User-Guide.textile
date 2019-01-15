@@ -111,30 +111,25 @@ The Framework Downloader tool can be launched using anyone of the following meth
 * *Method 2:* From Tools > Embedded > MPLAB Harmony 3 Framework Downloader.
   !images/mhc_user_guide/figure_3.3.png(Figure 3-3. Launch Framework Downloader)!
 
-Downloading Harmony Packages:
+*Downloading Harmony Packages:*
 The following procedures provide step-by-step instructions to download Harmony packages.
 
 # To select the framework, install path, create a directory path to download Harmony 3 packages and set the path.
 ## In MPLAB Harmony Framework Management Tool window, under Framework Install Path, choose required path using drop-down menu.
 ## Click Next.
-
   !images/mhc_user_guide/figure_3.4.png(Figure 3-4. Framework Installation Path)! 
-
 # Use default connection and test connection before proceeding to the next step. To pass the test connection:
 ## Under Steps, click Connection Settings.
 ## In the right-pane, under Connection Settings, enter information for Repository URL and Port, and then click Test Connection.
 ## Click Next.
   !images/mhc_user_guide/figure_3.5.png(Figure 3-5. Connection Settings)! 
-
 # Download Catalog queries the catalog and lists all available repositories.
 ## Click Next to Download Packages.
   !images/mhc_user_guide/figure_3.6.png(Figure 3-6. Download Catalog)! 
-
 # Users can download one or many packages simultaneously.
 # Download Packages, all package-related information, such as name, address, and descriptions will be displayed.
 ## Choose required packages by selecting the check-box, and then click Download.
   !images/mhc_user_guide/figure_3.7.png(Figure 3-7. Download Packages)! 
-
 # Click Finish to proceed for project settings.
   !images/mhc_user_guide/figure_3.8.png(Figure 3-8. Download Catalog)! 
 
