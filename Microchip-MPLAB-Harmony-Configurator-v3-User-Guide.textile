@@ -155,14 +155,17 @@ h2. Launching MHC
 
 Follow these steps to launch the MHC:
 # Open the MHC plugin tool. If the project is already created then in the menu bar of the MPLAB® X IDE, go to __Tools → Embedded → MPLAB® Harmony 3 Configurator__.
-  !images/mhc_user_guide/figure_3.11.png(Figure 3-11. Launch MHC)! 
+  !images/mhc_user_guide/figure_3.11.png(Figure 3-11. Launch MHC)!
+  Figure 3-11. Launch MHC
 # The MPLAB Harmony Launcher window will be displayed. Select default settings and then click Launch.
-  !images/mhc_user_guide/figure_3.12.png(Figure 3-12. MHC Harmony Launcher)! 
+  !images/mhc_user_guide/figure_3.12.png(Figure 3-12. MHC Harmony Launcher)!
+  Figure 3-12. MHC Harmony Launcher
 # The Configuration Database Setup window will be displayed, which shows the selected and configured Harmony packages. Users can change the device family and CMSIS pack, if needed, and then click *Launch* to open MHC plug-in.
-  !images/mhc_user_guide/figure_3.13.png(Figure 3-13. Configuration Database Setup)! 
+  !images/mhc_user_guide/figure_3.13.png(Figure 3-13. Configuration Database Setup)!
+  Figure 3-13. Configuration Database Setup
 # The sample project MHC plugin main window will be displayed.
-  !images/mhc_user_guide/figure_4.4.png(Figure 3-14. MHC Main Window (Sample Project))! 
-  
+  !images/mhc_user_guide/figure_4.4.png(Figure 3-14. MHC Main Window (Sample Project))!
+  Figure 3-14. MHC Main Window (Sample Project)
  
 # Operating Areas
 The MHC Graphical User Interface consists of following six major operating areas.
@@ -175,7 +178,9 @@ The MHC Graphical User Interface consists of following six major operating areas
 * Console: Displays the MHC operation results
 
 The following figure displays the MHC graphical user interface showing six operating areas.
-  !images/mhc_user_guide/figure_5.1.png(Figure 5-1. MHC Operating Areas)! 
+
+!images/mhc_user_guide/figure_5.1.png(Figure 5-1. MHC Operating Areas)!
+Figure 5-1. MHC Operating Areas
 
 *Note:* The components shown under components are based on the Microcontroller selected while creating the project. All operating areas are dockable. Each can be dragged and dropped into another position, even out of the MPLAB® X IDE main window. However, closing the IDE however will close all MHC windows, including the ones moved outside the IDE.
 
@@ -188,27 +193,27 @@ Active Component and Project Graph displays all the instantiated components. By 
 
 The following figure displays Active Components and Project Graph Area. Along with above mentioned default components, it consists of other active components like BSP, Harmony Core, I2C Driver, TWIHS, USART, SDTIO and FreeRTOS which are activated/instantiated by user. 
 
-  !images/mhc_user_guide/figure_5.2.png(Figure 5-2. Active Components and Project Graph Areas)! 
-
+!images/mhc_user_guide/figure_5.2.png(Figure 5-2. Active Components and Project Graph Areas)! 
+Figure 5-2. Active Components and Project Graph Areas
  
 The following figure displays the project configuration of selected active “System” component. User can modify/configure activated component by selecting a component under Active component or under Project Graph. This way user can do the configuration of selected component.
 
-  !images/mhc_user_guide/figure_5.3.png(Figure 5-3. Configuration Options)! 
-
+!images/mhc_user_guide/figure_5.3.png(Figure 5-3. Configuration Options)! 
+Figure 5-3. Configuration Options
  
-h3.	Remove component
+h3. Remove component
 
 To remove a component available in Active component area, follow these steps:
 # Select it (for example, FreeRTOS) in Active Component Area or in Project Graph Area then click button  . 
 # A pop-up window will display asking whether to deactivate a component. The following figure deactivating the FreeRTOS component. 
 # Click __Yes__ to deactivate the FreeRTOS component.
 
-  !images/mhc_user_guide/figure_5.4.png(Figure 5-4. Deactivate an active System Component from Project)! 
+!images/mhc_user_guide/figure_5.4.png(Figure 5-4. Deactivate an active System Component from Project)! 
+Figure 5-4. Deactivate an active System Component from Project
 
- 
 *Note:* As the “System” component is the main component in CSP, except “System” all other components can be deactivated.
 
-h2.	Available Components
+h2. Available Components
 
 This section displays the available components of the project. Available component list varies based on the Harmony Core repo synchronization and the Microcontroller selected while creating the project. 
 
@@ -231,8 +236,9 @@ The Project Graph displays all the instantiated component blocks. In Figure 4-6 
 h3. Generic Capability and Dependency
 
 A generic capability has a common name that identifies an interface that can be provided by a component but does not have an implementation of its own.  One or more other components must implement the capability as shown in the following figure.
-  !images/mhc_user_guide/figure_5.6.png(Figure 5-6. Project Graph Area)! 
 
+!images/mhc_user_guide/figure_5.6.png(Figure 5-6. Project Graph Area)! 
+Figure 5-6. Project Graph Area
  
 * *Point 1:* Indicates the concept of Generic capabilities and dependency, i.e. FreeRTOS has exposed a generic capability on “RTOS” on which Harmony Core Service has created a generic dependency, up on satisfying these generic dependencies the color will turn to Green. Non-required dependencies are indicated as Yellow and indicate optional functionality that will not inhibit the operation of the component if absent. Required dependencies will display as Red, indicating that an error will likely occur during generation, compilation, or at runtime if the dependency is not satisfied. Similarly, Harmony Core Service has exposed a generic capability “Core Service” on which I2C driver has created a generic dependency. Generic dependencies connect automatically to generic capabilities and no connector line is required to bind the two.
 
@@ -247,7 +253,8 @@ A generic capability has a common name that identifies an interface that can be 
 The following figure illustrates the unsatisfied direct dependency for I2C driver. User can see the list of satisfiers for a direct dependency by right-clicking on Red color diamond button.
 
 Click button  to adjust the “Canvas Size” and button   for “Toggle Minimap”. 
-  !images/mhc_user_guide/figure_5.7.png(Figure 5-7. Project Graph Area: Component Generator and Satisfying a Direct Dependency)!
+!images/mhc_user_guide/figure_5.7.png(Figure 5-7. Project Graph Area: Component Generator and Satisfying a Direct Dependency)!
+Figure 5-7. Project Graph Area: Component Generator and Satisfying a Direct Dependency
 
 h3. Multi-Dependency and Multi-Capability
 
@@ -266,7 +273,6 @@ The following are different group options. The Root is the default group. See th
 
 !images/mhc_user_guide/figure_5.9.png(Figure 5-9. Project Group or Container Options)!
 
- 
 Multiple components added to group or container. This helps in simplifying the Project Graph view. The following figure illustrates the grouping of SPI Driver and SPI PLIB components. Similarly, user can create any number of group or container based on the requirement. Say for example separate container for TCP/IP and USB and so on. or based on the application need.
 
 !images/mhc_user_guide/figure_5.10.png(Figure 5-10. An example of SPI Multi-Slave Group Options)!
@@ -304,7 +310,7 @@ The following color combinations are associated with the pins in the graphical o
 It is the pictorial representation of the available, assigned and not available pins of the Microcontroller. See image below.
 
 !images/mhc_user_guide/figure_5.13.png(Figure 5-13. Pin Diagram)!
-
+Figure 5-13. Pin Diagram
  
 *Pin Table*
 The pin table provides the Pin Manager Grid View. Using Pin Table users can perform these actions:
@@ -313,13 +319,14 @@ The pin table provides the Pin Manager Grid View. Using Pin Table users can perf
 The Package drop-down list shows the LQFP144 package is selected and the selected package details are displayed in the Package View. The pin numbers in the Table View provides the pin numbers for the selected package. The three leftmost columns in the Table View indicate the module’s name, functionality name, and the direction.
 
 !images/mhc_user_guide/figure_5.14.png(Figure 5-14. Pin Table)!
+Figure 5-14. Pin Table
 
 *Pin Settings*
 Pin settings enables the user to configure the pins. Users can provide custom name for pin, change the pin function, direction, latch and other properties, see image below.
 
 !images/mhc_user_guide/figure_5.15.png(Figure 5-15. Pin Settings)!
+Figure 5-15. Pin Settings
 
- 
 h3. NVIC Configuration
 
 NVIC Manager allows users to enable or disable interrupts, change priority, and change names of interrupt handlers, see image below.
@@ -339,6 +346,7 @@ Users can configure MPU regions for memory spaces, such as ITCM, DTCM, Flash, SR
 !images/mhc_user_guide/figure_5.18.png(Figure 5-18. MPU Configuration)!
 
 h3. Console
+
 The Console tab displays the MHC operation results.  See below image.
 
 !images/mhc_user_guide/figure_5.19.png(Figure 5-19. Console Logs)!
@@ -355,6 +363,7 @@ After opening the MHC, the peripheral and library modules can be added to the pr
 # Configure the pins in the Pin Manager depending on the application requirements.
 
 !images/mhc_user_guide/figure_6.1.png(Figure 6-1. Configurating Modules)!
+Figure 6-1. Configurating Modules
 
 h2. Code Generation
 
@@ -364,7 +373,7 @@ To perform the following actions, press (MHC Generate button) in the Project Res
 # Generating code for the peripheral or library module if the module’s configuration has changed since the last time MHC generated code for that module.
 
 If MHC attempts to regenerate a file on the disk that has been modified outside of MHC, the Merge [MHC] window is displayed. The Merge [MHC] window allows you to select whether to keep the modified file (default action), or to replace the modified content with the content generated by MHC.
-The Merge [MHC] window is discussed in Section 6.2.2 “The Merge [MHC] Window”.
+The Merge [MHC] window is discussed in __Section 6.2.2 "The Merge [MHC] Window"__.
 
 h3. Saving and Loading the MHC Configuration
 
@@ -372,10 +381,13 @@ Saving and loading the MHC configuration is integrated into the MPLAB® X IDE Sa
 The MHC configuration file is included in the MPLAB® X IDE project, under the Important Files folder. The configuration file uses the extension .xml. Double-clicking on the MHC configuration file will cause that MHC configuration to be loaded.
 
 !images/mhc_user_guide/figure_6.2.png(Figure 6-2. Modified Configuration)!
- 
+Figure 6-2. Modified Configuration
+
 !images/mhc_user_guide/figure_6.3.png(Figure 6-3. Save Database)!
- 
+Figure 6-3. Save Database
+
 !images/mhc_user_guide/figure_6.4.png(Figure 6-4. Generate Project)!
+Figure 6-4. Generate Project
  
 h3. The Merge [MHC] Window
 
@@ -386,20 +398,21 @@ A list of all the files that need to be merged appear one after another after re
 At the top of the Merge [MHC] window, in the center margin, there is an arrow, as shown in Figure 5-5. Clicking on the arrow will replace all your edits in the current file with the MHC updated code that the MHC has just generated. The numbers above the arrow indicate the current difference and the total number of differences.
 The individual lines of MHC Updated Code can be selected to replace the edited code. As shown in Figure 5-5, clicking on the arrows in the right margin of the left window will copy the MHC Updated Code to the generated driver file. Once the changes are accepted, the Merge mechanism will remove the highlighted file and highlight the next file on the list. To insure all updates are completed, a warning will be generated if the Merge mechanism is closed before all the changes are accepted.
 
-Note: Your edits will never be overwritten by the MHC generated code, except by explicit action in the Merge [MHC] window.
+*Note:* Your edits will never be overwritten by the MHC generated code, except by explicit action in the Merge [MHC] window.
 
 When changes have been made both to a generated file and in the corresponding MHC UI within the Configuration Options, the Merge [MHC] window shown in Figure 5-5 will be displayed. The Merge [MHC] window allows you to resolve the conflicts between the newly generated file and the edits you have made to the file. 
 
 !images/mhc_user_guide/figure_6.5.png(Figure 6-5. MHC Merge Tool)!
+Figure 6-5. MHC Merge Tool
  
 h1. Generated Source and Header Files
 
 The generated code will be included in the active MPLAB® X IDE Project as shown in the below image. The header files are shown on the top and source files are shown on the bottom.
 
-Note: In the image below, the icons are used to organize the project virtual organization of files, not an actual one.
+*Note:* In the image below, the icons are used to organize the project virtual organization of files, not an actual one.
 
-Figure 7-1. Project Area
 !images/mhc_user_guide/figure_7.1.png(Figure 7.1)!
+Figure 7-1. Project Area
  
 The following table provides the Header and Source files generated from the sample project:
 
