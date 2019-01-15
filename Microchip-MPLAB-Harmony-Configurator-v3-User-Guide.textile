@@ -173,6 +173,7 @@ Follow these steps to launch the MHC:
   Figure 3-14. MHC Main Window (Sample Project)
 
 h1. Operating Areas
+
 The MHC Graphical User Interface consists of following six major operating areas.
 
 * Active Components: Displays activated/instantiated components.
