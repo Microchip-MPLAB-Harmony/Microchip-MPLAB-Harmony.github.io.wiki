@@ -15,7 +15,7 @@
 <p style="text-align:center;">
   <table>
     <tr>
-      Install the "MPLAB (R) X IDE":https://www.microchip.com/mplabx and the "MPLAB Harmony 3 Configurator":"https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide (MHC) plugin to get started.  The MHC provides a convenient downloader for cloning MPLAB Harmony 3 packages so that you can quickly "Create your first project with Harmony 3 CSP":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-Your-First-Peripheral-Library-Project.  Afterwards, be sure to download and explore other MPLAB Harmony 3 packages and learn how to develop powerful firmware applications for Microhchip 32-bit Microcontrollers.
+      Install the "MPLAB (R) X IDE":https://www.microchip.com/mplabx and the "MPLAB Harmony 3 Configurator":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide (MHC) plugin to get started.  The MHC provides a convenient downloader for cloning MPLAB Harmony 3 packages so that you can quickly "Create your first project with Harmony 3 CSP":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-Your-First-Peripheral-Library-Project.  Afterwards, be sure to download and explore other MPLAB Harmony 3 packages and learn how to develop powerful firmware applications for Microhchip 32-bit Microcontrollers.
     </tr>
   </table>
 </p>
