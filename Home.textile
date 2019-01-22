@@ -1,5 +1,27 @@
-!=images/microchip_mplab_harmony_logo.png!
-
-Welcome to Microchip MPLAB Harmony v3 wiki!
-
-Let's get started with "Harmony Configurator":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide and "Create your first basic project with Harmony 3 CSP":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-Your-First-Peripheral-Library-Project for a good out-of-the-box experience.
+<p style="text-align:center;">
+<table>
+  <tr>
+    <td style="text-align:right;">
+      !=images/microchip_mplab_harmony_logo.png!
+    </td>
+    <td><h1>
+      Welcome to the Microchip (R)
+      MPLAB (R) Harmony 3 wiki!</h1>
+      MPLAB Harmony 3 is an extension of the MPLAB (R) ecosystem for creating embedded firmware solutions for 32-bit Microchip devices.
+    </td>
+  </tr>
+</table>
+</p>
+<p style="text-align:center;">
+  <table>
+    <tr>
+      Install the "MPLAB (R) X IDE":https://www.microchip.com/mplabx and the "MPLAB Harmony 3 Configurator":"https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide (MHC) plugin to get started.  The MHC provides a convenient downloader for cloning MPLAB Harmony 3 packages so that you can quickly "Create your first project with Harmony 3 CSP":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-Your-First-Peripheral-Library-Project.  Afterwards, be sure to download and explore other MPLAB Harmony 3 packages and learn how to develop powerful firmware applications for Microhchip 32-bit Microcontrollers.
+    </tr>
+  </table>
+</p>
+<p style="text-align:center;">
+!=images/microchip_mplab_harmony_downloader.png!
+</p>
+<p style="text-align:center;">
+!=images/microchip_mplab_harmony_packages.png!
+</p>
