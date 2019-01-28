@@ -4,7 +4,9 @@ The purpose of this tutorial is to show you how to use MPLAB® Harmony 3 to crea
 This tutorial focuses on direct use of MPLAB® Harmony peripheral libraries to build an application.  If you are interested in using interoperable MPLAB® Harmony drivers, services, or middleware in your application, please see "Creating Your First Project - Harmony" when you've finished with this tutorial.
 The application can be defined by the following flowchart:
 
-p=. !/images/getting_started/flowchart.png(ICD4 connection)!
+p=. !images/getting_started/flowchart.png!
+
+!=images/getting_started/flowchart.png!
 
 h1. Required Software
 
@@ -22,7 +24,7 @@ The instructions in this tutorial use "SAMC21N Xplained Pro Evaluation Kit":http
 * Connect SAMC21N Xplained Pro Evaluation Kit Cortex Debug port to MPLAB® ICD4 with help of JTAG interface
 * Conn MPLAB® ICD4 to PC using a mini USB cable
 
-p=. !/images/getting_started/ICD4_connection.png(ICD4 connection)!
+p=. !images/getting_started/ICD4_connection.png(ICD4 connection)!
 
 h1. Procedure
 
@@ -31,45 +33,45 @@ The following are the steps to create, generate, build and flash LED Blinking ap
 h1. Create a new project
 
 # Open the MPLAB® X IDE.
-# Create a New Project by clicking the New Project icon !/images/getting_started/btn_new_project.png! or by selecting File > New Project.
+# Create a New Project by clicking the New Project icon !images/getting_started/btn_new_project.png! or by selecting File > New Project.
 # In the New Project window select 32-Bit MPLAB® Harmony 3 Project.
 # Click **Next**.
-  !/images/getting_started/new_project_step1.png!
+  !images/getting_started/new_project_step1.png!
   **Note:** If 32-Bit MPLAB® Harmony 3 Project is not displayed, please download and install the MPLAB® Harmony 3 Configurator before continuing with these steps.
 # Enter the path to the folder in which you downloaded the MPLAB Harmony 3 packages in the Framework Path edit box.
-  !/images/getting_started/new_project_step2.png!
+  !images/getting_started/new_project_step2.png!
 # In the Project Setting dialog window, fill in or select the information needed as follows:
 ** Location: Create a **"MyBlinky"** folder in the location of your choice.
 ** Folder: Project Folder name i.e. **"sam_c21n_xpro"**
 ** Name: Project Name i.e. **"my_blinky_sam_c21n_xpro"**
-  !/images/getting_started/new_project_step3.png!
+  !images/getting_started/new_project_step3.png!
 # In the Configuration Settings dialog window, enter the configuration name as **"sam_c21n_xpro"** and select the Target Device **ATSAMC21N18A** from the drop-down menu as shown below.
-  !/images/getting_started/new_project_step4.png!
+  !images/getting_started/new_project_step4.png!
 # Click **Finish**.
 # When the Configuration Database Setup dialog appears, just click **Launch** as shown below to open MPLAB® Harmony Configurator plugin. If the below dialog window doesn't appear then MHC can be launched by selecting **MPLAB® Harmony 3 Configurator** under Tools ? Embedded.
-  !/images/getting_started/new_project_step5.png!
+  !images/getting_started/new_project_step5.png!
 
 h1. Setup MPLAB® Harmony Project Configurator to Generate Code
 
 # From the **"Available Components"** panel of MHC (on the left side of the MHC window), drag and drop the TC0 peripheral into the Components Graph:
-  !/images/getting_started/setup_step1.png!
+  !images/getting_started/setup_step1.png!
 # Click on the **"TC0"** component and configure as below and in the figure:
 ** Select Prescaler value to **"Prescaler: GCLK_TC/1024"**
 ** Set Timer Period (Milli Sec) to **"500"**
-  !/images/getting_started/setup_step2.png!
+  !images/getting_started/setup_step2.png!
   This will toggle the LED every 0.5 seconds, producing a LED blink every second.
 # Launch the Pin Configuration manager from the MHC's Tools menu:
-  !/images/getting_started/setup_step3.png!
+  !images/getting_started/setup_step3.png!
 # Setup pin **"PC05"** as the board's LED, set custom name as **"LED"** and Direction as **"Out"**:
-  !/images/getting_started/setup_step4.png!
+  !images/getting_started/setup_step4.png!
   This is necessary because the project doesn't use a Board Support Package (BSP).
 # Generate the application's code for the first time.
-* Select the Generate Code button of MHC's window !/images/getting_started/btn_generate.png!
+* Select the Generate Code button of MHC's window !images/getting_started/btn_generate.png!
 * Save the project's configuration (any name will do for the .xml file):
-  !=/images/getting_started/setup_step5.png!
-  !=/images/getting_started/setup_step6.png!
+  !=images/getting_started/setup_step5.png!
+  !=images/getting_started/setup_step6.png!
 * Select default as the Merge Strategy (i.e. USER_ALL) and click **Generate**
-  !/images/getting_started/setup_step7.png!
+  !images/getting_started/setup_step7.png!
   Now the project's initial software has been configured.
   **Note:** Here is a brief explanation of the different merge strategies that are available:
     **ALL:** The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
@@ -90,7 +92,7 @@ The following table describes the Header and **Source files** generated from the
 
 If you click on the Files tab you will see the actual organization of these files on your drive:
 
-p=. !/images/getting_started/setup_step9.png!
+p=. !images/getting_started/setup_step9.png!
 
 h1. Adding Code to main.c
 
@@ -140,18 +142,18 @@ int main ( void )
 p.
 
 If you do a control click on **"LED_Toggle()"** the editor will bring up where this token is defined in the file plib_port.h:
-!=/images/getting_started/code1.png!
+!=images/getting_started/code1.png!
 
-!=/images/getting_started/code2.png!
+!=images/getting_started/code2.png!
 
 h1. Upload project to SAMC21N Xplained pro Evaluation Kit
 
 # Do a right mouse click on the project's name and bring up the Project Properties dialog:
-  !=/images/getting_started/upload1.png!
+  !=images/getting_started/upload1.png!
 # Select the debugger (ICD 4) and the XC32 compiler (here v2.15). Then hit OK.
-  !=/images/getting_started/upload2.png!
+  !=images/getting_started/upload2.png!
 # Build and run the project: The board's LED should flash with a 1 second period
-  !=/images/getting_started/upload3.png!
+  !=images/getting_started/upload3.png!
 
 We have now implemented a heartbeat for future applications. The LED blinking indicates that the application hasn't frozen or isn't stuck in a while(1){} loop (e.g.: assert or exception).
 
