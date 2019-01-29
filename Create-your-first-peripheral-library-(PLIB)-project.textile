@@ -4,7 +4,7 @@ The purpose of this tutorial is to show you how to use MPLAB® Harmony 3 to crea
 This tutorial focuses on direct use of MPLAB® Harmony peripheral libraries to build an application.  If you are interested in using interoperable MPLAB® Harmony drivers, services, or middleware in your application, please see "Creating Your First Project - Harmony" when you've finished with this tutorial.
 The application can be defined by the following flowchart:
 
-p=. !images/getting_started/flowchart.png!
+|-. !images/getting_started/flowchart.png!|
 
 h1. Required Software
 
