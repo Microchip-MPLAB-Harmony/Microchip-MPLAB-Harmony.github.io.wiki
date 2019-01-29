@@ -96,6 +96,7 @@ h1. Adding Code to main.c
 
 Double click on main.c to bring up an editor window and add the following code shown in red:
 
+<pre>
 <code>
 #include "definitions.h"                // SYS function prototypes
 
@@ -137,6 +138,7 @@ int main ( void )
     return EXIT_FAILURE;
 }
 </code>
+</pre>
 
 If you do a control click on **"LED_Toggle()"** the editor will bring up where this token is defined in the file plib_port.h:
 !=images/getting_started/code1.png!
