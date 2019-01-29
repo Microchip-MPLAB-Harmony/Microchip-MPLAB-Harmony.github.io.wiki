@@ -6,8 +6,6 @@ The application can be defined by the following flowchart:
 
 p=. !images/getting_started/flowchart.png!
 
-!=images/getting_started/flowchart.png!
-
 h1. Required Software
 
 The instructions in this tutorial assume that you have already installed following software.
