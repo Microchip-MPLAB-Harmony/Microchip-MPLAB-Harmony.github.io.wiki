@@ -96,11 +96,10 @@ h1. Adding Code to main.c
 
 Double click on main.c to bring up an editor window and add the following code shown in red:
 
-<pre>
-<code>
-#include "definitions.h"                // SYS function prototypes
+<pre><code>
+<em style="color: green;">#include "definitions.h" // SYS function prototypes</em>
 
-static bool volatile bToggleLED = false;
+<span style="color:red;">static bool volatile bToggleLED = false;</span>
 
 // This function is called after period expires
 void TC0_CH0_TimerInterruptHandler(TC_TIMER_STATUS status, uintptr_t context)
@@ -137,8 +136,7 @@ int main ( void )
     // Execution should not come here during normal operation
     return EXIT_FAILURE;
 }
-</code>
-</pre>
+</code></pre>
 
 If you do a control click on **"LED_Toggle()"** the editor will bring up where this token is defined in the file plib_port.h:
 !=images/getting_started/code1.png!
