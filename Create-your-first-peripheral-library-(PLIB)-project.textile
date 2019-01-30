@@ -94,12 +94,12 @@ p=. !images/getting_started/setup_step9.png!
 
 h1. Adding Code to main.c
 
-Double click on main.c to bring up an editor window and add the following code shown in red:
+Double click on main.c to bring up an editor window and update it to obtain the following code:
 
-<pre><code>
-<em style="color: green;">#include "definitions.h" // SYS function prototypes</em>
+```java
+#include "definitions.h" // SYS function prototypes
 
-<span style="color:red;">static bool volatile bToggleLED = false;</span>
+static bool volatile bToggleLED = false;
 
 // This function is called after period expires
 void TC0_CH0_TimerInterruptHandler(TC_TIMER_STATUS status, uintptr_t context)
@@ -136,7 +136,7 @@ int main ( void )
     // Execution should not come here during normal operation
     return EXIT_FAILURE;
 }
-</code></pre>
+```
 
 If you do a control click on **"LED_Toggle()"** the editor will bring up where this token is defined in the file plib_port.h:
 !=images/getting_started/code1.png!
