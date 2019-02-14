@@ -1,0 +1,87 @@
+h1. MPLAB® Harmony 3 Device Family Support
+
+The following tables summarize which MPLAB® Harmony 3 repositories contain support for
+each supported Microchip® 32-bit device family.  Refer to the read-me file and associated
+release notes for each individual repository for additional details.
+
+h2. Device and Hardware Support
+
+The following packages provide basic device and peripheral configuration support and
+support for Microchip® hardware development tools and boards.
+
+<!-- Header Row, followed by device-support rows - keep it alphabetical. -->
+|_. __Device Family__
+|_. "bootloader":https://github.com/Microchip-MPLAB-Harmony/bootloader
+|_. "bsp":https://github.com/Microchip-MPLAB-Harmony/bsp
+|_. "dev_packs":https://github.com/Microchip-MPLAB-Harmony/dev_packs
+|_. "core":https://github.com/Microchip-MPLAB-Harmony/core
+|_. "csp":https://github.com/Microchip-MPLAB-Harmony/csp
+|
+|_. SAM C20/C21
+|=.     <!-- bootloader -->
+|=. Yes <!-- bsp -->
+|=. Yes <!-- dev_packs -->
+|=. Yes <!-- core -->
+|=. Yes <!-- csp -->
+|
+|_. SAM D20/D21
+|=.     <!-- bootloader -->
+|=. Yes <!-- bsp -->
+|=. Yes <!-- dev_packs -->
+|=. Yes <!-- core -->
+|=. Yes <!-- csp -->
+|
+|_. SAM S70/E70/V70/V71
+|=.     <!-- bootloader -->
+|=. Yes <!-- bsp -->
+|=. Yes <!-- dev_packs -->
+|=. Yes <!-- core -->
+|=. Yes <!-- csp -->
+|
+
+h2. Middleware Support
+
+The following packages provide powerful middleware library stacks for the capabilities
+required by today's embedded devices.
+
+<!-- Header Row, followed by device-support rows - keep it alphabetical. -->
+|_. __Device Family__
+|_. "audio":https://github.com/Microchip-MPLAB-Harmony/audio
+|_. "bt":https://github.com/Microchip-MPLAB-Harmony/bt
+|_. "crypto":https://github.com/Microchip-MPLAB-Harmony/crypto
+|_. "gfx":https://github.com/Microchip-MPLAB-Harmony/gfx
+|_. "gfx_apps":https://github.com/Microchip-MPLAB-Harmony/gfx_apps
+|_. "motor_control":https://github.com/Microchip-MPLAB-Harmony/motor_control
+|_. "net":https://github.com/Microchip-MPLAB-Harmony/net
+|_. "usb":https://github.com/Microchip-MPLAB-Harmony/usb
+|
+|_. SAM C20/C21
+|=. Yes <!-- audio -->
+|=. Yes <!-- bt -->
+|=. Yes <!-- crypto -->
+|=. Yes <!-- gfx -->
+|=. Yes <!-- gfx_apps -->
+|=. Yes <!-- motor_control -->
+|=. Yes <!-- net -->
+|=. Yes <!-- usb -->
+|
+|_. SAM D20/D21
+|=. Yes <!-- audio -->
+|=. Yes <!-- bt -->
+|=. Yes <!-- crypto -->
+|=. Yes <!-- gfx -->
+|=. Yes <!-- gfx_apps -->
+|=. Yes <!-- motor_control -->
+|=. Yes <!-- net -->
+|=. Yes <!-- usb -->
+|
+|_. SAM S70/E70/V70/V71
+|=. Yes <!-- audio -->
+|=. Yes <!-- bt -->
+|=. Yes <!-- crypto -->
+|=. Yes <!-- gfx -->
+|=. Yes <!-- gfx_apps -->
+|=. Yes <!-- motor_control -->
+|=. Yes <!-- net -->
+|=. Yes <!-- usb -->
+|
