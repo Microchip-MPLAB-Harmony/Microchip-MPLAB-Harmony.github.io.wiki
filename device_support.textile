@@ -17,54 +17,26 @@ support for Microchip® hardware development tools and boards.
 |_. "core":https://github.com/Microchip-MPLAB-Harmony/core
 |_. "csp":https://github.com/Microchip-MPLAB-Harmony/csp
 |
-|_. PIC32CZ DA70
+|_. SAM A5D2
 |=.     <!-- bootloader -->
 |=.     <!-- bsp -->
 |=.     <!-- dev_packs -->
 |=.     <!-- core -->
 |=.     <!-- csp -->
 |
-|_. PIC32MK
-|=.     <!-- bootloader -->
-|=.     <!-- bsp -->
-|=.     <!-- dev_packs -->
-|=.     <!-- core -->
-|=.     <!-- csp -->
-|
-|_. PIC32MX
-|=.     <!-- bootloader -->
-|=.     <!-- bsp -->
-|=.     <!-- dev_packs -->
-|=.     <!-- core -->
-|=.     <!-- csp -->
-|
-|_. PIC32MZ DA rev Bx
-|=.     <!-- bootloader -->
-|=.     <!-- bsp -->
-|=.     <!-- dev_packs -->
-|=.     <!-- core -->
-|=.     <!-- csp -->
-|
-|_. PIC32MZ EF
-|=.     <!-- bootloader -->
-|=.     <!-- bsp -->
-|=.     <!-- dev_packs -->
-|=.     <!-- core -->
-|=.     <!-- csp -->
-|
-|_. SAM C20/C21
+|_. SAM S70/E70/V70/V71
 |=.     <!-- bootloader -->
 |=. Yes <!-- bsp -->
 |=. Yes <!-- dev_packs -->
 |=. Yes <!-- core -->
 |=. Yes <!-- csp -->
 |
-|_. SAM D20/D21
+|_. SAM G55
 |=.     <!-- bootloader -->
-|=. Yes <!-- bsp -->
-|=. Yes <!-- dev_packs -->
-|=. Yes <!-- core -->
-|=. Yes <!-- csp -->
+|=.     <!-- bsp -->
+|=.     <!-- dev_packs -->
+|=.     <!-- core -->
+|=.     <!-- csp -->
 |
 |_. SAM D5x/E5x
 |=.     <!-- bootloader -->
@@ -73,7 +45,21 @@ support for Microchip® hardware development tools and boards.
 |=.     <!-- core -->
 |=.     <!-- csp -->
 |
-|_. SAM G55
+|_. SAM D20/D21
+|=.     <!-- bootloader -->
+|=. Yes <!-- bsp -->
+|=. Yes <!-- dev_packs -->
+|=. Yes <!-- core -->
+|=. Yes <!-- csp -->
+|
+|_. SAM C20/C21
+|=.     <!-- bootloader -->
+|=. Yes <!-- bsp -->
+|=. Yes <!-- dev_packs -->
+|=. Yes <!-- core -->
+|=. Yes <!-- csp -->
+|
+|_. SAM L21/L22
 |=.     <!-- bootloader -->
 |=.     <!-- bsp -->
 |=.     <!-- dev_packs -->
@@ -87,19 +73,33 @@ support for Microchip® hardware development tools and boards.
 |=.     <!-- core -->
 |=.     <!-- csp -->
 |
-|_. SAM L21/L22
+|_. PIC32 MZ DA
 |=.     <!-- bootloader -->
 |=.     <!-- bsp -->
 |=.     <!-- dev_packs -->
 |=.     <!-- core -->
 |=.     <!-- csp -->
 |
-|_. SAM S70/E70/V70/V71
+|_. PIC32 MK
 |=.     <!-- bootloader -->
-|=. Yes <!-- bsp -->
-|=. Yes <!-- dev_packs -->
-|=. Yes <!-- core -->
-|=. Yes <!-- csp -->
+|=.     <!-- bsp -->
+|=.     <!-- dev_packs -->
+|=.     <!-- core -->
+|=.     <!-- csp -->
+|
+|_. PIC32 MZ EF
+|=.     <!-- bootloader -->
+|=.     <!-- bsp -->
+|=.     <!-- dev_packs -->
+|=.     <!-- core -->
+|=.     <!-- csp -->
+|
+|_. PIC32 MX
+|=.     <!-- bootloader -->
+|=.     <!-- bsp -->
+|=.     <!-- dev_packs -->
+|=.     <!-- core -->
+|=.     <!-- csp -->
 |
 
 h2. Middleware Support
@@ -118,7 +118,7 @@ required by today's embedded devices.
 |_. "net":https://github.com/Microchip-MPLAB-Harmony/net
 |_. "usb":https://github.com/Microchip-MPLAB-Harmony/usb
 |
-|_. PIC32CZ DA70
+|_. SAM A5D2
 |=.     <!-- audio -->
 |=.     <!-- bt -->
 |=.     <!-- crypto -->
@@ -128,57 +128,17 @@ required by today's embedded devices.
 |=.     <!-- net -->
 |=.     <!-- usb -->
 |
-|_. PIC32MK
-|=.     <!-- audio -->
-|=.     <!-- bt -->
-|=.     <!-- crypto -->
-|=.     <!-- gfx -->
-|=.     <!-- gfx_apps -->
-|=.     <!-- motor_control -->
-|=.     <!-- net -->
-|=.     <!-- usb -->
+|_. SAM S70/E70/V70/V71
+|=. Yes <!-- audio -->
+|=. Yes <!-- bt -->
+|=. Yes <!-- crypto -->
+|=. Yes <!-- gfx -->
+|=. Yes <!-- gfx_apps -->
+|=. Yes <!-- motor_control -->
+|=. Yes <!-- net -->
+|=. Yes <!-- usb -->
 |
-|_. PIC32MX
-|=.     <!-- audio -->
-|=.     <!-- bt -->
-|=.     <!-- crypto -->
-|=.     <!-- gfx -->
-|=.     <!-- gfx_apps -->
-|=.     <!-- motor_control -->
-|=.     <!-- net -->
-|=.     <!-- usb -->
-|
-|_. PIC32MZ EF
-|=.     <!-- audio -->
-|=.     <!-- bt -->
-|=.     <!-- crypto -->
-|=.     <!-- gfx -->
-|=.     <!-- gfx_apps -->
-|=.     <!-- motor_control -->
-|=.     <!-- net -->
-|=.     <!-- usb -->
-|
-|_. PIC32MK
-|=.     <!-- audio -->
-|=.     <!-- bt -->
-|=.     <!-- crypto -->
-|=.     <!-- gfx -->
-|=.     <!-- gfx_apps -->
-|=.     <!-- motor_control -->
-|=.     <!-- net -->
-|=.     <!-- usb -->
-|
-|_. SAM C20/C21
-|=.     <!-- audio -->
-|=.     <!-- bt -->
-|=.     <!-- crypto -->
-|=.     <!-- gfx -->
-|=.     <!-- gfx_apps -->
-|=.     <!-- motor_control -->
-|=.     <!-- net -->
-|=.     <!-- usb -->
-|
-|_. SAM D20/D21
+|_. SAM G55
 |=.     <!-- audio -->
 |=.     <!-- bt -->
 |=.     <!-- crypto -->
@@ -198,7 +158,7 @@ required by today's embedded devices.
 |=.     <!-- net -->
 |=.     <!-- usb -->
 |
-|_. SAM G55
+|_. SAM D20/D21
 |=.     <!-- audio -->
 |=.     <!-- bt -->
 |=.     <!-- crypto -->
@@ -208,7 +168,7 @@ required by today's embedded devices.
 |=.     <!-- net -->
 |=.     <!-- usb -->
 |
-|_. SAM L10/L11
+|_. SAM C20/C21
 |=.     <!-- audio -->
 |=.     <!-- bt -->
 |=.     <!-- crypto -->
@@ -228,13 +188,53 @@ required by today's embedded devices.
 |=.     <!-- net -->
 |=.     <!-- usb -->
 |
-|_. SAM S70/E70/V70/V71
-|=. Yes <!-- audio -->
-|=. Yes <!-- bt -->
-|=. Yes <!-- crypto -->
-|=. Yes <!-- gfx -->
-|=. Yes <!-- gfx_apps -->
-|=. Yes <!-- motor_control -->
-|=. Yes <!-- net -->
-|=. Yes <!-- usb -->
+|_. SAM L10/L11
+|=.     <!-- audio -->
+|=.     <!-- bt -->
+|=.     <!-- crypto -->
+|=.     <!-- gfx -->
+|=.     <!-- gfx_apps -->
+|=.     <!-- motor_control -->
+|=.     <!-- net -->
+|=.     <!-- usb -->
+|
+|_. PIC32 MZ DA
+|=.     <!-- audio -->
+|=.     <!-- bt -->
+|=.     <!-- crypto -->
+|=.     <!-- gfx -->
+|=.     <!-- gfx_apps -->
+|=.     <!-- motor_control -->
+|=.     <!-- net -->
+|=.     <!-- usb -->
+|
+|_. PIC32 MK
+|=.     <!-- audio -->
+|=.     <!-- bt -->
+|=.     <!-- crypto -->
+|=.     <!-- gfx -->
+|=.     <!-- gfx_apps -->
+|=.     <!-- motor_control -->
+|=.     <!-- net -->
+|=.     <!-- usb -->
+|
+|_. PIC32 MZ EF
+|=.     <!-- audio -->
+|=.     <!-- bt -->
+|=.     <!-- crypto -->
+|=.     <!-- gfx -->
+|=.     <!-- gfx_apps -->
+|=.     <!-- motor_control -->
+|=.     <!-- net -->
+|=.     <!-- usb -->
+|
+|_. PIC32 MX
+|=.     <!-- audio -->
+|=.     <!-- bt -->
+|=.     <!-- crypto -->
+|=.     <!-- gfx -->
+|=.     <!-- gfx_apps -->
+|=.     <!-- motor_control -->
+|=.     <!-- net -->
+|=.     <!-- usb -->
 |
