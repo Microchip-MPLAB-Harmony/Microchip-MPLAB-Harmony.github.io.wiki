@@ -1,6 +1,4 @@
-|/2. !images/microchip_mplab_harmony_logo.png!
-|^. <h1>Welcome to the Microchip® MPLAB® Harmony 3!</h1>|
-|-. *MPLAB® Harmony 3 is an extension of the MPLAB® ecosystem for creating embedded firmware solutions for 32-bit Microchip devices.*|
+|-. !images/microchip_mplab_harmony_logo.png! |^. <h1>Welcome to the Microchip® MPLAB® Harmony 3!</h1> *MPLAB® Harmony 3 is an extension of the MPLAB® ecosystem for creating embedded firmware solutions for 32-bit Microchip devices.* |
 
 MPLAB Harmony 3 provides a Chip Support Package (CSP), core hardware abstraction libraries, extensive middleware, and a graphical configuration tool for development of C language embedded software for Microchip 32-bit microcontrollers and microprocessors.
 
@@ -10,7 +8,7 @@ By default, core and middleware libraries utilize Amazon FreeRTOS (a:FreeRTOS), 
 
 Refer to the following Webpages for more information on MPLAB Harmony 3 and on which devices it supports.
 * "Microchip MPLAB Harmony":https://www.microchip.com/mplab/mplab-harmony
-* "Microchip 32-bit Device Support":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support
+* "Microchip 32-bit Device Support":device_support.textile
 
 Refer to the following Webpages for more information on Microchip 32-bit microcontrollers, microprocessors, and development tools.
 * "Microchip 32-bit MCUs":https://www.microchip.com/design-centers/32-bit
@@ -50,7 +48,7 @@ Once you have created your first MPLAB Harmony core project, you’re ready to b
 * "MPLAB Harmony 3 Cryptography Wiki":https://github.com/Microchip-MPLAB-Harmony/crypto/wiki
 * "MPLAB Harmony 3 Graphics Wiki":https://github.com/Microchip-MPLAB-Harmony/gfx/wiki
 * "MPLAB Harmony 3 Motor Control Wiki":https://github.com/Microchip-MPLAB-Harmony/motor_control/wiki
-* "MPLAB Harmony 3 Networking (TCP/IP) Wiki":Lhttps://github.com/Microchip-MPLAB-Harmony/net/wiki
+* "MPLAB Harmony 3 Networking (TCP/IP) Wiki":https://github.com/Microchip-MPLAB-Harmony/net/wiki
 * "MPLAB Harmony 3 USB Wiki":https://github.com/Microchip-MPLAB-Harmony/usb/wiki
 
 h2. Getting Help
