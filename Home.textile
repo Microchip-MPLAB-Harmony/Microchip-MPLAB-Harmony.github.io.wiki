@@ -8,7 +8,7 @@ By default, core and middleware libraries utilize Amazon FreeRTOS (a:FreeRTOS), 
 
 Refer to the following Webpages for more information on MPLAB Harmony 3 and on which devices it supports.
 * "Microchip MPLAB Harmony":https://www.microchip.com/mplab/mplab-harmony
-* "Microchip 32-bit Device Support":device_support.md
+* "Microchip 32-bit Device Support":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support
 
 Refer to the following Webpages for more information on Microchip 32-bit microcontrollers, microprocessors, and development tools.
 * "Microchip 32-bit MCUs":https://www.microchip.com/design-centers/32-bit
