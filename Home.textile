@@ -1,4 +1,4 @@
-|-. !images/microchip_mplab_harmony_logo.png! |^. <h1>Welcome to the Microchip® MPLAB® Harmony 3!</h1> *MPLAB® Harmony 3 is an extension of the MPLAB® ecosystem for creating embedded firmware solutions for 32-bit Microchip devices.* |
+|-. !images/microchip_mplab_harmony_logo.png! |^. <h1>Welcome to Microchip® MPLAB® Harmony 3!</h1> *MPLAB® Harmony 3 is an extension of the MPLAB® ecosystem for creating embedded firmware solutions for 32-bit Microchip devices.* |
 
 MPLAB Harmony 3 provides a Chip Support Package (CSP), core hardware abstraction libraries, extensive middleware, and a graphical configuration tool for development of C language embedded software for Microchip 32-bit microcontrollers and microprocessors.
 
