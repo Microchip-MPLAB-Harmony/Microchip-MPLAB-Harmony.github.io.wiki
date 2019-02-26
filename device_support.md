@@ -16,7 +16,7 @@ and support for Microchip® hardware development tools and boards.
 
 | **Device Family**   | [MPLAB X](https://www.microchip.com/mplab/mplab-x-ide) | [at91bootstrap](https://github.com/Microchip-MPLAB-Harmony/at91bootstrap) | [bsp](https://github.com/Microchip-MPLAB-Harmony/bsp) | [dev_packs](https://github.com/Microchip-MPLAB-Harmony/dev_packs) | [core](https://github.com/Microchip-MPLAB-Harmony/core) | [csp](https://github.com/Microchip-MPLAB-Harmony/csp) |
 |:---                 |  :---:  |     :---:     |:---:|   :---:   | :---: |:---:|
-| SAM A5D2            |         |      Yes      |     |           |       |     |
+| SAM A5D2            |         |      Yes      | Yes |           |       |     |
 | SAM S70/E70/V70/V71 |   Yes   |               | Yes |    Yes    |  Yes  |     |
 | SAM G55             |         |               |     |           |       |     |
 | SAM D5x/E5x         |         |               |     |           |       |     |
