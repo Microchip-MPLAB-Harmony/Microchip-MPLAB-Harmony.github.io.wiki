@@ -337,15 +337,15 @@ h1. Generating Code
 
 The previous sections of this document cover installing MHC and operating areas. The following sections cover basic MHC operations and code generation process, which helps users to setup and configure MHC according to their needs.
 
-h2. Selecting and Configurating Modules
+h2. Selecting and Configuring Modules
 
 After opening the MHC, the peripheral and library modules can be added to the project by following these steps:
 # In the Available Components Area, select the peripheral or library module which needs to be configured by clicking on the module’s name. See below image.
 # Configure the peripheral as required for the application in the Configuration Options Area.
 # Configure the pins in the Pin Manager depending on the application requirements.
 
-!images/mhc_user_guide/figure_6.1.png(Figure 6-1. Configurating Modules)!
-Figure 6-1. Configurating Modules
+!images/mhc_user_guide/figure_6.1.png(Figure 6-1. Configuring Modules)!
+Figure 6-1. Configuring Modules
 
 h2. Code Generation
 
