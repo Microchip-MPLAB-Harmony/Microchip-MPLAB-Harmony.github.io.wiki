@@ -19,7 +19,7 @@ and support for Microchip® hardware development tools and boards.
 | SAM A5D2            |         |      Yes      | Yes |    Yes    |  Yes  | Yes |
 | SAM S70/E70/V70/V71 |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | SAM G55             |         |               |     |           |       |     |
-| SAM D5x/E5x         |   Yes   |               |     |           |       |     |
+| SAM D5x/E5x         |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | SAM D20/D21         |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | SAM C20/C21         |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | SAM L21/L22         |         |               |     |           |       |     |
