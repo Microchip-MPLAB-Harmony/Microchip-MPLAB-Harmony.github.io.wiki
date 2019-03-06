@@ -16,17 +16,17 @@ and support for Microchip® hardware development tools and boards.
 
 | **Device Family**   | [MPLAB X](https://www.microchip.com/mplab/mplab-x-ide) | [at91bootstrap](https://github.com/Microchip-MPLAB-Harmony/at91bootstrap) | [bsp](https://github.com/Microchip-MPLAB-Harmony/bsp) | [dev_packs](https://github.com/Microchip-MPLAB-Harmony/dev_packs) | [core](https://github.com/Microchip-MPLAB-Harmony/core) | [csp](https://github.com/Microchip-MPLAB-Harmony/csp) |
 |:---                 |  :---:  |     :---:     |:---:|   :---:   | :---: |:---:|
-| SAM A5D2            |         |      Yes      |     |           |       |     |
+| SAM A5D2            |         |      Yes      | Yes |    Yes    |  Yes  | Yes |
 | SAM S70/E70/V70/V71 |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | SAM G55             |         |               |     |           |       |     |
-| SAM D5x/E5x         |         |               |     |           |       |     |
+| SAM D5x/E5x         |   Yes   |               |     |           |       |     |
 | SAM D20/D21         |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | SAM C20/C21         |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | SAM L21/L22         |         |               |     |           |       |     |
 | SAM L10/L11         |         |               |     |           |       |     |
-| PIC32 MZ DA         |         |               |     |           |       |     |
-| PIC32 MK            |         |               |     |           |       |     |
-| PIC32 MZ EF         |         |               |     |           |       |     |
+| PIC32 MZ DA         |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
+| PIC32 MK            |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
+| PIC32 MZ EF         |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
 | PIC32 MX            |         |               |     |           |       |     |
 
 ## Middleware Support
