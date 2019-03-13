@@ -41,15 +41,15 @@ capabilities required by today's embedded devices.
 
 | **Device Family** | [audio](https://github.com/Microchip-MPLAB-Harmony/audio) | [bt](https://github.com/Microchip-MPLAB-Harmony/bt) | [crypto](https://github.com/Microchip-MPLAB-Harmony/crypto) | [gfx](https://github.com/Microchip-MPLAB-Harmony/gfx) | [gfx_apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) | [motor_control](https://github.com/Microchip-MPLAB-Harmony/motor_control) | [net](https://github.com/Microchip-MPLAB-Harmony/net) | [usb](https://github.com/Microchip-MPLAB-Harmony/usb) |
 |:---                 | :---: | :---: | :---:  | :---: |  :---:   |    :---:     | :---: | :---: |
-| SAM A5D2            |       |       |        |       |          |              |       |       |
+| SAM A5D2            |       |       |  Yes   |       |          |              |  Yes  |       |
 | SAM S70/E70/V70/V71 |  Yes  |  Yes  |  Yes   |  Yes  |   Yes    |     Yes      |  Yes  |  Yes  |
 | SAM G55             |       |       |        |       |          |              |       |       |
-| SAM D5x/E5x         |       |       |        |       |          |              |       |       |
+| SAM D5x/E5x         |       |       |  Yes   |       |          |              |  Yes  |  Yes  |
 | SAM D20/D21         |       |       |        |       |          |              |       |  Yes  |
 | SAM C20/C21         |       |       |        |       |          |              |       |       |
 | SAM L21/L22         |       |       |        |       |          |              |       |       |
 | SAM L10/L11         |       |       |        |       |          |              |       |       |
-| PIC32 MZ DA         |       |       |        |       |          |              |       |       |
+| PIC32 MZ DA         |       |       |        |       |          |              |       |  Yes  |
 | PIC32 MK            |       |       |        |       |          |              |       |       |
-| PIC32 MZ EF         |       |       |        |       |          |              |       |       |
+| PIC32 MZ EF         |       |       |        |       |          |              |       |  Yes  |
 | PIC32 MX            |       |       |        |       |          |              |       |       |
