@@ -46,7 +46,7 @@ capabilities required by today's embedded devices.
 | SAM G55             |       |       |        |       |          |              |       |       |
 | SAM D5x/E5x         |       |       |  Yes   |       |          |              |  Yes  |  Yes  |
 | SAM D20/D21         |       |       |        |       |          |              |       |  Yes  |
-| SAM C20/C21         |       |       |        |       |          |              |       |       |
+| SAM C20/C21         |       |       |        |       |          |     Yes      |       |       |
 | SAM L21/L22         |       |       |        |       |          |              |       |       |
 | SAM L10/L11         |       |       |        |       |          |              |       |       |
 | PIC32 MZ DA         |       |       |        |       |          |              |       |  Yes  |
