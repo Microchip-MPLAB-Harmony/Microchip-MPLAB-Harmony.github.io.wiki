@@ -25,9 +25,16 @@ the MHC running create a new Harmony project under `File->New Configuration`.
 
 ![Project Configuration](./images/a5d2_guide/project_configuration.png)
 
-NOTE: As of the 3.2 release using relative paths in MHC causes issues when
-generating code.  Please uncheck the box marked "Convert to Relative Path for
-Configuration"
+NOTES:
+1. As of the 3.2 release using relative paths in MHC causes issues when
+   generating code.  Please uncheck the box marked "Convert to Relative Path for
+   Configuration"
+2. The diff tool should be configured immediately after tool install, before
+   code generation is attempted, otherwise User changes may be lost.
+   1. Select File > Preferences from the menu.
+   2. Enter the pathname to the executable file for your preferred "diff" tool
+      and click Close.  (Pass command line arguments as {0} {1} and so on.)
+      ![Diff Tool Preferences](./images/a5d2_guide/difftool_preferences.png)
 
 Add the desired plibs, drivers, and system services your application requires
 and configure them accordingly, then generate the code.
