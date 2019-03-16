@@ -2,6 +2,8 @@
 
 "Harmony Configurator v3 User Guide":https://github.com/Microchip-MPLAB-Harmony/mhc/wiki
 
+"Differences between MPLAB Harmony 2 and 3":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/differences_h2_to_h3
+
 "Create Your First Peripheral Library Project with Harmony 3":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project
 
 "Getting started with Harmony 3 on the SAMA5D2":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Getting-started-with-Harmony-3-on-the-SAMA5D2
