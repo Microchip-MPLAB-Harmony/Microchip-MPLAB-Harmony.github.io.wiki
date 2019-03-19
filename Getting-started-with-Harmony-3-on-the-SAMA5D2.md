@@ -77,7 +77,7 @@ configured to use project connections by going to
 
 ![Enable Project Connections](./images/a5d2_guide/project_connections.png)
 
-Create a new empty project in a new direcotry under the firmware directory created by MHC >(e.g. `HarmonyProjects/myApp/firmware/sam_a5d2_xult.IAR/myApp_sam_a5d2_xult.ewp`).
+Create a new empty project in a new direcotry under the firmware directory created by MHC (e.g. `HarmonyProjects/myApp/firmware/sam_a5d2_xult.IAR/myApp_sam_a5d2_xult.ewp`).
 
 ![New Projct](./images/a5d2_guide/new_project.png)
 
