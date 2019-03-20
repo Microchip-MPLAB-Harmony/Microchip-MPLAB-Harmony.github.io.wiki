@@ -42,7 +42,7 @@ library or application that demonstrates the usage and hardware combination in
 which you are most interested.
 
 | Package | Description |
-| --- | --- |
+| :--- | :--- |
 | [audio](https://github.com/Microchip-MPLAB-Harmony/audio) | This repository contains the MPLAB® Harmony 3 Audio Package (Audio). The audio repo supports a free fast to market, audio development environment for Microchip 32-bit SAM and PIC microprocessor devices. |
 | [bt](https://github.com/Microchip-MPLAB-Harmony/bt) | This repository contains the MPLAB® Harmony 3 Bluetooth Package (bt). The bt repo supports a free fast to market, Bluetooth development environment for Microchip 32-bit SAM and PIC microprocessor devices. |
 | [crypto](https://github.com/Microchip-MPLAB-Harmony/crypto) | This repository contains the crypto module for the MPLAB® Harmony 3 Embedded Software Development Framework. The core module components provide drivers and services with simple to use abstractions of peripherals and shared resources on Microchip 32-bit SAM and PIC devices on which MPLAB Harmony applications and middleware are based. Drivers and services may also provide advanced capabilities like buffer queuing and peripheral sharing. |
