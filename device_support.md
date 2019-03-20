@@ -11,47 +11,43 @@ The following packages provide basic device and peripheral configuration support
 and support for Microchip® hardware development tools and boards.
 
 <!-- Order of Columns:
-| Device Family       | MPLAB X | at92bootstrap | bsp | dev_packs | core  | csp |
+| Device Family | MPLAB X | at92bootstrap | bsp | dev_packs | core  | csp |
 -->
 
-| **Device Family**   | [MPLAB X](https://www.microchip.com/mplab/mplab-x-ide) | [at91bootstrap](https://github.com/Microchip-MPLAB-Harmony/at91bootstrap) | [bsp](https://github.com/Microchip-MPLAB-Harmony/bsp) | [dev_packs](https://github.com/Microchip-MPLAB-Harmony/dev_packs) | [core](https://github.com/Microchip-MPLAB-Harmony/core) | [csp](https://github.com/Microchip-MPLAB-Harmony/csp) |
-|:---                     |  :---:  |     :---:     |:---:|   :---:   | :---: |:---:|
-| SAM A5D2<sup>1</sup>    |         |      Yes      | Yes |    Yes    |  Yes  | Yes |
-| SAM S70/E70/V70/V71     |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
-| SAM G55                 |         |               |     |           |       |     |
-| SAM D5x/E5x<sup>1</sup> |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
-| SAM D20/D21             |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
-| SAM C20/C21             |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
-| SAM L21/L22             |         |               |     |           |       |     |
-| SAM L10/L11             |         |               |     |           |       |     |
-| PIC32 MZ DA<sup>1</sup> |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
-| PIC32 MK<sup>1</sup>    |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
-| PIC32 MZ EF<sup>1</sup> |   Yes   |               | Yes |    Yes    |  Yes  | Yes |
-| PIC32 MX                |         |               |     |           |       |     |
+| **Device Family**  | [MPLAB X](https://www.microchip.com/mplab/mplab-x-ide) | [at91bootstrap](https://github.com/Microchip-MPLAB-Harmony/at91bootstrap) | [bsp](https://github.com/Microchip-MPLAB-Harmony/bsp) | [dev_packs](https://github.com/Microchip-MPLAB-Harmony/dev_packs) | [core](https://github.com/Microchip-MPLAB-Harmony/core) | [csp](https://github.com/Microchip-MPLAB-Harmony/csp) |
+|:---                     |  :---:  | :---: | :---: |   :---:   | :---: | :---: |
+| SAM A5D2<sup>1</sup>    |         |  Yes  |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM S70/E70/V70/V71     |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM G55                 |         |       |       |           |       |       |
+| SAM D5x/E5x<sup>1</sup> |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM D20/D21             |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM C20/C21             |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM L21/L22             |         |       |       |           |       |       |
+| SAM L10/L11             |         |       |       |           |       |       |
+| PIC32 MZ DA<sup>1</sup> |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MK<sup>1</sup>    |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MZ EF<sup>1</sup> |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MX                |         |       |       |           |       |       |
 
 <sup>1</sup> Beta Release
-## Middleware Support
+## Middleware and Applications Support
 
-The following packages provide powerful middleware library stacks for the
-capabilities required by today's embedded devices.
+MPLAB Harmony 3 middleware provides powerful library packages for key
+capabilities required by today's embedded devices.  Middleware is adapted to
+hardware-specific details by driver components.  Drivers are available for many
+Microchip 32-bit devices and development boards.  Applications showcase new
+devices and popular boards and usage models.  Refer to release notes in the 
+middleware repositories linked in the following table to find the middleware
+library or application that demonstrates the usage and hardware combination in
+which you are most interested.
 
-<!-- Order of Columns:
-| Device Family        | audio |  bt  | crypto |  gfx  | gfx_apps | motor_control | net  |  usb  |
--->
-
-| **Device Family** | [audio](https://github.com/Microchip-MPLAB-Harmony/audio) | [bt](https://github.com/Microchip-MPLAB-Harmony/bt) | [crypto](https://github.com/Microchip-MPLAB-Harmony/crypto) | [gfx](https://github.com/Microchip-MPLAB-Harmony/gfx) | [gfx_apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) | [motor_control](https://github.com/Microchip-MPLAB-Harmony/motor_control) | [net](https://github.com/Microchip-MPLAB-Harmony/net) | [usb](https://github.com/Microchip-MPLAB-Harmony/usb) |
-|:---                     | :---: | :---: | :---:  | :---: |  :---:   |    :---:     | :---: | :---: |
-| SAM A5D2<sup>1</sup>    |       |       |  Yes   |  Yes  |   Yes    |              |  Yes  |       |
-| SAM S70/E70/V70/V71     |  Yes  |  Yes  |  Yes   |  Yes  |   Yes    |     Yes      |  Yes  |  Yes  |
-| SAM G55                 |       |       |        |       |          |              |       |       |
-| SAM D5x/E5x<sup>1</sup> |       |       |  Yes   |  Yes  |   Yes    |              |  Yes  |  Yes  |
-| SAM D20/D21             |       |       |        |       |          |              |       |  Yes  |
-| SAM C20/C21             |       |       |        |  Yes  |          |     Yes      |       |       |
-| SAM L21/L22             |       |       |        |       |          |              |       |       |
-| SAM L10/L11             |       |       |        |       |          |              |       |       |
-| PIC32 MZ DA<sup>1</sup> |       |       |        |       |          |              |       |  Yes  |
-| PIC32 MK<sup>1</sup>    |       |       |        |       |          |              |       |       |
-| PIC32 MZ EF<sup>1</sup> |       |       |        |       |          |              |       |  Yes  |
-| PIC32 MX                |       |       |        |       |          |              |       |       |
-
-<sup>1</sup> Beta Release
+| Package | Description |
+| --- | --- |
+| [audio](https://github.com/Microchip-MPLAB-Harmony/audio) | This repository contains the MPLAB® Harmony 3 Audio Package (Audio). The audio repo supports a free fast to market, audio development environment for Microchip 32-bit SAM and PIC microprocessor devices. |
+| [bt](https://github.com/Microchip-MPLAB-Harmony/bt) | This repository contains the MPLAB® Harmony 3 Bluetooth Package (bt). The bt repo supports a free fast to market, Bluetooth development environment for Microchip 32-bit SAM and PIC microprocessor devices. |
+| [crypto](https://github.com/Microchip-MPLAB-Harmony/crypto) | This repository contains the crypto module for the MPLAB® Harmony 3 Embedded Software Development Framework. The core module components provide drivers and services with simple to use abstractions of peripherals and shared resources on Microchip 32-bit SAM and PIC devices on which MPLAB Harmony applications and middleware are based. Drivers and services may also provide advanced capabilities like buffer queuing and peripheral sharing. |
+| [gfx](https://github.com/Microchip-MPLAB-Harmony/gfx) | This repository contains the crypto module for the MPLAB® Harmony 3 Embedded Software Development Framework. The core module components provide drivers and services with simple to use abstractions of peripherals and shared resources on Microchip 32-bit SAM and PIC devices on which MPLAB Harmony applications and middleware are based. Drivers and services may also provide advanced capabilities like buffer queuing and peripheral sharing. |
+| [gfx_apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) | This repository contains the MPLAB® Harmony 3 Graphics Application Package (GFX Apps). GFX Apps are standalone applications which demonstrate of some of the capabilities of Graphics in Harmony 3 for Microchip 32-bit SAM and PIC microprocessor devices. |
+| [motor_control](https://github.com/Microchip-MPLAB-Harmony/motor_control) | This repository contains the MPLAB® Harmony 3 Motor Control demonstrations implemented on Microchip's 32-bit SAM microcontrollers. Users can use these demonstrations as a reference for developing their own motor control applications on Microchip's SAM series of microcontrollers using MPLAB Harmony 3. |
+| [net](https://github.com/Microchip-MPLAB-Harmony/net) | This repository contains the MPLAB® Harmony 3 Network Package (Net). The Net repo provides a free fast to market TCP/IP stack for Microchip 32-bit SAM and PIC microprocessor devices. The repo contains multiple applications that demonstrate communication over TCP/IP using well known protocols like TCP, UDP, HTTP, SMTP, etc. |
+| [usb](https://github.com/Microchip-MPLAB-Harmony/usb) | This repository contains the USB module for the MPLAB® Harmony 3 Embedded Software Development Framework. The USB module components provide USB middleware and drivers. |
