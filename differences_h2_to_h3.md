@@ -1,6 +1,6 @@
 # Differences between MPLAB® Harmony 2 and MPLAB® Harmony 3
 
-This document describes key differences between MPLAB Harmony 2 and MPLAB®
+This document describes key differences between MPLAB® Harmony 2 and MPLAB®
 Harmony 3.
 
 ## Now Supports SAM Devices!
