@@ -39,19 +39,19 @@ callback functions to allow callers to register their own functions receive
 immediate status notification in the interrupt-context. (In MPLAB® Harmony 2, it
 was a device driver's responsibility to implement the ISR.)
 
-As with MPAB® Harmony 2, MPLAB® Harmony 3 PLIBs are still the number one choice
+As with MPLAB® Harmony 2, MPLAB® Harmony 3 PLIBs are still the number one choice
 for users who want simple, direct, and efficient access to peripheral
 functionality without overhead necessary for device-to-device portability,
 operating system compatibility, or now even peripheral-instance indexing.
 
 ## Differences in Drivers and Services
 
-MPLAB Harmony 3 device drivers and system services have been reimplemented to
+MPLAB® Harmony 3 device drivers and system services have been reimplemented to
 utilize the simpler peripheral libraries provided with MPLAB® Harmony 3. This
 results in a more numerous, but lighter weight, set of implementations. It
 also allows for simplifications in the Application Program Interfaces (APIs) for
-MPLAB Harmony 3 drivers and services. Backwards backwards compatibility to
-MPLAB Harmony 2 driver and service APIs is provided by adapters where needed,
+MPLAB® Harmony 3 drivers and services. Backwards backwards compatibility to
+MPLAB® Harmony 2 driver and service APIs is provided by adapters where needed,
 as illustrated by the following diagram.
 
 ![Adapters](./images/differences_h2_to_h3/adapters.png)
@@ -60,7 +60,7 @@ as illustrated by the following diagram.
 [core](https://github.com/Microchip-MPLAB-Harmony/core)
 repository release notes for current status.
 
-Of course, MPLAB Harmony 3 drivers and services provide the same advanced
+Of course, MPLAB® Harmony 3 drivers and services provide the same advanced
 features as they did for MPLAB® Harmony 2. This includes buffer queueing,
 support for shared access to multiple peripheral instances by multiple clients,
 and support for RTOS safety (through the MPLAB Harmony OSAL) wherever these
@@ -91,11 +91,11 @@ and help documentation for any libraries in which you are interested.
 
 There are several differences in the MPLAB Harmony Configurator (MHC) for MPLAB® Harmony 3.  
 
-### MPLAB Harmony 3 Downloader
+### MPLAB® Harmony 3 Downloader
 
-MPLAB Harmony 3 utilizes GitHub for revision control, distribution, and
+MPLAB® Harmony 3 utilizes GitHub for revision control, distribution, and
 installation. Instead of providing a single ever-growing installer executable,
-MPLAB Harmony 3 has split up different modules and layers into different GIT
+MPLAB® Harmony 3 has split up different modules and layers into different GIT
 repositories that are publicly hosted on the
 [Microchip MPLAB® Harmony](https://github.com/Microchip-MPLAB-Harmony)
 GitHub team account. However, users do not need to become Git or GitHub
@@ -141,8 +141,8 @@ and the library module repositories.
 ![H3 Online Docs](./images/differences_h2_to_h3/h3docs.png)
 
 The [www.microchip.com/harmony](http://microchip.com/harmony) website is not
-new. But, the [Welcome to MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) Wiki site and the main
-[MPLAB Harmony 3 User's Guide](https://microchip-mplab-harmony.github.io/) pages
+new. But, the [Welcome to MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) Wiki site and the main
+[MPLAB® Harmony 3 User's Guide](https://microchip-mplab-harmony.github.io/) pages
 are key new documents published online. Also, every module repository provides
 its own instructional Wiki and the API help documentation (still provided in
 PDF, CHM, and HTML formats) is published online along with release notes. See
