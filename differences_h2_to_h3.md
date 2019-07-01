@@ -89,7 +89,7 @@ and help documentation for any libraries in which you are interested.
 
 ## Differences in the MHC GUI
 
-There are several differences in the MPLAB Harmony Configurator (MHC) for MPLAB® Harmony 3.  
+There are several differences in the MPLAB® Harmony Configurator (MHC) for MPLAB® Harmony 3.  
 
 ### MPLAB® Harmony 3 Downloader
 
@@ -133,17 +133,9 @@ simpler and more robust.
 
 ## Online Help
 
-With the transition to GitHub, several new on-line documentation options are
-provided and you're using one of them right now - the
-[MPLAB Harmony 3 Wiki](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki).  The following diagram shows the relationships between these documents
-and the library module repositories.
+With the transition to GitHub, several new on-line documentation options are provided and you're using one of them right now - the [MPLAB® Harmony 3 Wiki](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki). The following diagram shows the relationships between these documents and the library module repositories.
 
 ![H3 Online Docs](./images/differences_h2_to_h3/h3docs.png)
 
-The [www.microchip.com/harmony](http://microchip.com/harmony) website is not
-new. But, the [Welcome to MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) Wiki site and the main
-[MPLAB® Harmony 3 User's Guide](https://microchip-mplab-harmony.github.io/) pages
-are key new documents published online. Also, every module repository provides
-its own instructional Wiki and the API help documentation (still provided in
-PDF, CHM, and HTML formats) is published online along with release notes. See
-links to each module's documentation in its readme.md file.
+The [www.microchip.com/harmony](http://microchip.com/harmony) website is not 
+new. But, the [Welcome to MPLAB® Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) Wiki site and the main [MPLAB® Harmony 3 User's Guide](https://microchip-mplab-harmony.github.io/) pages are key new documents published online. Also, every module repository provides its own instructional Wiki and the API help documentation (still provided in PDF, CHM, and HTML formats) is published online along with release notes. See links to each module's documentation in its readme.md file.
