@@ -1,4 +1,4 @@
-## Getting started with Harmony 3 on the SAMA5D2
+## Getting started with MPLAB® Harmony 3 on the SAMA5D2
 
 The SAMA5D2's ROM boot loader looks for a second stage boot loader in external
 NVM, relocates it to internal SRAM, and executes it.  Harmony uses the
@@ -14,7 +14,7 @@ Next, download the AT91Bootstrap binary from
 and place the boot.bin on the SD card.
 
 The next step is to download the Harmony 3 framework.  This process can be
-automated using the MPLAB Harmony Framework Management Tool.  First clone the
+automated using the MPLAB® Harmony Framework Management Tool.  First clone the
 MHC repository found [here](https://github.com/Microchip-MPLAB-Harmony/mhc) and launch
 the harmony-downloader.jar
 >`java -jar harmony-downloader.jar`.
