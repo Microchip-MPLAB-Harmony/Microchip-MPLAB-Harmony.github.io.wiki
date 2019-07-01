@@ -36,7 +36,7 @@ h1. Create a new project
 # Click **Next**.
   !images/getting_started/new_project_step1.png!
   **Note:** If 32-Bit MPLAB® Harmony 3 Project is not displayed, please download and install the MPLAB® Harmony 3 Configurator before continuing with these steps.
-# Enter the path to the folder in which you downloaded the MPLAB Harmony 3 packages in the Framework Path edit box.
+# Enter the path to the folder in which you downloaded the MPLAB® Harmony 3 packages in the Framework Path edit box.
   !images/getting_started/new_project_step2.png!
 # In the Project Setting dialog window, fill in or select the information needed as follows:
 ** Location: Create a **"MyBlinky"** folder in the location of your choice.
