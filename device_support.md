@@ -11,23 +11,23 @@ The following packages provide basic device and peripheral configuration support
 and support for Microchip hardware development tools and boards.
 
 <!-- Order of Columns:
-| Device Family | MPLAB® X | at92bootstrap | bsp | dev_packs | core  | csp |
+| Device Family | MPLAB® X | bsp | dev_packs | core  | csp |
 -->
 
-| **Device Family**  | [MPLAB® X](https://www.microchip.com/mplab/mplab-x-ide) | [at91bootstrap](https://github.com/Microchip-MPLAB-Harmony/at91bootstrap) | [bsp](https://github.com/Microchip-MPLAB-Harmony/bsp) | [dev_packs](https://github.com/Microchip-MPLAB-Harmony/dev_packs) | [core](https://github.com/Microchip-MPLAB-Harmony/core) | [csp](https://github.com/Microchip-MPLAB-Harmony/csp) |
-|:---                     |  :---:  | :---: | :---: |   :---:   | :---: | :---: |
-| SAM A5D2<sup>1</sup>    |         |  Yes  |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM S70/E70/V70/V71     |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM G55                 |         |       |       |           |       |       |
-| SAM D5x/E5x             |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM D20/D21             |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM C20/C21             |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM L21/L22<sup>1</sup> |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM L10/L11             |         |       |       |           |       |       |
-| PIC32 MZ DA<sup>1</sup> |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| PIC32 MK<sup>1</sup>    |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| PIC32 MZ EF<sup>1</sup> |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
-| PIC32 MX<sup>1</sup>    |   Yes   |       |  Yes  |    Yes    |  Yes  |  Yes  |
+| **Device Family**  | [MPLAB® X](https://www.microchip.com/mplab/mplab-x-ide) | [bsp](https://github.com/Microchip-MPLAB-Harmony/bsp) | [dev_packs](https://github.com/Microchip-MPLAB-Harmony/dev_packs) | [core](https://github.com/Microchip-MPLAB-Harmony/core) | [csp](https://github.com/Microchip-MPLAB-Harmony/csp) |
+|:---                     |  :---:  | :---: |   :---:   | :---: | :---: |
+| SAM A5D2                |         |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM S70/E70/V70/V71     |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM G55<sup>1</sup>     |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM D5x/E5x             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM D20/D21             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM C20/C21             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM L21/L22<sup>1</sup> |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM L10/L11<sup>1</sup> |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MZ DA             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MK                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MZ EF             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MX                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 
 <sup>1</sup> Beta Release
 ## Middleware and Applications Support
@@ -39,6 +39,7 @@ library or application that demonstrates the usage and hardware combination in w
 | Package | Description |
 | :--- | :--- |
 | [audio](https://github.com/Microchip-MPLAB-Harmony/audio) | This repository contains the MPLAB® Harmony 3 Audio Package (Audio). The audio repo supports a free fast to market, audio development environment for Microchip 32-bit SAM and PIC microprocessor devices. |
+| [at91bootstrap](https://github.com/Microchip-MPLAB-Harmony/at91bootstrap) | AT91Bootstrap is the 2nd level bootloader for Atmel SMART microprocessors (aka AT91). It providing a set of algorithms to manage the hardware initialization such as clock speed configuration, PIO settings, DRAM initialization, to download your main application from specified boot media: NAND FLASH, serial FLASH (both AT25-compatible of DataFlash), serial EEPROM, SD Card, etc. to main memory and to start it.|
 | [bootloader](https://github.com/Microchip-MPLAB-Harmony/bootloader) | This repository contains the MPLAB® Harmony 3 Bootloader. The bootloader module components provide framework to develop bootloaders for Microchip 32-bit SAM microcontrollers.|
 | [bt](https://github.com/Microchip-MPLAB-Harmony/bt) | This repository contains the MPLAB® Harmony 3 Bluetooth Package (bt). The bt repo supports a free fast to market, Bluetooth development environment for Microchip 32-bit SAM and PIC microprocessor devices. |
 | [crypto](https://github.com/Microchip-MPLAB-Harmony/crypto) | This repository contains the crypto module for the MPLAB® Harmony 3 Embedded Software Development Framework. The core module components provide drivers and services with simple to use abstractions of peripherals and shared resources on Microchip 32-bit SAM and PIC devices on which MPLAB® Harmony applications and middleware are based. Drivers and services may also provide advanced capabilities like buffer queuing and peripheral sharing. |
