@@ -23,7 +23,7 @@ h2. Getting Started with MPLAB® Harmony 3
 
 The following list describes the easiest way to get started developing embedded firmware with MPLAB Harmony 3.
 # Obtain a development board with a supported Microchip 32-bit microcontroller.
-# Install the XC32® Compiler Suite.
+# Install the XC32 Compiler Suite.
 # Install the MPLAB® X IDE
 # Install the MPLAB® Harmony 3 Configurator (MHC) plug-in.
 # Download the minimum required packages.
