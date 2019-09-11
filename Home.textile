@@ -41,14 +41,8 @@ Afterwards, refer to the following section to download and explore MPLAB® Harmo
 
 h2. Explore MPLAB® Harmony 3 Middleware
 
-Once you have created your first MPLAB Harmony core project, you’re ready to begin exploring MPLAB Harmony 3 middleware.  Refer to the Wiki for the middleware from the following list in which you are most interested.
-* "MPLAB® Harmony 3 Audio Wiki":https://github.com/Microchip-MPLAB-Harmony/audio/wiki
-* "MPLAB® Harmony 3 Bluetooth Wiki":https://github.com/Microchip-MPLAB-Harmony/bt/wiki
-* "MPLAB® Harmony 3 Cryptography Wiki":https://github.com/Microchip-MPLAB-Harmony/crypto/wiki
-* "MPLAB® Harmony 3 Graphics Wiki":https://github.com/Microchip-MPLAB-Harmony/gfx/wiki
-* "MPLAB® Harmony 3 Motor Control Wiki":https://github.com/Microchip-MPLAB-Harmony/motor_control/wiki
-* "MPLAB® Harmony 3 Networking (TCP/IP) Wiki":https://github.com/Microchip-MPLAB-Harmony/net/wiki
-* "MPLAB® Harmony 3 USB Wiki":https://github.com/Microchip-MPLAB-Harmony/usb/wiki
+Once you have created your first MPLAB Harmony core project, you’re ready to begin exploring MPLAB Harmony 3 middleware.  Refer to the Wiki for the middleware from supported devices page:
+* "Supported Device Families":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support
 
 h2. Getting Help
 
