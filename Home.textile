@@ -34,7 +34,7 @@ The following list describes the easiest way to get started developing embedded 
 !images/microchip_mplab_harmony_downloader.png!
 
 The following tutorials will guide you through the process of creating, configuring, generating, and developing your first projects.
-* "Installing MPLAB® Harmony 3 Prerequisites":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Microchip-MPLAB-Harmony-Configurator-v3-User-Guide
+* "MPLAB® Harmony 3 Configurator":https://github.com/Microchip-MPLAB-Harmony/mhc/wiki
 * "Creating Your First Peripheral Library Project":https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project
 
 Afterwards, refer to the following section to download and explore MPLAB® Harmony 3 middleware packages.
