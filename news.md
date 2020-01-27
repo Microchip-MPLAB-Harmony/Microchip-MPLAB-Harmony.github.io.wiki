@@ -1,4 +1,4 @@
-# Important changes - CSP, BSP and Core packages v3.6.0 update
+# Important changes - CSP, BSP and Core packages v3.6.0 update now available
 ## 2020/01/24
 
 The GIT log (history of all commits) in the following repositories has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
@@ -11,44 +11,44 @@ To update to the new versions, the existing copies (clones) of these repositorie
 
 [See release notes for Core v3.6.0](https://github.com/Microchip-MPLAB-Harmony/core/blob/v3.6.0/release_notes.md)
 
-# Wireless package v3.1.1 now available
+# Wireless package v3.1.1 update now available
 ## 2020/01/16
 
 [See release notes for Wireless v3.1.1](https://github.com/Microchip-MPLAB-Harmony/wireless/blob/v3.1.1/release_notes.md)
 
-# Motor Control package v3.4.1 now available
+# Motor Control package v3.4.1 update now available
 ## 2019/12/19
 
 [See release notes for Motor Control v3.4.1](https://github.com/Microchip-MPLAB-Harmony/motor_control/blob/v3.4.1/release_notes.md)
 
-# Wireless package v3.1.0 now available
+# Wireless package v3.1.0 update now available
 ## 2019/12/15
 
 [See release notes for Wireless v3.1.0](https://github.com/Microchip-MPLAB-Harmony/wireless/blob/v3.1.0/release_notes.md)
 
-# Net package v3.5.0 now available
+# Net package v3.5.0 update now available
 ## 2019/11/25
 
 [See release notes for Net v3.5.0](https://github.com/Microchip-MPLAB-Harmony/net/blob/v3.5.0/release_notes.md)
 
-# Graphics Package update v3.5.1 now available
+# Graphics Package v3.5.1 update now available
 ## 2019/11/19
 
 [See release notes for Gfx v3.5.1](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.5.1/release_notes.md)
 
-# Motor Control package v3.4.0 now available
+# Motor Control package v3.4.0 update now available
 ## 2019/11/18
 
 [See release notes for Motor Control v3.4.0](https://github.com/Microchip-MPLAB-Harmony/motor_control/blob/v3.4.0/release_notes.md)
 
-# Graphics Package update v3.5.0 now available
+# Graphics Package v3.5.0 update now available
 ## 2019/10/31
 
 [See release notes for Gfx v3.5.0](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.5.0/release_notes.md)
 
 [See release notes for Gfx Applications v3.5.0](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/blob/v3.5.0/release_notes.md)
 
-# dev_packs, CSP, BSP and Core packages v3.5.0 now available
+# dev_packs, CSP, BSP and Core packages v3.5.0 update now available
 ## 2019/09/15
 
 [See release notes for CSP v3.5.0](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.5.0/release_notes.md)
