@@ -14,12 +14,17 @@ To update to the new versions, the existing copies (clones) of these repositorie
 # Wireless package v3.1.1 now available
 ## 2020/01/16
 
-[See release notes](https://github.com/Microchip-MPLAB-Harmony/wireless/blob/v3.1.1/release_notes.md)
+[See release notes for Wireless v3.1.1](https://github.com/Microchip-MPLAB-Harmony/wireless/blob/v3.1.1/release_notes.md)
 
 # Motor Control package v3.4.1 now available
 ## 2019/12/19
 
 [See release notes for Motor Control v3.4.1](https://github.com/Microchip-MPLAB-Harmony/motor_control/blob/v3.4.1/release_notes.md)
+
+# Wireless package v3.1.0 now available
+## 2019/12/15
+
+[See release notes for Wireless v3.1.0](https://github.com/Microchip-MPLAB-Harmony/wireless/blob/v3.1.0/release_notes.md)
 
 # Net package v3.5.0 now available
 ## 2019/11/25
