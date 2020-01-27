@@ -1,9 +1,9 @@
-# CSP, BSP and Core packages v3.6.0 update
+# Important changes - CSP, BSP and Core packages v3.6.0 update
 ## 2020/01/24
 
-In order to serve your better, those 3 releases bring a different Git log and all commits are changed, including release tags. We are sorry for the inconvenience it can causes. Please be sure we would have done differently if we could.
+The GIT log (history of all commits) in the following repositories has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
 
-You have to delete your existing copies and clone them again to your machine.
+To update to the new versions, the existing copies (clones) of these repositories on your development system will need to be deleted and you will need to download (clone) the new repository versions in their entirety. We are sorry for any inconvenience this causes.
 
 [See release notes for CSP v3.6.0](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.6.0/release_notes.md)
 
