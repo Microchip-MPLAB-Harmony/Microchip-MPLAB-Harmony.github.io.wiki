@@ -20,10 +20,10 @@ and support for Microchip hardware development tools and boards.
 | PIC32 MX                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MZ EF             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MZ DA             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM 9x6                 |         |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM 9x6                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM A5D2                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM C20/C21             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM D9/10/11<sup>1</sup>|   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM D9/10/11            |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM D20/D21/DA1         |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM D5x/E5x             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM G55                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
