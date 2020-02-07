@@ -20,8 +20,8 @@ and support for Microchip hardware development tools and boards.
 | PIC32 MX                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MZ EF             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MZ DA             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM 9x6                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM A5D2                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM9X60                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAMA5D2                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM C20/C21             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM D9/10/11            |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM D20/D21/DA1         |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
@@ -35,7 +35,7 @@ and support for Microchip hardware development tools and boards.
 <sup>1</sup> Beta Release
 ## Middleware and Applications Support
 
-MPLAB® Harmony 3 middleware provides powerful library packages for key capabilities required by today's embedded devices. Middleware is adapted to hardware-specific details by driver components. Drivers are available for many 
+MPLAB® Harmony 3 middleware provides powerful library packages for key capabilities required by today's embedded devices. Middleware is adapted to hardware-specific details by driver components. Drivers are available for many
 Microchip 32-bit devices and development boards. Applications showcase new devices and popular boards and usage models. Refer to release notes in the middleware repositories linked in the following table to find the middleware
 library or application that demonstrates the usage and hardware combination in which you are most interested.
 
