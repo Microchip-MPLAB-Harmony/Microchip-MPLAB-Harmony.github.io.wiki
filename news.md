@@ -1,3 +1,35 @@
+# New Harmony package - Aerospace v3.0.0
+## 2020/02/07
+
+In order to address specific needs for Aerospace products (SAM RH71), this new package provides PLIBS and examples dedicated to this product family:
+- Spacewire
+- 1553B
+- Memory corruption management
+
+[See release notes for aerospace v3.0.0](https://github.com/Microchip-MPLAB-Harmony/aerospace/blob/v3.0.0/release_notes.md)
+
+# New Harmony packages - cryptoauthlib v3.1.0 and cryptoauthlib_apps v3.1.0
+## 2020/02/06
+
+New cryptoauthlib_apps Harmony 3 package has just been released on GitHub and Gitee. This package provides CAL usage examples within Harmony.
+- https://github.com/Microchip-MPLAB-Harmony/cryptoauthlib_apps/releases/tag/v3.1.0
+- https://gitee.com/Microchip-MPLAB-Harmony/cryptoauthlib_apps/releases/v3.1.0
+
+Microchip CryptoAuthLib has been updated for a seamless integration into Harmony and published: https://github.com/MicrochipTech/cryptoauthlib/releases/tag/v3.1.0
+
+In order to match the current Harmony offer for Chinese market, the CAL repository has been mirrored to Gitee: https://gitee.com/Microchip-MPLAB-Harmony/cryptoauthlib/releases/v3.1.0
+
+[See release notes for cryptoauthlib_apps v3.1.0](https://github.com/Microchip-MPLAB-Harmony/cryptoauthlib_apps/blob/v3.1.0/release_notes.md)
+
+# Important changes - Bootloader package v3.2.0 update now available
+## 2020/02/06
+
+The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+
+To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.
+
+[See release notes for Bootloader v3.6.0](https://github.com/Microchip-MPLAB-Harmony/bootloader/blob/v3.2.0/release_notes.md)
+
 # Important changes - CSP, BSP and Core packages v3.6.0 update now available
 ## 2020/01/24
 
