@@ -1,3 +1,14 @@
+# CSP, BSP and Core packages v3.6.1 update now available
+## 2020/02/10
+
+Those intermediate releases provide regenerated PIC32MK MCJ Family Applications to work with updated PIC32MK MCJ Curiosity Pro board.
+
+[See release notes for CSP v3.6.1](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.6.1/release_notes.md)
+
+[See release notes for BSP v3.6.1](https://github.com/Microchip-MPLAB-Harmony/bsp/blob/v3.6.1/release_notes.md)
+
+[See release notes for Core v3.6.1](https://github.com/Microchip-MPLAB-Harmony/core/blob/v3.6.1/release_notes.md)
+
 # New Harmony package - Aerospace v3.0.0
 ## 2020/02/07
 
