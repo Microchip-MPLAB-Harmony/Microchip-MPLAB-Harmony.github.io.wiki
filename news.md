@@ -1,3 +1,10 @@
+# New Harmony package - AWS Cloud v3.0.0
+## 2020/02/12
+
+Microchip provides a fast and easy way to create smart edge nodes that connect to Amazon Web Services (AWS) with 32-bit microcontrollers in both MIPS and Arm Cortex core architectures. These MCUs support Amazon FreeRTOS and its associated libraries and is compatible with Microchip MPLAB® Harmony software development chain. For rapid development and deployment, we offer hardware platforms consisting of microcontroller, secure element and WiFi module in a package consisting of software tools, hardware boards  and free example projects that developers need to get started quickly.
+
+[See release notes for AWS Cloud v3.0.0](https://github.com/Microchip-MPLAB-Harmony/aws_cloud/blob/v3.0.0/release_notes.md)
+
 # CSP, BSP and Core packages v3.6.1 update now available
 ## 2020/02/10
 
