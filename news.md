@@ -1,3 +1,14 @@
+# Important changes - Crypto Package v3.5.0 update now available
+## 2020/02/17
+
+The MPLAB Harmony 3 Crypto package has been updated to included support for CSP, BSP, Core v3.6.1 and wolfSSL v4.3.  Support has been added for the cryptographic accelerators in the SAML11 and PIC32MZ-W1 families.
+
+The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+
+To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.
+
+[See release notes for Crypto v3.5.0](https://github.com/Microchip-MPLAB-Harmony/crypto/blob/v3.5.0/release_notes.md)
+
 # New Harmony package - AWS Cloud v3.0.0
 ## 2020/02/12
 
