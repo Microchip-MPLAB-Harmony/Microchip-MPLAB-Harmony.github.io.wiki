@@ -1,3 +1,18 @@
+# Important changes - Audio Package v3.5.0 update now available
+## 2020/02/19
+
+The MPLAB Harmony 3 Audio package has been updated with a new MP3 Decoder Library and multiple DSP/Math Libraries.  Two new applications, Universal Audio Decoders and USB Speaker Bass Boost demonstrate these new functions for both PIC32MZ and SAM parts.
+
+The audio repository supports a free fast to market, audio development environment for Microchip 32-bit SAM and PIC32 microprocessor devices.
+
+The MP3 Decoder brings in second repository, helix_mp3, which has the open source Helix MP3 Decoder.  It must be downloaded along with the Audio repository for any MP3 projects.
+
+The GIT log (history of all commits) in the Audio repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+
+To update to the new versions, the existing copy (clone) of Audio repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.
+
+[See release notes for Audio v3.5.0](https://github.com/Microchip-MPLAB-Harmony/audio/blob/v3.5.0/release_notes.md)
+
 # Important changes - Crypto Package v3.5.0 update now available
 ## 2020/02/17
 
