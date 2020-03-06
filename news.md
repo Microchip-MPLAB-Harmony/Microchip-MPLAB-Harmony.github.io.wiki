@@ -1,3 +1,21 @@
+# Important changes - Graphics and Graphics Applications Packages v3.6.0 update now available
+## 2020/03/06
+
+The MPLAB Harmony 3 Graphics and Graphics Application packages have been updated.  The Legato Graphics Library now supports SAM C21/D21/E54/E70 and PIC32 MZ EF.  Display Manager support has been added for Legato.  
+
+Multiple new applications has been added.  These include Legato Cooker, which emulates a multi-screen instant cooker appliance UI with interactive touch screen and dynamic content.  It is a signature application for SAM E5x/Dx class of device and showcases Legato ability for high-performance graphics.
+
+The Aria Graphics Library is full featured and production ready, with application and driver support from M0-core devices such as the SAM C21/D21 all the way to MPU class devices such as the SAM 9x60.
+
+Drivers for graphics controllers and touch controllers that are not supported in the Harmony 3 Graphics release can now be generated using the External Graphics Controller Driver Generator and Generic Touch Controller Driver Generator.  
+
+The GIT logs (history of all commits) in the Graphics and Graphics Applications repositories have been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+
+To update to the new versions, the existing copy (clone) of Graphics and Graphics Applications repositories on your development system will need to be deleted and you will need to download (clone) the new repository version in their entirety. We are sorry for any inconvenience this causes. 
+
+[See release notes for Graphics v3.6.0](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.6.0/release_notes.md)
+[See release notes for Graphics Applications v3.6.0](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/blob/v3.6.0/release_notes.md)
+
 # Important changes - Audio Package v3.5.0 update now available
 ## 2020/02/19
 
