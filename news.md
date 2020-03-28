@@ -1,3 +1,13 @@
+# Aerospace package v3.0.1
+## 2020/03/27
+
+This release brings updated documentation format in order to better use GitHub Pages and Jekyll.
+
+See https://microchip-mplab-harmony.github.io/aerospace
+
+[Release of Aerospace v3.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.0.1)
+[Release of Aerospace v3.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.0.1)
+
 # Content Manager v1.3.1 and MPLAB X Harmony 3 Plugin update now available
 ## 2020/03/11
 
