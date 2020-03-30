@@ -1,3 +1,20 @@
+# Important changes - Touch packages v3.6.0
+## 2020/03/30
+
+The Touch Harmony 3 Touch package has been updated.
+
+Touch Support for SAMHA1 and PIC32MZ1025W104132 devices has been added.
+
+Driven shield support for SAMC2x, SAMD21, SAMDA1, SAMHA1, SAML2x, SAME5x and SAMD51 device family has been added. Now user will be able to add driven shield feature for the above said devices used Timer Counter (TC) and Timer/Counter for Control Applications (TCC) peripherals. Refer to [this guide](https://microchipdeveloper.com/touch:guide-for-timer-based-driven-shield-on-sam-devices) on using TC/TCC based driven shield.
+
+**The GIT log (history of all commits) in the Touch repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
+
+**To update to the new versions, the existing copy (clone) of Touch repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
+
+[Release of Touch v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.6.0)
+
+[Release of Touch v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.6.0)
+
 # Aerospace package v3.0.1
 ## 2020/03/27
 
@@ -6,6 +23,7 @@ This release brings updated documentation format in order to better use GitHub P
 See https://microchip-mplab-harmony.github.io/aerospace
 
 [Release of Aerospace v3.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.0.1)
+
 [Release of Aerospace v3.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.0.1)
 
 # Content Manager v1.3.1 and MPLAB X Harmony 3 Plugin update now available
@@ -16,6 +34,7 @@ Content Manager is having a minor update to address 2 requested improvements:
 - The Package Browser is now listing the versions of the described dependencies for each package.
 
 [Release of Content Manager v1.3.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/contentmanager/releases/tag/v1.3.1)
+
 [Release of Content Manager v1.3.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/contentmanager/releases/v1.3.1)
 
 MPLAB X Harmony 3 plugin will be available within the next hours in the MPLAB X plugin store.
@@ -31,11 +50,12 @@ The Aria Graphics Library is full featured and production ready, with applicatio
 
 Drivers for graphics controllers and touch controllers that are not supported in the Harmony 3 Graphics release can now be generated using the External Graphics Controller Driver Generator and Generic Touch Controller Driver Generator.
 
-The GIT logs (history of all commits) in the Graphics and Graphics Applications repositories have been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+**The GIT logs (history of all commits) in the Graphics and Graphics Applications repositories have been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
 
-To update to the new versions, the existing copy (clone) of Graphics and Graphics Applications repositories on your development system will need to be deleted and you will need to download (clone) the new repository version in their entirety. We are sorry for any inconvenience this causes.
+**To update to the new versions, the existing copy (clone) of Graphics and Graphics Applications repositories on your development system will need to be deleted and you will need to download (clone) the new repository version in their entirety. We are sorry for any inconvenience this causes.**
 
 [See release notes for Graphics v3.6.0](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.6.0/release_notes.md)
+
 [See release notes for Graphics Applications v3.6.0](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/blob/v3.6.0/release_notes.md)
 
 # Important changes - Audio Package v3.5.0 update now available
@@ -47,9 +67,9 @@ The audio repository supports a free fast to market, audio development environme
 
 The MP3 Decoder brings in second repository, helix_mp3, which has the open source Helix MP3 Decoder.  It must be downloaded along with the Audio repository for any MP3 projects.
 
-The GIT log (history of all commits) in the Audio repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+**The GIT log (history of all commits) in the Audio repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
 
-To update to the new versions, the existing copy (clone) of Audio repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.
+**To update to the new versions, the existing copy (clone) of Audio repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
 
 [See release notes for Audio v3.5.0](https://github.com/Microchip-MPLAB-Harmony/audio/blob/v3.5.0/release_notes.md)
 
@@ -58,9 +78,9 @@ To update to the new versions, the existing copy (clone) of Audio repository on 
 
 The MPLAB Harmony 3 Crypto package has been updated to included support for CSP, BSP, Core v3.6.1 and wolfSSL v4.3.  Support has been added for the cryptographic accelerators in the SAML11 and PIC32MZ-W1 families.
 
-The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+**The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
 
-To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.
+**To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
 
 [See release notes for Crypto v3.5.0](https://github.com/Microchip-MPLAB-Harmony/crypto/blob/v3.5.0/release_notes.md)
 
@@ -108,18 +128,18 @@ In order to match the current Harmony offer for Chinese market, the CAL reposito
 # Important changes - Bootloader package v3.2.0 update now available
 ## 2020/02/06
 
-The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+**The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
 
-To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.
+**To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
 
 [See release notes for Bootloader v3.6.0](https://github.com/Microchip-MPLAB-Harmony/bootloader/blob/v3.2.0/release_notes.md)
 
 # Important changes - CSP, BSP and Core packages v3.6.0 update now available
 ## 2020/01/24
 
-The GIT log (history of all commits) in the following repositories has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.
+**The GIT log (history of all commits) in the following repositories has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
 
-To update to the new versions, the existing copies (clones) of these repositories on your development system will need to be deleted and you will need to download (clone) the new repository versions in their entirety. We are sorry for any inconvenience this causes.
+**To update to the new versions, the existing copies (clones) of these repositories on your development system will need to be deleted and you will need to download (clone) the new repository versions in their entirety. We are sorry for any inconvenience this causes.**
 
 [See release notes for CSP v3.6.0](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.6.0/release_notes.md)
 
