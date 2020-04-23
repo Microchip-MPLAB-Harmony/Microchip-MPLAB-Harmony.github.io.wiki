@@ -1,3 +1,21 @@
+# Important changes - USB package v3.5.0 update now available
+## 2020/04/23
+
+The Harmony 3 USB package has been updated.
+
+USB Device and Host Stack Support has been added for SAMDA1 and PIC32MZ1025W104132 Microcontrollers.
+
+USB Host Stack Support has been added for SAMG55 Microcontrollers. Dual Role support for PIC32MZ Microcontrollers has been added. 
+
+**The GIT log (history of all commits) in the USB repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
+
+**To update to the new versions, the existing copy (clone) of USB repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
+
+[Release of USB v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.5.0)
+
+[Release of USB v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.5.0)
+
+
 # Important changes - Touch packages v3.6.0
 ## 2020/03/30
 
