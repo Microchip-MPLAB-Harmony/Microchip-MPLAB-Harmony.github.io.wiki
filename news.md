@@ -1,3 +1,12 @@
+# EtherCAT package v3.0.0 update
+## 2020/08/04
+
+The MPLAB Harmony 3 EtherCAT package provides a convenient method  to create LAN9252 based EtherCAT slave nodes that can then connect to a EtherCAT master (TwinCAT manager). The  package includes a LAN9252 driver designed to operate with the MPLAB Harmony CSP v3.6.1 library. The EtherCAT Library works with ARM Cortex Architecture. The included EtherCAT applications demonstrate File over EtherCAT (FOE) operation on a  LAN925x-SAM D51 Evaluation Board.
+
+[Release of EtherCAT v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/ethercat/releases/tag/v3.0.0)
+
+[Release of EtherCAT v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/ethercat/releases/v3.0.0)
+
 # AWS Cloud v3.1.0 update
 ## 2020/07/29
 
@@ -15,7 +24,7 @@ AWS_Cloud has been updated with the following changes:
 ## 2020/07/24
 
 Content Manager v1.4.0 has been updated with the following changes:
-- Added support to load manifest file to checkout all dependencies of Harmony Project. 
+- Added support to load manifest file to checkout all dependencies of Harmony Project.
 - Added support to checkout dependencies of a local harmony package.
 - Added support to validate the selected remote path with existing framework setup for Content Manager.
 - Added support to avoid launching Content Manager when MHC is active.
@@ -28,7 +37,7 @@ Content Manager v1.4.0 has been updated with the following changes:
 # X2C package v1.1.0 update
 ## 2020/07/22
 
-Introducing X2C package in MPLAB Harmony 3 has been updated with support for X2C Model which enables model based development of embedded control algorithm in Scilab/Xcos + X2C environment using MPLAB Harmony 3 Embedded Software Framework. 
+Introducing X2C package in MPLAB Harmony 3 has been updated with support for X2C Model which enables model based development of embedded control algorithm in Scilab/Xcos + X2C environment using MPLAB Harmony 3 Embedded Software Framework.
 
 [Release of X2C v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.1.0)
 
@@ -289,7 +298,6 @@ Cryptoauthlib has been updated with the following changes:
 
 [Release of Cryptoauthlib v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/cryptoauthlib/releases/v3.2.0)
 
-
 # Touch package v3.7.0 update
 ## 2020/06/10
 
@@ -386,6 +394,7 @@ Along with the usual maintenance in term of bug fixes, those releases bring many
 
 [Release of Core v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.7.0)
 
+
 # Important changes - USB package v3.5.0 update now available
 ## 2020/04/23
 
@@ -402,7 +411,6 @@ USB Host Stack Support has been added for SAMG55 Microcontrollers. Dual Role sup
 [Release of USB v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.5.0)
 
 [Release of USB v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.5.0)
-
 
 # Important changes - Touch package v3.6.0
 ## 2020/03/30
