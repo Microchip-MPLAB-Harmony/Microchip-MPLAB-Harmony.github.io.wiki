@@ -1,3 +1,12 @@
+# CSP and Core packages v3.7.1 update now available
+## 2020/05/20
+
+These intermediate releases fixes an issue with the UART ring buffer PLIB
+
+[See release notes for CSP v3.7.1](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.7.1/release_notes.md)
+
+[See release notes for Core v3.7.1](https://github.com/Microchip-MPLAB-Harmony/core/blob/v3.7.1/release_notes.md)
+
 # Important changes - dev_packs, CSP, BSP and Core packages v3.7.0 update now available
 ## 2020/05/20
 
