@@ -1,3 +1,12 @@
+# Important changes - dev_packs, CSP, BSP and Core packages v3.7.0 update now available
+## 2020/05/20
+
+[See release notes for CSP v3.7.0](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.7.0/release_notes.md)
+
+[See release notes for BSP v3.7.0](https://github.com/Microchip-MPLAB-Harmony/bsp/blob/v3.7.0/release_notes.md)
+
+[See release notes for Core v3.7.0](https://github.com/Microchip-MPLAB-Harmony/core/blob/v3.7.0/release_notes.md)
+
 # Important changes - USB package v3.5.0 update now available
 ## 2020/04/23
 
