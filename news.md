@@ -1,3 +1,18 @@
+# MHC package v3.4.0 update now available
+## 2020/05/20
+
+In addition to the usual maintenance in term of bug fixes, this release sees many improvements:
+
+- Added support for arm Cortex-M TrustZone-M to create secure and non-secure project.
+- Added support to generate project manifest file listing the selected Harmony packages and their version.
+- Added support to generate IAR Embedded Workbench and Keil uVision projects.
+- Added support to include Harmony configuration files as part of packaging project into a zip file (MPLAB X IDE).
+- Updated project group icon in Graph View for easier visual identification.
+
+[Release of MHC v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.4.0)
+
+[Release of MHC v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.4.0)
+
 # CSP and Core packages v3.7.1 update now available
 ## 2020/05/20
 
