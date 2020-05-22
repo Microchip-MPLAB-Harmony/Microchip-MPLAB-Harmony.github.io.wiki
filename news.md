@@ -1,20 +1,38 @@
 # CSP and Core packages v3.7.1 update now available
 ## 2020/05/20
 
-These intermediate releases fixes an issue with the UART ring buffer PLIB
+These minor releases fixe an issue with the UART ring buffer PLIB
 
-[See release notes for CSP v3.7.1](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.7.1/release_notes.md)
+[Release of CSP v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.7.1)
 
-[See release notes for Core v3.7.1](https://github.com/Microchip-MPLAB-Harmony/core/blob/v3.7.1/release_notes.md)
+[Release of CSP v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.7.1)
 
-# Important changes - dev_packs, CSP, BSP and Core packages v3.7.0 update now available
+[Release of Core v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.7.1)
+
+[Release of Core v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.7.1)
+
+# dev_packs, CSP, BSP and Core packages v3.7.0 update now available
 ## 2020/05/20
 
-[See release notes for CSP v3.7.0](https://github.com/Microchip-MPLAB-Harmony/csp/blob/v3.7.0/release_notes.md)
+Along with the usual maintenance in term of bug fixes, those releases bring many improvements:
 
-[See release notes for BSP v3.7.0](https://github.com/Microchip-MPLAB-Harmony/bsp/blob/v3.7.0/release_notes.md)
+- Support of SAM L11 and Trustzone-M based applications.
+- IAR EWARM projects have been turned to native EWARM projects.
+- arm Keil uVision example applications have been added.
+- FatFs have been updated to latest release.
+- Supported version of FreeRTOS kernel is now v10.3.0. This brings also the support of Trustzone-M in FreeRTOS.
 
-[See release notes for Core v3.7.0](https://github.com/Microchip-MPLAB-Harmony/core/blob/v3.7.0/release_notes.md)
+[Release of CSP v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.7.0)
+
+[Release of CSP v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.7.0)
+
+[Release of BSP v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.7.0)
+
+[Release of BSP v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.7.0)
+
+[Release of Core v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.7.0)
+
+[Release of Core v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.7.0)
 
 # Important changes - USB package v3.5.0 update now available
 ## 2020/04/23
@@ -23,7 +41,7 @@ The Harmony 3 USB package has been updated.
 
 USB Device and Host Stack Support has been added for SAMDA1 and PIC32MZ1025W104132 Microcontrollers.
 
-USB Host Stack Support has been added for SAMG55 Microcontrollers. Dual Role support for PIC32MZ Microcontrollers has been added. 
+USB Host Stack Support has been added for SAMG55 Microcontrollers. Dual Role support for PIC32MZ Microcontrollers has been added.
 
 **The GIT log (history of all commits) in the USB repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
 
@@ -34,7 +52,7 @@ USB Host Stack Support has been added for SAMG55 Microcontrollers. Dual Role sup
 [Release of USB v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.5.0)
 
 
-# Important changes - Touch packages v3.6.0
+# Important changes - Touch package v3.6.0
 ## 2020/03/30
 
 The Touch Harmony 3 Touch package has been updated.
