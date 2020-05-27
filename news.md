@@ -1,3 +1,15 @@
+# Aerospace package v3.1.0 update
+## 2020/05/28
+
+Along with the usual maintenance in term of bug fixes, those releases bring many improvements:
+
+- Update 1553 peripheral libraries and upgrade examples (BC and RT) for mode command transfer examples.
+- Add SpaceWire Link Escape Character and TCH support in peripheral libraries and add corresponding example.
+
+[Release of Aerospace v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.1.0)
+
+[Release of Aerospace v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.1.0)
+
 # MHC package v3.4.0 update now available
 ## 2020/05/20
 
