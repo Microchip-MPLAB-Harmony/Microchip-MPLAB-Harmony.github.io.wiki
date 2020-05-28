@@ -1,5 +1,14 @@
+# X2C package v1.0.0 update
+## 2020/05/27
+
+Introducing X2C package in MPLAB Harmony 3. This package enables addition of X2C Scope to your MPLAB Harmony 3 application, thereby, allowing run time watch and plotting of global variables in the application
+
+[Release of X2C v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.0.0)
+
+[Release of X2C v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/releases/v1.0.0)
+
 # Aerospace package v3.1.0 update
-## 2020/05/28
+## 2020/05/27
 
 Along with the usual maintenance in term of bug fixes, those releases bring many improvements:
 
