@@ -1,3 +1,12 @@
+# X2C package v1.0.1 update
+## 2020/06/01
+
+This is a minor release to fix a broken link for X2CScope License file in v1.0.0
+
+[Release of X2C v1.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.0.1)
+
+[Release of X2C v1.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/releases/v1.0.1)
+
 # X2C package v1.0.0 update
 ## 2020/05/27
 
