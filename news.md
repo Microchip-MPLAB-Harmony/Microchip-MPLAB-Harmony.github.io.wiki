@@ -1,3 +1,18 @@
+# Touch package v3.7.0 update
+## 2020/06/10
+
+MH3 Touch package has been updated with the following changes:
+
+* Device Support for SAM L11 is added.
+* Boost mode support (parallel acquisition) is added for SAML10 and SAML11 devices.
+* Graphical representation of the input clock, available prescaler values, and PTC clock frequencies are displayed in the parameter tab.
+* The clock-change warning message, which appears when a new sensor is added, now lists the changes which happen in the background when the user selects Yes.
+* The minimum and maximum PTC clock frequency details are added.
+
+[Release of Touch v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.7.0)
+
+[Release of Touch v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.7.0)
+
 # X2C package v1.0.1 update
 ## 2020/06/01
 
