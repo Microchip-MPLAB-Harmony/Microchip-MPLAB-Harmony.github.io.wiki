@@ -1,3 +1,24 @@
+# Cryptoauthlib v3.2.0 update
+## 2020/06/12
+
+Cryptoauthlib has been updated with the following changes:
+
+* PKCS11 support has been moved into the main library and will be maintained
+  together.
+* TNG/TFLEX support has been added to PKCS11 so enabling a TNG part in pkcs11
+  can be done by specifying the part number: `device = ATECC608A-TNGTLS`
+* Several cryptographic library integrations have been added to enable
+  additional host/mcu side functionality. This includes replacing cryptoauthlib
+  software implementations of sha1 & sha256 with your preferred library. For
+  example using WolfSSL in Harmony 3 will also enable hardware acceleration of
+  those cryptographic functions. Cryptographic libraries enabled: WolfSSL,
+  mbedTLS, & OpenSSL
+
+[Release of Cryptoauthlib v3.2.0 in GitHub](https://github.com/MicrochipTech/cryptoauthlib/releases/v3.2.0)
+
+[Release of Cryptoauthlib v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/cryptoauthlib/releases/v3.2.0)
+
+
 # Touch package v3.7.0 update
 ## 2020/06/10
 
