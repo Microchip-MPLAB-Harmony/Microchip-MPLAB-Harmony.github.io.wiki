@@ -1,3 +1,18 @@
+# Motor Control package v3.5.0 update
+## 2020/06/12
+
+MPLAB Harmony Motor Control package was updated with following changes:
+
+* Introducing "PMSM_FOC" component - An application library for sensored and sensorless Field Oriented Control (FOC) of Permanent Magnet Synchronous Motors (PMSM) for PIC32MK and SAME70 device families,
+* Application demos using X2CScope library.
+* Sensored and Sensorless FOC demo for soon to be launched PIC32MK_MCM Device family.
+* Sensored FOC demo using SAMRH71 MCU and LX7720 Gate Driver and Encoder targeting aerospace applications
+* Minor Bug fixes.
+
+[Release of Motor Control v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/releases/tag/v3.5.0)
+
+[Release of Motor Control v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/releases/v3.5.0)
+
 # Cryptoauthlib v3.2.0 update
 ## 2020/06/12
 
