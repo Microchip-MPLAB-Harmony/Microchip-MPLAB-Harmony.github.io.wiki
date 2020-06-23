@@ -1,3 +1,22 @@
+# Important changes - Net package v3.6.0 update
+## 2020/06/23
+
+MPLAB Harmony Net package is updated with following changes:
+
+* Added support for external ENC24xJ600 and ENC28J60 controllers
+* Added PHY support and drivers for KSZ8041, KSZ8863, LAN8700, LAN8720, LAN9303, DP83640, DP83848, IP101GR
+* Added TCP/IP Stack heap estimation in MHC configuration
+* SNMP dependency on legacy aes_pic32mx.a library has been removed. WolfSSL AES-CFB 128 bit is used now for SNMP encryption and decryption
+* Minor Bug fixes.
+
+**The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
+
+**To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
+
+[Release of Net v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.6.0)
+
+[Release of Net v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.6.0)
+
 # Motor Control package v3.5.0 update
 ## 2020/06/12
 
