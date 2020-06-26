@@ -1,3 +1,12 @@
+# Core package v3.7.2 update now available
+## 2020/06/26
+
+This minor release updates Console System Service to use the DBGU peripheral as UART console
+
+[Release of Core v3.7.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.7.2)
+
+[Release of Core v3.7.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.7.2)
+
 # New - Quick Docs package v1.0.0 released
 ## 2020/06/25
 
@@ -20,9 +29,6 @@ Cover topics that help use MPLAB Harmony peripheral libraries and drivers. For E
 
 [Release of Quick Docs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.0.0)
 
-
-
-
 # New - Reference Apps package v1.0.0 released
 ## 2020/06/25
 
@@ -30,12 +36,12 @@ MPLAB Harmony Reference Applications are standalone applications that demonstrat
 
 Following are the typical application types in this repository
 
-* Large feature-rich applications involving integration of several technologies like Audio, USB, TCP/IP, Wireless, Security, Low Power, RTOS, etc.  
+* Large feature-rich applications involving integration of several technologies like Audio, USB, TCP/IP, Wireless, Security, Low Power, RTOS, etc.
 * Applications demonstrating certain capabilities of the Microchip 32-bit SAM and PIC MCUs. For example: Low Power.
 * Applications demonstrating capabilities of Microchip 32-bit SAM and PIC MCUs development boards/kits (Curiosity, Nano, etc.) which allows extending hardware capability through mikroBUS Click or Xplained Pro extensions.
 * Getting started applications pertaining to the Microchip’s MCU products.
 
-Following is the list of new application  
+Following is the list of new application
 
 | Application | Description |
 | --- | --- |
@@ -69,15 +75,10 @@ fitness_tracker | Fitness Tracker using Curiosity Nano Base for click boards, He
 | audio_player_lab4 | SD Card Reader ".wav" Audio player on PIC32MZ Embedded Connectivity with FPU Starter Kit and MEB-II |
 | audio_player_lab5 | SD Card Audio Player/Reader with Aria Graphics on PIC32MZ Embedded Connectivity with FPU Starter Kit and MEB-II |
 | pic32mz_uart_live_update | Live update on PIC32MZ on PIC32MZ Embedded Connectivity with FPU Starter Kit |
-| | |
-
 
 [Release of Reference Apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.0.0)
 
 [Release of Reference Apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.0.0)
-
-
-
 
 # Important changes - Net package v3.6.0 update
 ## 2020/06/23
