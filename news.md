@@ -1,3 +1,84 @@
+# New - Quick Docs package v1.0.0 released
+## 2020/06/25
+
+MPLAB Harmony Quick Docs are standalone html pages that help to get started developing applications using Microchip 32-bit SAM and PIC MCUs using MPLAB Harmony 3 software framework.
+
+Following are the doc page contents in this repository
+
+* Harmony Basics :
+Cover topics that help to get started developing applications using MPLAB Harmony 3 software framework. For Example: MPLAB Harmony 3 Configurator (MHC), Creating the first application on Harmony 3, etc.
+
+* Migration Guides :
+Cover topics that help migrate from other Microchip 32-bit software solutions offering to MPLAB Harmony 3 based solution. For example: Port an existing application from Harmony 2/ASF/START to Harmony 3, etc.
+
+* Peripheral Libraries :
+Cover topics that help use MPLAB Harmony peripheral libraries and drivers. For Example: Getting Started with Harmony v3 Peripheral Libraries on SAM D5x/E5x MCUs.
+
+* Middleware Examples :  Cover topics that help use MPLAB Harmony middleware libraries to implement larger feature rich applications involving integration of multiple technologies. For Example: SD Card Audio Player/Reader Tutorial.
+
+[Release of Quick Docs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.0.0)
+
+[Release of Quick Docs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.0.0)
+
+
+
+
+# New - Reference Apps package v1.0.0 released
+## 2020/06/25
+
+MPLAB Harmony Reference Applications are standalone applications that demonstrates specific features or capabilities of Microchip 32-bit SAM and PIC MCUs. These applications are developed on Microchip 32-bit SAM and PIC development boards/kits.
+
+Following are the typical application types in this repository
+
+* Large feature-rich applications involving integration of several technologies like Audio, USB, TCP/IP, Wireless, Security, Low Power, RTOS, etc.  
+* Applications demonstrating certain capabilities of the Microchip 32-bit SAM and PIC MCUs. For example: Low Power.
+* Applications demonstrating capabilities of Microchip 32-bit SAM and PIC MCUs development boards/kits (Curiosity, Nano, etc.) which allows extending hardware capability through mikroBUS Click or Xplained Pro extensions.
+* Getting started applications pertaining to the Microchip’s MCU products.
+
+Following is the list of new application  
+
+| Application | Description |
+| --- | --- |
+| samd21n_getting_started |  Getting Started using Harmony v3 Peripheral Libraries on SAM D21 Curiosity Nano Evaluation Kit |
+fitness_tracker | Fitness Tracker using Curiosity Nano Base for click boards, Heart Rate 3 click and EINK CLICK BUNDLE |
+| location_sos| Location Tagged SOS using Curiosity Nano Base for click boards and GSM-GPS click |
+| ble_weather_station | BLE based Weather Station and Motion Sensor Application on SAM D21 Curiosity Nano and Nano Base for Click boards |
+| pic32mzef_getting_started | Getting Started using Harmony v3 Peripheral Libraries on Curiosity PIC32MZ EF 2.0 Development Board |
+| getting_started_ext | Getting Started Extended using Harmony v3 Peripheral Libraries on Curiosity PIC32MZ EF 2.0 Development Board |
+| getting_started_middleware | Getting Started Application using Harmony v3 Drivers, System Services, Middleware and FreeRTOS on Curiosity PIC32MZ EF 2.0 Development Board  |
+| msd_multiple_luns | USB MSD with Multiple Drives on Curiosity PIC32MZ EF 2.0 Development Board |
+| sdcard_player | SD Card Audio Player on Curiosity PIC32MZ EF 2.0 Development Board |
+| saml10_getting_started | Getting Started using Harmony v3 Peripheral Libraries on SAM L10 Xplained Pro Evaluation Kit |
+| saml10_low_power | Low Power on SAM L10 Xplained Pro Evaluation Kit |
+| saml21_low_power | Low Power on SAM L21 Xplained Pro Evaluation Kit |
+| samc21_low_power | Low Power on SAM C21 Xplained Pro Evaluation Kit |
+| same70_getting_started | Getting Started using Harmony v3 Peripheral Libraries on SAM E70 Xplained Ultra Evaluation Kit |
+| getting_started_drv | Getting Started using Harmony v3 Drivers on SAM E70 Xplained Ultra Evaluation Kit |
+| getting_started_freertos | Getting Started using Harmony v3 Drivers and FreeRTOS on SAM E70 Xplained Ultra Evaluation Kit |
+| qspi_xdmac_read_write | XDMAC with QSPI on SAM E70 Xplained Ultra Evaluation Kit |
+| ftp_bootloader | Ethernet bootloader - File Transfer Protocol on SAM E70 Xplained Ultra Evaluation Kit |
+| same54_getting_started | Getting Started using Harmony v3 Peripheral Libraries on SAM E54 Xplained Pro Evaluation Kit |
+| sleepwalking | SleepWalking on SAM E54 Xplained Pro Evaluation Kit |
+| samd21_getting_started | Getting Started using Harmony v3 Peripheral Libraries on SAM D21 Xplained Pro Evaluation Kit |
+| samc21n_getting_started | Getting Started using Harmony v3 Peripheral Libraries on SAM C21N Xplained Pro Evaluation Kit |
+| pic32mk_getting_started | Getting Started using Harmony v3 Peripheral Libraries on PIC32MK General Purpose (GP) Development Board |
+| pic32mx470_getting_started | Getting Started using Harmony v3 Peripheral Libraries on Curiosity PIC32MX470 Development Board |
+| audio_player_lab1 | Audio-Tone using a Lookup Table on PIC32MZ Embedded Connectivity with FPU Starter Kit and MEB-II |
+| audio_player_lab2 | Audio-Tone Application by reading the tone from a text file stored in an SD card on PIC32MZ Embedded Connectivity with FPU Starter Kit and MEB-II |
+| audio_player_lab3 | SD Card Reader and Audio-Tone Application by reading the tone from a text file stored in an SD card on PIC32MZ Embedded Connectivity with FPU Starter Kit and MEB-II |
+| audio_player_lab4 | SD Card Reader ".wav" Audio player on PIC32MZ Embedded Connectivity with FPU Starter Kit and MEB-II |
+| audio_player_lab5 | SD Card Audio Player/Reader with Aria Graphics on PIC32MZ Embedded Connectivity with FPU Starter Kit and MEB-II |
+| pic32mz_uart_live_update | Live update on PIC32MZ on PIC32MZ Embedded Connectivity with FPU Starter Kit |
+| | |
+
+
+[Release of Reference Apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.0.0)
+
+[Release of Reference Apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.0.0)
+
+
+
+
 # Important changes - Net package v3.6.0 update
 ## 2020/06/23
 
