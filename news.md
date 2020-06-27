@@ -1,3 +1,14 @@
+# Class B SAM E5x/D5x package v1.0.0 is released
+## 2020/06/26
+
+The Harmony 3 Class B SAM E5x/D5x package is released.
+
+This is the initial release to support SAM E5x/D5x devices.
+
+[Release of Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_sam_e5x_d5x/releases/tag/v1.0.0)
+
+[Release of Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_sam_e5x_d5x/releases/v1.0.0)
+
 # Core package v3.7.2 update now available
 ## 2020/06/26
 
