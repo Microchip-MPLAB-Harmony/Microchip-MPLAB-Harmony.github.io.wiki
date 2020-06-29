@@ -1,3 +1,12 @@
+# Cryptoauthlib v3.2.1 update
+## 2020/06/29
+
+A minor update for Cryptoauthlib with an additional pkcs11 configuration option.
+
+[Release of Cryptoauthlib v3.2.1 in GitHub](https://github.com/MicrochipTech/cryptoauthlib/releases/v3.2.1)
+
+[Release of Cryptoauthlib v3.2.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/cryptoauthlib/releases/v3.2.1)
+
 # Class B SAM E5x/D5x package v1.0.0 is released
 ## 2020/06/26
 
