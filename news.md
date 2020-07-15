@@ -1,3 +1,20 @@
+# Important changes - Wireless package v3.2.0 update
+## 2020/07/15
+
+Harmony 3 Wireless package has been updated with the following changes:
+
+* Add support for PIC32MZW1 WLAN driver. Internal release plan here (PIC32MZW1 software is an EA release).
+* Add support for WINC device on multiple platforms - ARM Cortex-M0+/M4/M7.
+* Updated Documentation for User guides and example applications.
+
+**The GIT log (history of all commits) in the following repository has been rewritten, including the release version tags, in order to improve transparency of development history and to reduce the time required to publish new releases.**
+
+**To update to the new versions, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
+
+[Release of Wireless v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless/releases/tag/v3.2.0)
+
+[Release of Wireless v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless/releases/v3.2.0)
+
 # Cryptoauthlib v3.2.1 update
 ## 2020/06/29
 
