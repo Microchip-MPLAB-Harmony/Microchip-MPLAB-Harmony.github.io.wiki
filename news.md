@@ -1,3 +1,18 @@
+# USB package v3.6.0 update now available
+## 2020/07/15
+
+The Harmony 3 USB package has been updated with the following changes:
+
+* USB Device stack support for SAMG55 Microcontrollers.
+* USB Device applications for SAMG55 Microcontrollers.
+* USB Host transfer scheduler for SAMD2x/E5x/D5x/L21 Microcontroller families.
+* USB Device MSD application with SD Card as media.
+* USB Device Composite demo with CDC and MSD SD Card.
+
+[Release of USB v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.6.0)
+
+[Release of USB v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.6.0)
+
 # Important changes - Wireless package v3.2.0 update
 ## 2020/07/15
 
