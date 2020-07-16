@@ -1,3 +1,70 @@
+# Bootloader package v3.4.0 update now available
+## 2020/07/20
+
+The Harmony 3 Bootloader package has been updated with the following changes:
+
+* USB Device HID Bootloader Support for SAM and PIC32M family of 32-bit microcontrollers.
+* USB Host MSD Bootloader Support for SAM and PIC32M family of 32-bit microcontrollers.
+* Ethernet UDP Bootloader Support for SAM and PIC32M family of 32-bit microcontrollers.
+* SD Card Bootloader Support for SAM and PIC32M family of 32-bit microcontrollers.
+
+[Release of Bootloader v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader/releases/tag/v3.4.0)
+
+[Release of Bootloader v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader/releases/v3.4.0)
+
+* Bootloader demo application are placed in below **GitHub repositories**
+    * [bootloader_apps_uart](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_usb](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+
+* Bootloader demo application are placed in below **Gitee repositories**
+    * [bootloader_apps_uart](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_usb](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+
+# New Bootloader application packages v3.0.0 now available
+## 2020/07/20
+
+Following new Harmony 3 Bootloader application packages have been released:
+
+* UART Bootloader Applications
+* UART Fail Safe Bootloader Applications
+
+[Release of UART Bootloader Applications v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart/releases/tag/v3.0.0)
+
+[Release of UART Bootloader Applications v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart/releases/tag/v3.0.0)
+
+* I2C Bootloader Applications
+* I2C Fail Safe Bootloader Applications
+* I2C Bootloader WLCSP Applications
+
+[Release of I2C Bootloader Applications v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c/releases/tag/v3.0.0)
+
+[Release of I2C Bootloader Applications v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c/releases/tag/v3.0.0)
+
+* USB Device HID Bootloader Applications
+* USB Host MSD Bootloader Applications
+
+[Release of USB Bootloader Applications v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb/releases/tag/v3.0.0)
+
+[Release of USB Bootloader Applications v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb/releases/tag/v3.0.0)
+
+* UDP Bootloader Applications
+
+[Release of Ethernet Bootloader Applications v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet/releases/tag/v3.0.0)
+
+[Release of Ethernet Bootloader Applications v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet/releases/tag/v3.0.0)
+
+* SD Card Bootloader Applications
+
+[Release of SDCARD Bootloader Applications v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard/releases/tag/v3.0.0)
+
+[Release of SDCARD Bootloader Applications v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard/releases/tag/v3.0.0)
+
 # USB package v3.6.0 update now available
 ## 2020/07/15
 
