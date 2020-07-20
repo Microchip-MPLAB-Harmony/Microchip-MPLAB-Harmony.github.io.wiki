@@ -1,3 +1,12 @@
+# X2C package v1.1.0 update
+## 2020/07/22
+
+Introducing X2C package in MPLAB Harmony 3 has been updated with support for X2C Model which enables model based development of embedded control algorithm in Scilab/Xcos + X2C environment using MPLAB Harmony 3 Embedded Software Framework. 
+
+[Release of X2C v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.1.0)
+
+[Release of X2C v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/releases/v1.1.0)
+
 # Bootloader package v3.4.0 update now available
 ## 2020/07/20
 
