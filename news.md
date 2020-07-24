@@ -1,3 +1,17 @@
+# Important changes - Content Manager v1.4.0 and MPLAB X Harmony 3 Plugin update now available
+## 2020/07/24
+
+Content Manager v1.4.0 has been updated with the following changes:
+- Added support to load manifest file to checkout all dependencies of Harmony Project. 
+- Added support to checkout dependencies of a local harmony package.
+- Added support to validate the selected remote path with existing framework setup for Content Manager.
+- Added support to avoid launching Content Manager when MHC is active.
+- Added support to list only annotated tags.
+
+[Release of Content Manager v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/contentmanager/releases/tag/v1.4.0)
+
+[Release of Content Manager v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/contentmanager/releases/v1.4.0)
+
 # X2C package v1.1.0 update
 ## 2020/07/22
 
