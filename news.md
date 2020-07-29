@@ -1,3 +1,16 @@
+# AWS Cloud v3.1.0 update
+## 2020/07/29
+
+AWS_Cloud has been updated with the following changes:
+
+* Supports ECC608 Integration with Amazon FreeRTOS.
+* Supports WINC1500/WINC3400 Integration for SAME54 with Amazon FreeRTOS.
+* Supports Amazon FreeRTOS 202002.00 Integration.
+
+[Release of aws_cloud v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aws_cloud/releases/tag/v3.1.0)
+
+[Release of aws_cloud v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aws_cloud/releases/v3.1.0)
+
 # Important changes - Content Manager v1.4.0 and MPLAB X Harmony 3 Plugin update now available
 ## 2020/07/24
 
