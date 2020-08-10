@@ -1,3 +1,14 @@
+# USB package v3.6.1 update now available
+## 2020/08/10
+
+USB package has been updated with the following changes: 
+* Dual Channel USB to UART application for ATSAMD21 Xplained Pro Evaluation kit.   
+* USB Host Hub demo for SAM9X60 and SAMA5D25 Microcprocessors. 
+
+[Release of USB v3.6.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.6.1)
+
+[Release of USB v3.6.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.6.1)
+
 # EtherCAT package v3.0.0 update
 ## 2020/08/04
 
