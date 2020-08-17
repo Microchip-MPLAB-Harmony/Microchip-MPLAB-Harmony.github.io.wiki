@@ -1,9 +1,21 @@
+# X2C package v1.1.1 update
+## 2020/08/18
+
+This is a minor release with following updates
+* Changed the reference path for x2c_installer_files as per update in X2C v6.3
+* Added .html files which enables offline access to user documetation
+* Added prefix of "readme" for every markdown file used in user documentation
+
+[Release of X2C v1.1.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.1.1)
+
+[Release of X2C v1.1.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/releases/v1.1.1)
+
 # USB package v3.6.1 update now available
 ## 2020/08/10
 
-USB package has been updated with the following changes: 
-* Dual Channel USB to UART application for ATSAMD21 Xplained Pro Evaluation kit.   
-* USB Host Hub demo for SAM9X60 and SAMA5D25 Microcprocessors. 
+USB package has been updated with the following changes:
+* Dual Channel USB to UART application for ATSAMD21 Xplained Pro Evaluation kit.
+* USB Host Hub demo for SAM9X60 and SAMA5D25 Microcprocessors.
 
 [Release of USB v3.6.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.6.1)
 
