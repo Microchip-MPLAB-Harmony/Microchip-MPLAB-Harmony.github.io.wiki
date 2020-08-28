@@ -1,3 +1,24 @@
+# Important changes - Graphics and Graphics Applications Packages v3.7.0 update now available
+## 2020/08/31
+
+The MPLAB Harmony 3 Graphics and Graphics Application packages have been updated.  The Legato Graphics Library has achieved device support parity with Harmony 3 Aria Graphics Library, with application and driver support from M0-core devices such as the SAM C21/D21 all the way to MPU class devices such as the SAM 9x60.
+
+Runtime JPEG and PNG decoding support has been added.  Global Palette is now supported in the Legato Graphics Library.
+
+The Legato Graphics Composer has been completely overhauled with improved performance and modernized esthetics.
+
+All Legato applications using external graphics controller such as SSD1963 and ILI9488 has been converted to use the External Graphics Controller Driver Generator.
+
+Multiple new applications has been added.  These include Legato Climate Control. It is the signature application to showcase Legato high-performance graphics on the PIC32 MZ DA with internal SRAM only (no DDR memory required).
+
+Another application is Legato Dashboard, which highlights the new Legato-exclusive feature: Graphics Canvas.  It is the new signature applications for PIC32 MZ DAS and runs on the new PIC32 MZ DA Curiosity development board.
+
+This is the final release of the Aria Graphics Library.  Various reported issues were addressed.  It is full-featured and production ready.
+
+[See release notes for Graphics v3.7.0](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.7.0/release_notes.md)
+
+[See release notes for Graphics Applications v3.7.0](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/blob/v3.7.0/release_notes.md)
+
 # X2C package v1.1.1 update
 ## 2020/08/18
 
