@@ -1,3 +1,22 @@
+# MHC package v3.5.1 update now available
+## 2020/08/31
+
+In addition to the usual maintenance in term of bug fixes, this release sees many improvements:
+
+- Added support to report MPLAB X analytics.
+- TrustZone-M enhancements and bug fixes.
+- Added project group feature to support TrustZone-M project.
+- Added support to display compiler information in the manifest file.
+- Added support to warn user about differences between Manifest and local Packages copies.
+- Added support to list only used modules of a project in manifest file.
+- Fixed Preprocessor macro update issue for TrustZone-M projects.
+- Added warning dialog if incompatible version of MPLAB Harmony Configurator plugin is installed.
+- Updated MPLAB Harmony Configurator plugin v3.6.0 to support new MHC changes.
+
+[Release of MHC v3.5.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.5.1)
+
+[Release of MHC v3.5.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.5.1)
+
 # Important changes - Graphics and Graphics Applications Packages v3.7.0 update now available
 ## 2020/08/31
 
