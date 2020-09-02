@@ -1,3 +1,43 @@
+# dev_packs, CSP, BSP and Core packages v3.8.0 update now available
+## 2020/09/03
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for PIC32CM MC00 , PIC32CM JH00/JH01, PIC32CM LE/LS, SAM A5D2 SiP/SOM and SAM R34/R35 products.
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories: 
+
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.8.0/apps/readme.md)  
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.8.0/apps/readme.md)
+ 
+- **New Features and Enhancements**
+  - I2C HS mode (3.4 Mbps) support for SERCOM peripheral
+  - SPI Slave support for SERCOM peripheral
+  - LIN Master and LIN Slave support for SERCOM peripheral
+  - I2C Slave support for PIC32M devices
+  - SPI Slave support for PIC32M devices
+  - CLC Peripheral library for PIC32MK product
+  - eMMC support for MCU devices with SDHC/SDMMC peripheral viz., PIC32MZ DA, SAM D5x/E5x and SAM E70
+  - Added support for exFAT file system
+  - Added Reset System Service
+  - Shadow Register support for PIC32M devices
+  - External interrupt support for PIC32M devices
+  - Reset Peripheral library for PIC32M devices
+  - Single-lane transfer mode for SQI peripheral      
+  - Added support for Single-lane mode in SST26 QSPI Flash driver
+  - Added support for CMSIS FreeRTOS v10.3.1
+
+[Release of CSP v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.8.0)
+
+[Release of CSP v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.8.0)
+
+[Release of BSP v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.8.0)
+
+[Release of BSP v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.8.0)
+
+[Release of Core v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.8.0)
+
+[Release of Core v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.8.0)
+
 # MHC package v3.5.1 update now available
 ## 2020/08/31
 
