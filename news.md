@@ -1,3 +1,31 @@
+# Bootloader Release v3.4.1
+## 2020/09/03
+
+- Updated Bootloader component to disable default linker file generation added in csp v3.8.0 as it requires custom linker file
+
+[Release of Bootloader v3.4.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader/releases/tag/v3.4.1)
+
+[Release of Bootloader v3.4.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader/releases/v3.4.1)
+
+# Bootloader Applications Release v3.0.1
+## 2020/09/03
+
+- Updated Bootloader test application projects to disable default linker file generation added in csp v3.8.0 as it requires custom linker file
+
+* Bootloader demo application are placed in below **GitHub repositories**
+    * [bootloader_apps_uart](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_usb](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+
+* Bootloader demo application are placed in below **Gitee repositories**
+    * [bootloader_apps_uart](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_usb](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+
 # azure-rtos-threadx package v3.2.0 update now available
 ## 2020/09/03
 
