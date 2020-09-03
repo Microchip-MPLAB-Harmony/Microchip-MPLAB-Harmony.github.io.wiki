@@ -1,3 +1,12 @@
+# azure-rtos-threadx package v3.2.0 update now available
+## 2020/09/03
+
+- Added Azure RTOS ThreadX v6.0.2 support in Harmony 3 for SAM and PIC32M devices
+
+[Release of azure-rtos-threadx v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/azure-rtos-threadx/releases/tag/v3.2.0)
+
+[Release of azure-rtos-threadx v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/azure-rtos-threadx/releases/v3.2.0)
+
 # dev_packs, CSP, BSP and Core packages v3.8.0 update now available
 ## 2020/09/03
 
