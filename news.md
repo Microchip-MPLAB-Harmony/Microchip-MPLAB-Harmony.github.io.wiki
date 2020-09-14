@@ -1,3 +1,14 @@
+# Aerospace package v3.2.0 update
+## 2020/09/14
+
+Along with the usual maintenance in term of bug fixes, this release bring examples improvement:
+
+- Regenerated Harmony files in examples with new CSP v3.8.0 version.
+
+[Release of Aerospace v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.2.0)
+
+[Release of Aerospace v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.2.0)
+
 # Bootloader Release v3.4.1
 ## 2020/09/03
 
