@@ -51,12 +51,12 @@ Along with the usual maintenance in term of bug fixes, this release bring exampl
 
 These releases bring support for new parts and many improvements, in addition to bug fixes:
 
-- **New part support** - This release introduces support for PIC32CM MC00 , PIC32CM JH00/JH01, PIC32CM LE/LS, SAM A5D2 SiP/SOM and SAM R34/R35 products.
-- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories: 
+- **New part support** - This release introduces support for SAM A5D2 SiP/SOM and SAM R34/R35 products.
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
 
- [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.8.0/apps/readme.md)  
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.8.0/apps/readme.md)
  [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.8.0/apps/readme.md)
- 
+
 - **New Features and Enhancements**
   - I2C HS mode (3.4 Mbps) support for SERCOM peripheral
   - SPI Slave support for SERCOM peripheral
@@ -70,7 +70,7 @@ These releases bring support for new parts and many improvements, in addition to
   - Shadow Register support for PIC32M devices
   - External interrupt support for PIC32M devices
   - Reset Peripheral library for PIC32M devices
-  - Single-lane transfer mode for SQI peripheral      
+  - Single-lane transfer mode for SQI peripheral
   - Added support for Single-lane mode in SST26 QSPI Flash driver
   - Added support for CMSIS FreeRTOS v10.3.1
 
