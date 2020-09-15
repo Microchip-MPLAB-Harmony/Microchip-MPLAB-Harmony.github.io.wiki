@@ -1,4 +1,19 @@
-#Cryptographic Package v3.6.0 Update
+# Touch package v3.8.0 update
+## 2020/09/16
+
+MH3 Touch package has been updated with the following changes:
+
+* Low Power Support is added.
+* Lump Support is added.
+* Binding Layer is disabled.
+
+All the supported touch demo application projects are moved to a separate repository - [Touch Applications](https://github.com/Microchip-MPLAB-Harmony/touch/tree/master/apps/readme.md)
+
+[Release of Touch v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.8.0)
+
+[Release of Touch v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.8.0)
+
+# Cryptographic Package v3.6.0 Update
 ## 2020/09/15
 - Additional configuration options for wolfCrypt
 - Support for v4.5.0 of wolfSSL and wolfCrypt
@@ -16,8 +31,6 @@
   * [Encrypt/Decrypt Demo](https://gitee.com/Microchip-MPLAB-Harmony/crypto_apps_encrypt_decrypt/releases/tag/v3.6.0)
   * [Large Hash Demo](https://gitee.com/Microchip-MPLAB-Harmony/crypto_apps_large_hash/releases/tag/v3.6.0)
   * [Speed Test Demo](https://gitee.com/Microchip-MPLAB-Harmony/crypto_apps_speed_test/releases/tag/v3.6.0)
-
-
 
 # Aerospace package v3.2.0 update
 ## 2020/09/14
