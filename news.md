@@ -1,3 +1,24 @@
+#Cryptographic Package v3.6.0 Update
+## 2020/09/15
+- Additional configuration options for wolfCrypt
+- Support for v4.5.0 of wolfSSL and wolfCrypt
+- Regeneration of projects for Core/CSP v3.8.0
+- Migration of demos to their own repos
+
+* Cryptographic Library and Demo Applications are placed in following **GitHub repositories**
+  * [Cryptographic Library](https://github.com/Microchip-MPLAB-Harmony/crypto/releases/tag/v3.6.0)
+  * [Encrypt/Decrypt Demo](https://github.com/Microchip-MPLAB-Harmony/crypto_apps_encrypt_decrypt/releases/tag/v3.6.0)
+  * [Large Hash Demo](https://github.com/Microchip-MPLAB-Harmony/crypto_apps_large_hash/releases/tag/v3.6.0)
+  * [Speed Test Demo](https://github.com/Microchip-MPLAB-Harmony/crypto_apps_speed_test/releases/tag/v3.6.0)
+
+* Cryptographic Library and Demo Applications are placed in following **Gitee repositories**
+  * [Cryptographic Library](https://gitee.com/Microchip-MPLAB-Harmony/crypto/releases/tag/v3.6.0)
+  * [Encrypt/Decrypt Demo](https://gitee.com/Microchip-MPLAB-Harmony/crypto_apps_encrypt_decrypt/releases/tag/v3.6.0)
+  * [Large Hash Demo](https://gitee.com/Microchip-MPLAB-Harmony/crypto_apps_large_hash/releases/tag/v3.6.0)
+  * [Speed Test Demo](https://gitee.com/Microchip-MPLAB-Harmony/crypto_apps_speed_test/releases/tag/v3.6.0)
+
+
+
 # Aerospace package v3.2.0 update
 ## 2020/09/14
 
