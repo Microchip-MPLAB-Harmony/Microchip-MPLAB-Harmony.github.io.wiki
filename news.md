@@ -1,3 +1,15 @@
+# Important changes - Content Manager v1.5.0 update now available
+## 2020/09/23
+
+Content Manager v1.5.0 has been updated with the following changes:
+- Added support to list application packages as sub tree of their parent API package. 
+- Added JFXtabpane view support for local packages, remote packages and application browser tabs.
+- Fixed bug when log window wasn't closed when exiting application.
+
+[Release of Content Manager v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/contentmanager/releases/tag/v1.5.0)
+
+[Release of Content Manager v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/contentmanager/releases/v1.5.0)
+
 # Touch package v3.8.0 update
 ## 2020/09/16
 
