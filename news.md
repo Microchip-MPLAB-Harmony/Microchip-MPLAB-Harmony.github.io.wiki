@@ -1,3 +1,20 @@
+# Net Package v3.6.2 Update
+## 2020/09/28
+MPLAB Harmony Net package is updated with following changes:
+
+* Added MHC support for TLS mutual auth for NET PRES Client
+* Added function to retrieve Client TLS parameters to certificate store files
+* Added new dropdown options to select X509 file formats for certificates and Private key (i.e. PEM or ASN1)
+* Added mutual auth empty function definition to certificate stub section for uniformity
+* CA cert format and Server cert format set to ASN1 in netPres.py to maintain backward compatibility
+* Changed MHC GUI field names for Client Certificate to Client CA Certififace
+* Added sys_reset_h2_adapter handling of PIC32M devices
+* Various Bug fixes.
+
+[Release of Net v3.6.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.6.2)
+
+[Release of Net v3.6.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.6.2)
+
 # Important changes - Content Manager v1.5.0 update now available
 ## 2020/09/23
 
