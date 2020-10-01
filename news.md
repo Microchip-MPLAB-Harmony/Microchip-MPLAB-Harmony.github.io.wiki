@@ -1,3 +1,30 @@
+# Graphics Package v3.8.0 Update
+## 2020/10/02
+
+MPLAB Harmony Graphics Package is updated with the following changes:
+
+- **Applications** - Graphics Applications Examples are moved to the product family specific repositories, to be published shortly.  Expect news update.
+- **Aria Graphics** - All drivers, tools and applications related to Aria Graphics are moved to an archive repository, to be published shortly.  Expect news update.
+
+PIC32MZ DA: GFX2D GPU is now support in Legato.
+The following features have been added:
+•  Scratch Buffer blit using GPU during GLCD V-Blank
+•  GPU-Accelerated Scratch Buffer Rendering 
+•  GLCD now supports per-layer double-buffering, with back-buffer/front-buffer sync accelerated with the GPU
+
+Graphics driver interface has been updated to IOCTL.  All supported graphics controller drivers has been converted to the new interface.
+
+Drivers for SSD1963 and ILI9488 are deprecated in this release.  These controllers are supported with the External Graphics Controller Driver/Generator going forward.
+
+Improvements to image asset streaming interface allows for more versatile peripheral driver support.
+
+Also of note are various fixes to widgets in middleware and Legato Graphics Composer.
+
+[See release notes for Graphics v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.0/release_notes.md)
+[See release notes for Graphics v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.0/release_notes.md)
+
+
+
 # Quick Docs package v1.1.0 update
 ## 2020/09/30
 
