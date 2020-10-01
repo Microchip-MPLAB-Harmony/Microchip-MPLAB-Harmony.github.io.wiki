@@ -1,3 +1,62 @@
+# Quick Docs package v1.1.0 update
+## 2020/09/30
+
+* Repo restructured to move offline documentation to "docs" folder
+
+**New Doc Pages**
+  - Application migration from 8-bit AVR to 32-bit SAM D21  
+  - Application migration from 8-bit PIC18F to 32-bit SAM D21  
+  - Build MPLAB Harmony v3 project with ARM GCC toolchain in MPLAB X IDE  
+  - Differences Between MPLAB Harmony v3 Synchronous and Asynchronous Drivers  
+  - Low Power Application on SAM L10 MCUs using Harmony v3 PLIBs	Peripheral  
+  - Low Power Application on SAM E54 MCU using Harmony v3 PLIBs	Peripheral  
+  - Create your first Motor Control Application using MPLAB Harmony v3
+
+**Updated Doc Pages**  
+- Harmony 3 Packages
+- MPLAB Harmony 3 Configurator (MHC)
+- Create “Hello World” application on PIC MCUs
+- Creating a New TrustZone Project
+
+[Release of Quick Docs v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.1.0)
+
+[Release of Quick Docs v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.1.0)
+
+
+
+# Reference Apps package v1.1.0 Update
+## 2020/09/30
+
+Following is the list of new application
+
+| Application | Description |
+| --- | --- |
+| google_cloud_iot_core |  Google Cloud IoT Core |
+| same51n_getting_started |  Getting Started using Harmony v3 Peripheral Libraries |
+| ble_fitness_tracker |  BLE Fitness Tracker |
+| pic32mzda_getting_started |  Getting Started using Harmony v3 Peripheral Libraries |
+| pic32mzda_sdcard_usb_audio_player |  SD Card USB Audio Player |
+| ack_bootloader |  Amazon Alexa Connect Kit (ACK) OTA Bootloader |
+| ack_helloworld |  Amazon Alexa Connect Kit (ACK) Hello World |
+| ack_microwave  |  Amazon Alexa Connect Kit (ACK) Microwave |
+| ack_smartlight |  Amazon Alexa Connect Kit (ACK) SmartLight |
+| ack_dashreplenishment |  Amazon Alexa Connect Kit (ACK) DashReplenishment |
+| pic18f_to_samd21_migration |  Application migration from 8-bit PIC18F to 32-bit SAM D21 |
+| atmega4809_to_samd21_migration |  Application migration from 8-bit PIC18F to 32-bit SAM D21 |
+| wifi_rgb_easy_configuration |  WiFi based RGB LED Control |
+| snake_game |  Snake Game |
+| same54_vending_machine |  Vending Machine |
+| same54_low_power |  Low Power |
+| samd21_ac_sleepwalk_singleshot_gcc | AC Sleepwalking Application built with GCC Toolchain  |
+| sdadc_conversion_interrupt | SDADC Conversion Interrupt Mode |
+| sdadc_conversion_polling | SDADC Conversion Polling Mode |
+| same54_sdcard_usb_audio_player | SD Card USB Audio Player |
+| same54_uart_live_update | Live Update |
+| saml11_trustzone_getting_started | TrustZone Getting Started |
+
+[Release of Reference Apps v1.1.0 in GitHub](https://github.com/MicrochipTech/MPLAB-Harmony-Reference-Apps/releases/tag/v1.1.0)
+
+
 # Net Package v3.6.2 Update
 ## 2020/09/28
 MPLAB Harmony Net package is updated with following changes:
@@ -19,7 +78,7 @@ MPLAB Harmony Net package is updated with following changes:
 ## 2020/09/23
 
 Content Manager v1.5.0 has been updated with the following changes:
-- Added support to list application packages as sub tree of their parent API package. 
+- Added support to list application packages as sub tree of their parent API package.
 - Added JFXtabpane view support for local packages, remote packages and application browser tabs.
 - Fixed bug when log window wasn't closed when exiting application.
 
