@@ -1,3 +1,22 @@
+# Wireless package v3.3.0 update
+## 2020/10/05
+
+Harmony 3 Wireless package has been updated with the following changes:
+
+* PIC32MZW1: Updated PIC32MZW1 WLAN driver to v3.1 with new application examples.
+* PIC32MZW1: Basic 802.11 Powersave implementation.
+* PIC32MZW1: New memory manager for improved stability.
+* PIC32MZW1: OTA Support.
+* PIC32MZW1: Support added for wireless Services.
+* WINC: Update WINC3400 FW/Driver to v1.3.1 along with application examples.
+* WINC: Add Bypass/Ethernet mode support for WINC3400 based on FW v1.3.1.
+* WINC: New Application examples support for SAME54
+* Updated Documentation for User guides and example applications.
+
+[Release of Wireless v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless/releases/tag/v3.3.0)
+
+[Release of Wireless v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless/releases/v3.3.0)
+
 # Graphics Package v3.8.0 Update
 ## 2020/10/02
 
