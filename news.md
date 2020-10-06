@@ -1,3 +1,13 @@
+# Graphics Package v3.8.1 Update
+## 2020/10/06
+
+MPLAB Harmony Graphics Package is updated to address an issue with MPLAB Harmony Graphics Composer failing to launch in Windows 10
+
+[See release notes for Graphics v3.8.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.1/release_notes.md)
+
+[See release notes for Graphics v3.8.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.1/release_notes.md)
+
+
 # Wireless package v3.3.0 update
 ## 2020/10/05
 
@@ -16,6 +26,7 @@ Harmony 3 Wireless package has been updated with the following changes:
 [Release of Wireless v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless/releases/tag/v3.3.0)
 
 [Release of Wireless v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless/releases/v3.3.0)
+
 
 # Graphics Package v3.8.0 Update
 ## 2020/10/02
@@ -40,8 +51,8 @@ Improvements to image asset streaming interface allows for more versatile periph
 Also of note are various fixes to widgets in middleware and Legato Graphics Composer.
 
 [See release notes for Graphics v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.0/release_notes.md)
-[See release notes for Graphics v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.0/release_notes.md)
 
+[See release notes for Graphics v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.0/release_notes.md)
 
 
 # Quick Docs package v1.1.0 update
