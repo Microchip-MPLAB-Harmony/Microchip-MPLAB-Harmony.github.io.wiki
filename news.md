@@ -1,3 +1,13 @@
+# Net Package v3.6.3 Update
+## 2020/10/19
+MPLAB Harmony Net package is updated with following changes:
+
+* Removed sys_reset_h2_adapter from the net repo
+
+[Release of Net v3.6.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.6.3)
+
+[Release of Net v3.6.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.6.3)
+
 # Graphics Package v3.8.1 Update
 ## 2020/10/06
 
