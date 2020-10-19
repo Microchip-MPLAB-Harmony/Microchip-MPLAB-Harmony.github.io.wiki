@@ -1,3 +1,12 @@
+# EtherCAT Package v3.1.0 Update
+## 2020/10/29
+
+The MPLAB Harmony 3 EtherCAT package provides a convenient method  to create LAN9253 based EtherCAT slave nodes that can then connect to a EtherCAT master (TwinCAT manager). The  package includes a LAN9253 driver designed to operate with the MPLAB Harmony CSP v3.8.1 library. The EtherCAT Library works with ARM Cortex Architecture. The included EtherCAT applications demonstrate File over EtherCAT (FOE) operation on a  LAN925x-SAM D51 Evaluation Board.
+
+[Release of EtherCAT v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/ethercat/releases/tag/v3.1.0)
+
+[Release of EtherCAT v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/ethercat/releases/v3.1.0)
+
 # Graphics Package v3.8.3 Update
 ## 2020/10/23
 
