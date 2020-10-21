@@ -1,14 +1,41 @@
+# Motor Control package v3.5.1 update
+## 2020/10/23
+
+MPLAB Harmony Motor Control package was updated with following changes:
+
+* Following motor control demo applications were added for PIC32CM MC00 Device Family
+  * Sensorless Field Oriented Control of PMSM Motor using Reduced Order Luenberger Observer
+  * Open Loop V/Hz control of AC Induction Motor
+  * Trapezoidal Control of BLDC Motor using Hall Sensors
+* Sensored Field Oriented Control demo using SAMRH71 + LX7720 has following updates
+  * Improved Dynamic Response of Hurst Motor
+  * Added reverse direction capability
+
+[Release of Motor Control v3.5.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/releases/tag/v3.5.1)
+
+[Release of Motor Control v3.5.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/releases/v3.5.1)
+
+# X2C package v1.1.2 update
+## 2020/10/23
+
+This is a minor release with following updates
+* Added X2CScope support for PIC32CM MC 00 device family
+
+[Release of X2C v1.1.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.1.2)
+
+[Release of X2C v1.1.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/releases/v1.1.2)
+
 # MHC package v3.6.0 update now available
 ## 2020/10/22
 
 MPLAB Harmony MHC package is updated with following changes::
 
-- Added component import and export capability in MHC 
+- Added component import and export capability in MHC
 - MHC project file structure has been updated to <configuration>.mhc folder.
 - Added migration support from harmony.prj to new project structure for old projects.
 - Optimized MHC code generation to reduce toolchain build time.
 - Added support to display auto scrollbars in project graph view.
-- MPLAB Harmony Configurator plugin has been updated to version 3.6.1. 
+- MPLAB Harmony Configurator plugin has been updated to version 3.6.1.
 
 [Release of MHC v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.6.0)
 
@@ -65,7 +92,7 @@ MPLAB Harmony Graphics Package is updated with the following changes:
 PIC32MZ DA: GFX2D GPU is now support in Legato.
 The following features have been added:
 •  Scratch Buffer blit using GPU during GLCD V-Blank
-•  GPU-Accelerated Scratch Buffer Rendering 
+•  GPU-Accelerated Scratch Buffer Rendering
 •  GLCD now supports per-layer double-buffering, with back-buffer/front-buffer sync accelerated with the GPU
 
 Graphics driver interface has been updated to IOCTL.  All supported graphics controller drivers has been converted to the new interface.
@@ -87,15 +114,15 @@ Also of note are various fixes to widgets in middleware and Legato Graphics Comp
 * Repo restructured to move offline documentation to "docs" folder
 
 **New Doc Pages**
-  - Application migration from 8-bit AVR to 32-bit SAM D21  
-  - Application migration from 8-bit PIC18F to 32-bit SAM D21  
-  - Build MPLAB Harmony v3 project with ARM GCC toolchain in MPLAB X IDE  
-  - Differences Between MPLAB Harmony v3 Synchronous and Asynchronous Drivers  
-  - Low Power Application on SAM L10 MCUs using Harmony v3 PLIBs	Peripheral  
-  - Low Power Application on SAM E54 MCU using Harmony v3 PLIBs	Peripheral  
+  - Application migration from 8-bit AVR to 32-bit SAM D21
+  - Application migration from 8-bit PIC18F to 32-bit SAM D21
+  - Build MPLAB Harmony v3 project with ARM GCC toolchain in MPLAB X IDE
+  - Differences Between MPLAB Harmony v3 Synchronous and Asynchronous Drivers
+  - Low Power Application on SAM L10 MCUs using Harmony v3 PLIBs	Peripheral
+  - Low Power Application on SAM E54 MCU using Harmony v3 PLIBs	Peripheral
   - Create your first Motor Control Application using MPLAB Harmony v3
 
-**Updated Doc Pages**  
+**Updated Doc Pages**
 - Harmony 3 Packages
 - MPLAB Harmony 3 Configurator (MHC)
 - Create “Hello World” application on PIC MCUs
