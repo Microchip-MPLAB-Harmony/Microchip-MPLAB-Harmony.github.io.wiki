@@ -1,3 +1,19 @@
+# MHC package v3.6.0 update now available
+## 2020/10/22
+
+MPLAB Harmony MHC package is updated with following changes::
+
+- Added component import and export capability in MHC 
+- MHC project file structure has been updated to <configuration>.mhc folder.
+- Added migration support from harmony.prj to new project structure for old projects.
+- Optimized MHC code generation to reduce toolchain build time.
+- Added support to display auto scrollbars in project graph view.
+- MPLAB Harmony Configurator plugin has been updated to version 3.6.1. 
+
+[Release of MHC v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.6.0)
+
+[Release of MHC v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.6.0)
+
 # Net Package v3.6.3 Update
 ## 2020/10/19
 MPLAB Harmony Net package is updated with following changes:
