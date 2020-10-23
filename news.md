@@ -1,3 +1,43 @@
+# Graphics Package v3.8.2 Update
+## 2020/10/23
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+* Update Legato Composer Interface Compatiblity with MHC v3.6.0
+* Legato Composer Sped Up Large String Table and Large Font Range Importing
+* Fixes Legato Composer Designer Window not panning or zooming designer screen if design dimension exceeds size
+* Replace casting of lePixelBuffer to gfxPixelBuffer in gfx_driver
+* Legato Composer Allow user to Disable Image decoders
+* Legato Composer Event Manager On_Hide Event Typo
+* Legato Library le_string callback variable using LE_MALLOC uninitialized
+* Set Legato Composer window to the foreground when closed thru MPLABX/MHC
+* Fixes issue with Legato Java Project Import Default Language
+* Fixes various customer reported issues for Legato renderer/widgets
+* Fixes issue with repeated font import not filtering non-C-friendly names
+* Various minor Legato Library fixes
+
+[See release notes for Graphics v3.8.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.2/release_notes.md)
+
+[See release notes for Graphics v3.8.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.2/release_notes.md)
+
+# Graphics Application Examples for PIC32MZ DA Family Release v3.8.0
+## 2020/10/23
+
+This is the initial release of Graphics Application Examples for PIC32MZ DA Family.
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.8.0/readme.md)
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.8.0/readme.md)
+
+# Graphics Application Examples for SAM 9x60 Family Release v3.8.0
+## 2020/10/23
+
+This is the initial release of Graphics Application Examples for SAM 9x60 Family
+
+[See information for Graphics Application Examples for SAM 9x60 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.8.0/readme.md)
+
+[See information for Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.8.0/readme.md)
+
 # Motor Control package v3.5.1 update
 ## 2020/10/23
 
