@@ -1,3 +1,14 @@
+# Graphics Package v3.8.3 Update
+## 2020/10/23
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+* Fixes wrong apps/readme.md file publish in v3.8.2
+
+[See release notes for Graphics v3.8.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.3/release_notes.md)
+
+[See release notes for Graphics v3.8.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.8.3/release_notes.md)
+
 # Graphics Package v3.8.2 Update
 ## 2020/10/23
 
