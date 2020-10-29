@@ -1,3 +1,13 @@
+# Net Package v3.6.4 Update
+## 2020/10/30
+MPLAB Harmony Net package is updated with following changes:
+
+* The TCP ISN calculation is done using a strong random function
+
+[Release of Net v3.6.4 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.6.4)
+
+[Release of Net v3.6.4 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.6.4)
+
 # EtherCAT Package v3.1.0 Update
 ## 2020/10/29
 
