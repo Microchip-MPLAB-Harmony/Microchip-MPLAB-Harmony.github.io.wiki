@@ -1,5 +1,17 @@
+# MHC Package v3.6.1 Update
+## 2020/10/30
+
+MPLAB Harmony MHC is updated with following changes:
+
+* Fixed IAR EWARM and Keil uVision project generation.
+
+[Release of MHC v3.6.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.6.1)
+
+[Release of MHC v3.6.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.6.1)
+
 # Net Package v3.6.4 Update
 ## 2020/10/30
+
 MPLAB Harmony Net package is updated with following changes:
 
 * The TCP ISN calculation is done using a strong random function
