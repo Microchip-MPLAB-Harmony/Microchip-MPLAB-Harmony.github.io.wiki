@@ -1,3 +1,17 @@
+# USB Package v3.7.0 Update
+## 2020/11/13
+
+MPLAB Harmony USB package is updated with following changes:
+
+ * Isochronous transfer support is added for USBFSV1 and USB Device Port drivers. This feature enables creating USB Device Audio applications for SAME5/D5/D2/L2x/D11/G55 Controllers. 
+ * Hardware periodic scheduler enabled for EHCI and OHCI Drivers. 
+ * USB Middleware and Drivers have been updated to build successfully with additional XC32 compiler switches.
+ * Added USB Host hub_msd demo for SAMD21 Xplained Pro Evaluation kit. 
+
+[Release of MHC v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.7.0)
+
+[Release of MHC v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.7.0)
+
 # MHC Package v3.6.1 Update
 ## 2020/10/30
 
