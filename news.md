@@ -1,3 +1,19 @@
+# MHC Package v3.6.2 Update
+## 2020/11/30
+
+MPLAB Harmony MHC is updated with following changes:
+
+* Harmony MPLAB X plugin has been renamed to MPLAB® Harmony 3 Launcher.
+* MPLAB® Harmony 3 Launcher plugin has been updated to version 3.6.2.
+* Fixed issues related to new project creation wizard.
+* Removed MHC version from module dependecy in project manifest file. 
+* MHC headless mode code generation command has been updated.
+* Added dialog informing user about the migration to new project configuration structure.
+
+[Release of MHC v3.6.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.6.2)
+
+[Release of MHC v3.6.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.6.2)
+
 # USB Package v3.7.0 Update
 ## 2020/11/13
 
