@@ -1,14 +1,16 @@
-# MHC Package v3.6.2 Update
+# MHC Package v3.6.2 Update - Please update MPLAB X Harmony plugin
 ## 2020/11/30
 
 MPLAB Harmony MHC is updated with following changes:
 
-* Harmony MPLAB X plugin has been renamed to MPLAB® Harmony 3 Launcher.
+* Harmony MPLAB® X plugin has been renamed to MPLAB® Harmony 3 Launcher.
 * MPLAB® Harmony 3 Launcher plugin has been updated to version 3.6.2.
 * Fixed issues related to new project creation wizard.
-* Removed MHC version from module dependecy in project manifest file. 
+* Removed MHC version from module dependecy in project manifest file.
 * MHC headless mode code generation command has been updated.
 * Added dialog informing user about the migration to new project configuration structure.
+
+If you are using Harmony within MPLAB X, you must update MPLAB X Harmony plugin.
 
 [Release of MHC v3.6.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.6.2)
 
@@ -19,10 +21,10 @@ MPLAB Harmony MHC is updated with following changes:
 
 MPLAB Harmony USB package is updated with following changes:
 
- * Isochronous transfer support is added for USBFSV1 and USB Device Port drivers. This feature enables creating USB Device Audio applications for SAME5/D5/D2/L2x/D11/G55 Controllers. 
- * Hardware periodic scheduler enabled for EHCI and OHCI Drivers. 
+ * Isochronous transfer support is added for USBFSV1 and USB Device Port drivers. This feature enables creating USB Device Audio applications for SAME5/D5/D2/L2x/D11/G55 Controllers.
+ * Hardware periodic scheduler enabled for EHCI and OHCI Drivers.
  * USB Middleware and Drivers have been updated to build successfully with additional XC32 compiler switches.
- * Added USB Host hub_msd demo for SAMD21 Xplained Pro Evaluation kit. 
+ * Added USB Host hub_msd demo for SAMD21 Xplained Pro Evaluation kit.
 
 [Release of MHC v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.7.0)
 
