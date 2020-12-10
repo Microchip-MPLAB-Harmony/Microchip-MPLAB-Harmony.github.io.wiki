@@ -1,3 +1,16 @@
+# MHC Package v3.6.4 Update
+## 2020/12/10
+
+MPLAB Harmony MHC is updated with following changes:
+
+* Fixed issue related to Harmony project generation for MPLAB X.
+
+Note: MHC v3.6.3, even if part of this update was fixing an issue for internal purpose (Continous Integration build jobs), thus not publicly released.
+
+[Release of MHC v3.6.4 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.6.4)
+
+[Release of MHC v3.6.4 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.6.4)
+
 # MHC Package v3.6.2 Update - Please update MPLAB X Harmony plugin
 ## 2020/11/30
 
