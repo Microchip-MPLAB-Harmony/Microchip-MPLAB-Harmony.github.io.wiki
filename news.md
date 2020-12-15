@@ -1,3 +1,14 @@
+# MHC Package v3.6.5 Update
+## 2020/12/15
+
+MPLAB Harmony Configurator is updated with following changes:
+
+* Fixed MPLAB X project issues related to MHC code generation.
+
+[Release of MHC v3.6.5 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.6.5)
+
+[Release of MHC v3.6.5 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.6.5)
+
 # MHC Package v3.6.4 Update
 ## 2020/12/10
 
