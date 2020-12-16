@@ -1,3 +1,19 @@
+# Net Package v3.7.0 Update
+## 2020/12/22
+
+MPLAB Harmony Net package is updated with following changes:
+
+* New applications repositories for the net distribution
+* Added IP static forwarding support
+* Added interfaces bridging at the MAC level
+* Updated ZCLL to announce its own address and use a better pseudo-random algorithm
+* TCP/IP MHC settings have been divided into *basic* and *advanced*
+* GMAC Driver added support for Priority Queuing
+
+[Release of Net v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.7.0)
+
+[Release of Net v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.7.0)
+
 # Touch package v3.9.0 update
 ## 2020/12/17
 
