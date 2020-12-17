@@ -1,3 +1,16 @@
+# Touch package v3.9.0 update
+## 2020/12/17
+
+MH3 Touch package has been updated with the following changes:
+
+* Low Power Support extended for - SAMC2x, SAM D1x, SAM E5x, SAM D5x, SAM L2x.
+
+All applications within touch_apps repository have been rebuilt - [Touch Applications](https://github.com/Microchip-MPLAB-Harmony/touch_apps/blob/master/readme.md)
+
+[Release of Touch v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.9.0)
+
+[Release of Touch v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.9.0)
+
 # MHC Package v3.6.5 Update
 ## 2020/12/15
 
