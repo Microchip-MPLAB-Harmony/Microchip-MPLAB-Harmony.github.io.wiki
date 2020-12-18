@@ -1,3 +1,132 @@
+# Graphics Application Examples for SAM C20 C21 Family Release v3.9.0
+## 2020/12/23
+
+This is the initial release of Graphics Application Examples for SAM C20 C21 Family.
+
+[See information for Graphics Application Examples for SAM C20 C21 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_c20_c21/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for SAM C20 C21 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_c20_c21/blob/v3.9.0/readme.md)
+
+# Graphics Application Examples for SAM A5D2x Family Release v3.9.0
+## 2020/12/23
+
+This is the initial release of Graphics Application Examples for SAM A5D2x Family.
+
+[See information for Graphics Application Examples for SAM A5D2x Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for SAM A5D2x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.0/readme.md)
+
+# Graphics Application Examples for PIC32MZ EF Family Release v3.9.0
+## 2020/12/23
+
+This is the initial release of Graphics Application Examples for PIC32MZ EF Family.
+
+[See information for Graphics Application Examples for PIC32MZ EF Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_ef/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for PIC32MZ EF Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_ef/blob/v3.9.0/readme.md)
+
+# Graphics Application Examples for SAM E70/S70/V70/V71 Family Release v3.9.0
+## 2020/12/23
+
+This is the initial release of Graphics Application Examples for SAM E70/S70/V70/V71 Family.
+
+[See information for Graphics Application Examples for SAM E70/S70/V70/V71 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_e70_s70_v70_v71/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for SAM E70/S70/V70/V71 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_e70_s70_v70_v71/blob/v3.9.0/readme.md)
+
+# Graphics Application Examples for SAM D5x/E5x Family Release v3.9.0
+## 2020/12/23
+
+This is the initial release of Graphics Application Examples for SAM D5x/E5x Family.
+
+[See information for Graphics Application Examples for SAM D5x/E5x Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for SAM D5x/E5x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/blob/v3.9.0/readme.md)
+
+# Graphics Application Examples for PIC32MZ DA Family Release v3.9.0
+## 2020/12/23
+
+Graphics Application Examples for PIC32MZ DA Family has been updated with the following changes:
+
+* Added Legato Video Player for MZ DA Curiosity with TM5000b display
+* Added Legato External Resources for MZ DA Curiosity with TM5000b display
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.0/readme.md)
+
+# Graphics Application Examples for SAM 9x60 Family Release v3.9.0
+## 2020/12/23
+
+Graphics Application Examples for SAM 9x60 Family has been updated with the following changes:
+
+* Added Legato Quickstart WVGA configuration for IAR Embedded WorkBench
+* Added Legato Dashboard WVGA configuration with Graphics Canvas support
+
+[See information for Graphics Application Examples for SAM 9x60 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.0/readme.md)
+
+# Graphics Package v3.9.0 Update
+## 2020/12/23
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+New Features
+* Legato Composer Mac OS Support Added (Build v1.13.3)
+* Added Multi-layer, Double-buffering, and Canvas for MPUs (SAM 9x60 and SAM A5D2)
+* Added GFX2D GPU support for SAM 9x60
+
+Issues Fixed
+* Update LCDC IOCTLS for Canvas Support
+* Windows Path/Java Path resolve issue
+* Add GPU interface for setting orientation
+* Fixes blending of alpha channels
+* LNF for property buttons and line entries
+* button setstring nullptr
+* Composer: Allow multi-image select and change property using Image Asset Manager
+* Missing leString_Free function
+* fixes hierarchy culling in pre-rendering stages
+* Legato Composer Radial Menu widget does not save the items number
+* Unable to change the root screen size
+* Add screen orientation feature for legato on sam9x60
+* Composer: Add hide/show option for layers
+* Legato Composer crashes when adding a new string (in some condition)
+* Legato Composer - RLE image data is in the wrong color mode
+* Legato - Asynchronous Screen State Machine
+* Legato - Harmony Delta Time support
+* Composer Image Manager does not support import image with chinese path or filename
+* Composer crashes when using arrow keys to move widgets
+* Legato - Circular Gauge Widget Live Update
+* add Batch image manipulation for MHGC
+* Legato - Group selection box arrow keys don't move all selected widgets
+* legato composer crash when dragging& moving widget in screen tree with mouse
+* legato composer crash when after adding data category for bar graph widget
+* Strings window under the Assets Tab in Legato Graphics Composer does not close
+* GFX - composer fails to load palettized PNGs
+* Legato Composer - Virtual sliders for properties
+* Fix canvas objects limit check
+* Fix IOCTL range check in GLCD driver
+* Fixes CRLF broken CJK fonts
+
+[See release notes for Graphics v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.0/release_notes.md)
+
+[See release notes for Graphics v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.0/release_notes.md)
+
+# Graphics Aria Archive Package v3.7.1 Update
+## 2020/12/23
+
+Aria Library from Graphics Package v3.7.0 is now housed in its own archive repository
+
+* Fix for textfield widget issues
+* 180 degree rotated fill fix for gfx2d gpu
+* Fix buffer swapping in LCDC driver
+* Enable alpha-blended Nano2D GPU fills
+
+[See release notes for Graphics Aria Archive v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_aria/blob/v3.7.1/release_notes.md)
+
+[See release notes for Graphics Aria Archive v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_aria/blob/v3.7.1/release_notes.md)
+
 # Net Package v3.7.0 Update
 ## 2020/12/22
 
