@@ -1,3 +1,15 @@
+# Graphics Application Examples for SAM 9x60 Family Release v3.9.1
+## 2020/01/08
+
+Graphics Application Examples for SAM 9x60 Family has received minor updates:
+
+* Fix Legato Quickstart WVGA MPLABX configuration
+* Address incorrect links in several markdowns
+
+[See information for Graphics Application Examples for SAM 9x60 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.1/readme.md)
+
+[See information for Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.1/readme.md)
+
 # Graphics Application Examples for SAM C20 C21 Family Release v3.9.0
 ## 2020/12/23
 
