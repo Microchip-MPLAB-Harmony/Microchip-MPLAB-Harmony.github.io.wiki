@@ -13,7 +13,7 @@ MPLAB Harmony Motor Control package has been been updated with following changes
     * Board: dsPICDEM MCHV-3 Development Board
 * Adding Flying Start support to PMSM_FOC Component
 * All motor control applications examples are moved to the product family specific repositories:
-[Motor Control application examples](https://github.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.8.0/apps/readme.md) 
+[Motor Control application examples](https://github.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.6.0/apps/readme.md) 
 
 
 # Graphics Application Examples for SAM 9x60 Family Release v3.9.1
