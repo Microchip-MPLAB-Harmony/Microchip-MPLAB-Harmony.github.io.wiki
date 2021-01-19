@@ -1,3 +1,16 @@
+# Class B SAM E5x/D5x package v2.0.0 is released
+## 2021/01/22
+
+The Harmony 3 Class B SAM E5x/D5x package v2.0.0 is released.
+
+* FPU self-test is separated from CPU self-test.
+* Documentation updates for the Class B Library.
+
+[Release of Class B v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_sam_e5x_d5x/releases/tag/v2.0.0)
+
+[Release of Class B v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_sam_e5x_d5x/releases/v2.0.0)
+
+
 # X2C package v1.1.3 update
 ## 2021/01/08
 
