@@ -1,3 +1,17 @@
+# AWS Cloud v3.2.0 update
+## 2021/02/02
+
+AWS Cloud has been updated with the following changes:
+
+* Supports WINC1500/WINC3400 Integration for SAME70, PIC32MZ and SAMG55 with FreeRTOS
+* Supports OTA Firmware Upgrade over MQTT for SAME54.
+* Added LED Shadow Client Demo with WINC1500 for SAME70, PIC32MZ and SAMG55.
+* Added FreeRTOS OTA Firmware Update Demo with WINC1500 and SAME54.
+
+[Release of aws_cloud v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aws_cloud/releases/tag/v3.2.0)
+
+[Release of aws_cloud v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aws_cloud/releases/v3.2.0)
+
 # !Important changes! - Graphics Package v3.9.1 Update
 ## 2021/01/27
 
@@ -119,7 +133,6 @@ The Harmony 3 Class B SAM E5x/D5x package v2.0.0 is released.
 [Release of Class B v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_sam_e5x_d5x/releases/tag/v2.0.0)
 
 [Release of Class B v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_sam_e5x_d5x/releases/v2.0.0)
-
 
 # X2C package v1.1.3 update
 ## 2021/01/08
