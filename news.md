@@ -1,3 +1,23 @@
+# Wireless package v3.4.0 Release Update
+## 2021/01/25
+
+Harmony 3 Wireless package has been updated with the following changes:
+
+* PIC32MZW1: WPA3 in non-RTOS mode(use of v3.6.2 of H3 crypto release mandatory for WPA3).
+* PIC32MZW1: Adds Ethernet support in Net and MQTT services (only Wi-Fi and Wi-Fi + Ethernet modes are supported in this release).
+* PIC32MZW1: Adds OTA example application.
+* PIC32MZW1: Adds Touch + Wi-Fi example application.
+* WINC: Adds support for WINC3400 FW v1.4.2.
+* WINC: Adds support for WINC1500 FW v19.7.3.
+* WINC: Adds support for WINC3400 FW v1.4.2 lite driver.
+* WINC: Adds support for WINC1500 FW v19.7.3 lite driver.
+* Updated Documentation for User guides and example applications.
+
+[Release of Wireless v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless/releases/tag/v3.4.0)
+
+[Release of Wireless v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless/releases/v3.4.0)
+
+
 # Class B SAM E5x/D5x package v2.0.0 is released
 ## 2021/01/22
 
