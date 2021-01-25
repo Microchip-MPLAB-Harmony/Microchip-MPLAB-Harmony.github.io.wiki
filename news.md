@@ -1,3 +1,15 @@
+# Touch package v3.9.1 update
+## 2021/01/25
+
+Harmony 3 Touch package has been updated following changes:
+* Event system low-power support added for SAML2x.
+* Project generation isue for PIC32MZW fixed.
+* Updating RTC period value halts the CPU due to count sync. Count sync is disabled.
+
+[Release of Touch v3.9.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.9.1)
+
+[Release of Touch v3.9.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.9.1)
+
 # Wireless package v3.4.0 Release Update
 ## 2021/01/25
 
@@ -16,7 +28,6 @@ Harmony 3 Wireless package has been updated with the following changes:
 [Release of Wireless v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless/releases/tag/v3.4.0)
 
 [Release of Wireless v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless/releases/v3.4.0)
-
 
 # Class B SAM E5x/D5x package v2.0.0 is released
 ## 2021/01/22
@@ -46,7 +57,7 @@ MPLAB Harmony Motor Control package has been been updated with following changes
     * Board: dsPICDEM MCHV-3 Development Board
 * Adding Flying Start support to PMSM_FOC Component
 * All motor control applications examples are moved to the product family specific repositories:
-[Motor Control application examples](https://github.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.6.0/apps/readme.md) 
+[Motor Control application examples](https://github.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.6.0/apps/readme.md)
 
 
 # Graphics Application Examples for SAM 9x60 Family Release v3.9.1
