@@ -1,3 +1,27 @@
+# !Important changes! - Graphics Package v3.9.1 Update
+## 2021/01/27
+
+**The GIT log (history of all commits) has been rewritten, including the release version tags, in order to reduce the time required to publish new releases.**
+**To update to the new version, the existing copy (clone) of this repository on your development system will need to be deleted and you will need to download (clone) the new repository version in its entirety. We are sorry for any inconvenience this causes.**
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+New Features
+* MH3-47394 Add 8-bit LUT support for LCC on Legato for MZ EF
+
+Issues Fixed
+* MH3-47099 Legato GFX Composer crashes when clicking on a Bar Graph widget or Line Graph widget
+* MH3-47054 Legato Composer: Parented widgets gets foreground in screen preview
+* Fixed Textfield Widget use str instead of hintText for getting string charRect
+* Fixed Circular Widget C99 compiler error
+* Legato Composer Linux/PC Build v1.13.5b
+* Legato Composer Mac Build v1.13.5b
+
+
+[See release notes for Graphics v3.9.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.1/release_notes.md)
+
+[See release notes for Graphics v3.9.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.1/release_notes.md)
+
 # Quick Docs package v1.2.0 update
 ## 2021/01/27
 
@@ -16,7 +40,7 @@
   - New video Weblinks added in "Basics" page
   - New video Weblinks added in "Peripheral Libraries" page
 
-[Release of Quick Docs v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.2.0)  
+[Release of Quick Docs v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.2.0)
 [Release of Quick Docs v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.2.0)
 
 
@@ -35,13 +59,13 @@ Following is the list of new applications
 | samd21_getting_started_freertos | Getting Started with Harmony v3 Drivers using FreeRTOS |
 | same51n_low_power_with_oled_c_click | Low Power Application with OLED C Click |
 
-Following is the list of updated applications  
+Following is the list of updated applications
 
-| Application | Description |  Comment |  
+| Application | Description |  Comment |
 | --- | --- | --- |
-| snake_game |  Snake Game | Fixed image view issue in documentation |  
-| ack_bootloader |  Amazon Alexa Connect Kit (ACK) OTA Bootloader | Updated to support ACK SDK v3.2 |  
-| ack_helloworld |  Amazon Alexa Connect Kit (ACK) Hello World | Updated to support ACK SDK v3.2 |  
+| snake_game |  Snake Game | Fixed image view issue in documentation |
+| ack_bootloader |  Amazon Alexa Connect Kit (ACK) OTA Bootloader | Updated to support ACK SDK v3.2 |
+| ack_helloworld |  Amazon Alexa Connect Kit (ACK) Hello World | Updated to support ACK SDK v3.2 |
 | ack_microwave |  Amazon Alexa Connect Kit (ACK) Microwave | Updated to support ACK SDK v3.2 |
 | ack_smartlight  |  Amazon Alexa Connect Kit (ACK) SmartLight | Updated to support ACK SDK v3.2 |
 | ack_dashreplenishment |  Amazon Alexa Connect Kit (ACK) DashReplenishment | Updated to support ACK SDK v3.2 |
@@ -50,7 +74,7 @@ Following is the list of updated applications
 | sdadc_conversion_interrupt | SDADC Conversion Interrupt Mode | Updated documentation with reference application note link |
 | sdadc_conversion_polling | SDADC Conversion Polling Mode | Updated documentation with reference application note link |
 
-[Release of Reference Apps v1.2.0 in GitHub](https://github.com/MicrochipTech/MPLAB-Harmony-Reference-Apps/releases/tag/v1.2.0)  
+[Release of Reference Apps v1.2.0 in GitHub](https://github.com/MicrochipTech/MPLAB-Harmony-Reference-Apps/releases/tag/v1.2.0)
 [Release of Reference Apps v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/MPLAB-Harmony-Reference-Apps/releases/v1.2.0)
 
 # Touch package v3.9.1 update
