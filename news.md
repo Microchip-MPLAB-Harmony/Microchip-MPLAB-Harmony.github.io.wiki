@@ -1,3 +1,58 @@
+# Quick Docs package v1.2.0 update
+## 2021/01/27
+
+**New Doc Pages**
+  - Difference Between MPLAB Harmony v3 PLIBs and Drivers	Basic
+  - MPLAB Harmony v3 Synchronous drivers and their usage in FreeRTOS based applications
+  - Arm TrustZone Getting Started Application on SAM L11 MCUs
+  - Getting Started with Harmony v3 Drivers on SAM D21 MCUs Using FreeRTOS
+  - Code generation and API considerations for migration from MCC
+  - Migrating ASF SAM C21 Application to MPLAB Harmony v3 PIC32CM MC
+  - Getting Started with USB on SAM MCUs Using MPLAB® Harmony v3
+
+**Updated Doc Pages**
+  - Application migration from 8-bit AVR to 32-bit SAM D21 MCU
+  - Application migration from 8-bit PIC18F to 32-bit SAM D21 MCU	Migration
+  - New video Weblinks added in "Basics" page
+  - New video Weblinks added in "Peripheral Libraries" page
+
+[Release of Quick Docs v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.2.0)  
+[Release of Quick Docs v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.2.0)
+
+
+# Reference Apps package v1.2.0 update
+## 2020/01/22
+
+Following is the list of new applications
+
+| Application | Description |
+| --- | --- |
+| pic32cm_mc_curiosity_getting_started |  Getting Started using Harmony v3 Peripheral Libraries |
+| pic32cmmc_getting_started |  Getting Started using Harmony v3 Peripheral Libraries |
+| pic32cmmc_temp_based_fan_control_oled_c | Temperature based Fan Speed Control with OLED C click display |
+| getting_started_drivers_middleware | Getting Started with Drivers and Middleware |
+| same54c_getting_started  | Getting Started using Harmony v3 Peripheral Libraries |
+| samd21_getting_started_freertos | Getting Started with Harmony v3 Drivers using FreeRTOS |
+| same51n_low_power_with_oled_c_click | Low Power Application with OLED C Click |
+
+Following is the list of updated applications  
+
+| Application | Description |  Comment |  
+| --- | --- | --- |
+| snake_game |  Snake Game | Fixed image view issue in documentation |  
+| ack_bootloader |  Amazon Alexa Connect Kit (ACK) OTA Bootloader | Updated to support ACK SDK v3.2 |  
+| ack_helloworld |  Amazon Alexa Connect Kit (ACK) Hello World | Updated to support ACK SDK v3.2 |  
+| ack_microwave |  Amazon Alexa Connect Kit (ACK) Microwave | Updated to support ACK SDK v3.2 |
+| ack_smartlight  |  Amazon Alexa Connect Kit (ACK) SmartLight | Updated to support ACK SDK v3.2 |
+| ack_dashreplenishment |  Amazon Alexa Connect Kit (ACK) DashReplenishment | Updated to support ACK SDK v3.2 |
+| google_cloud_iot_core |  Google Cloud IoT Core | Update demo to support 32 character length password and SSID to support single space character |
+| snake_game |  Snake Game | Fixed image view issue in documentation |
+| sdadc_conversion_interrupt | SDADC Conversion Interrupt Mode | Updated documentation with reference application note link |
+| sdadc_conversion_polling | SDADC Conversion Polling Mode | Updated documentation with reference application note link |
+
+[Release of Reference Apps v1.2.0 in GitHub](https://github.com/MicrochipTech/MPLAB-Harmony-Reference-Apps/releases/tag/v1.2.0)  
+[Release of Reference Apps v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/MPLAB-Harmony-Reference-Apps/releases/v1.2.0)
+
 # Touch package v3.9.1 update
 ## 2021/01/25
 
