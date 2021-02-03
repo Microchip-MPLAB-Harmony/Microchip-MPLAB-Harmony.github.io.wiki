@@ -9,6 +9,18 @@ Aerospace v3.3.0 has been updated with the following changes:
 
 [Release of Aerospace v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.3.0)
 
+# USB Package v3.7.1 Update
+## 2021/02/26
+
+MPLAB Harmony USB package is updated with following changes:
+
+ - The USB applications examples are moved to the USB Functionality specific repositories.
+ - Hardware periodic scheduler enabled for EHCI and OHCI Drivers.
+
+[Release of MHC v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.7.1)
+
+[Release of MHC v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.7.1)
+
 # MHC Package v3.7.0 Update
 ## 2021/02/23
 
