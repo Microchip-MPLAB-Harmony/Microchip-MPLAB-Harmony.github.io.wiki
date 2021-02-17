@@ -16,10 +16,12 @@ and support for Microchip hardware development tools and boards.
 
 | **Device Family**  | [MPLAB® X](https://www.microchip.com/mplab/mplab-x-ide) | [bsp](https://github.com/Microchip-MPLAB-Harmony/bsp) | [dev_packs](https://github.com/Microchip-MPLAB-Harmony/dev_packs) | [core](https://github.com/Microchip-MPLAB-Harmony/core) | [csp](https://github.com/Microchip-MPLAB-Harmony/csp) |
 |:---                     |  :---:  | :---: |   :---:   | :---: | :---: |
+| PIC32C MC<sup>1</sup>   |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MK                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MX                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MZ EF             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | PIC32 MZ DA             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| PIC32 MZ W1<sup>1</sup> |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM9X60                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAMA5D2                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM C20/C21             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
@@ -29,14 +31,15 @@ and support for Microchip hardware development tools and boards.
 | SAM G55                 |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM L10/L11             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM L21/L22             |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
-| SAM RH71<sup>1</sup>    |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| SAM RH71                |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 | SAM S70/E70/V70/V71     |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
+| WFI32<sup>1</sup>       |   Yes   |  Yes  |    Yes    |  Yes  |  Yes  |
 
 <sup>1</sup> Beta Release
 ## Middleware and Applications Support
 
 MPLAB® Harmony 3 middleware provides powerful library packages for key capabilities required by today's embedded devices. Middleware is adapted to hardware-specific details by driver components. Drivers are available for many
-Microchip 32-bit devices and development boards. Applications showcase new devices and popular boards and usage models. Refer to release notes in the middleware repositories linked in the following table to find the middleware
+Microchip 32-bit devices and development boards. Applications showcase new devices and popular boards and usage models. Refer to release notes in the middleware repositories linked in the following table find the middleware
 library or application that demonstrates the usage and hardware combination in which you are most interested.
 
 | Package | Description |
