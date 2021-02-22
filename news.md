@@ -1,5 +1,23 @@
+# MHC Package v3.7.0 Update
+## 2021/02/23
+
+MPLAB Harmony Configurator is updated with following changes:
+* MPLAB® Harmony 3 Launcher has been updated to v3.6.3 (MPLAB X Plugin)
+* Optimized MHC startup time.
+* Fixed export button enable issue in export dialog when path is selected first.
+* Fixed issue of Incorrect Library path in MHC Headless mode code generation.
+* Fixed Setting key duplication issue in MHC Headless mode code generation.
+* Fixed issue of user value update in read only string symbol when string panel lost the focus.
+* Prefix and trailing delimiters from setting values have been removed and sorted to maintain a single order in setting symbols.
+* In Project Manifest, adding "unknown" as version for packages not cloned as git repositories
+* Fixed other minor issues.
+
+[Release of MHC v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.7.0)
+
+[Release of MHC v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.7.0)
+
 # Important changes - Content Manager v1.6.0 update now available
-## 2021/02/24
+## 2021/02/23
 
 Content Manager v1.6.0 has been updated with the following changes:
 * Added support to load project manifest file automatically from project directory.
