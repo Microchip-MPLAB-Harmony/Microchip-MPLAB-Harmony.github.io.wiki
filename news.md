@@ -1,3 +1,48 @@
+# dev_packs, CSP, BSP and Core packages v3.9.0 update now available
+## 2021/02/23
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+[PIC32MX3/4](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mx),
+[SAM R21](https://www.microchip.com/wwwproducts/en/ATSAMR21G18A),
+[SAM R30](https://www.microchip.com/en-us/products/wireless-connectivity/sub-ghz/sam-r30), and
+[SAM R34/R35](https://www.microchip.com/en-us/products/wireless-connectivity/lora-technology/sam-r34-r35) families of 32-bit microcontrollers.
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.9.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.9.0/apps/readme.md)
+
+- **New Features and Enhancements**
+  - Added Compatibility with C++
+  - Added SPI Slave support for FLEXCOM and SPI peripheral
+  - Added I2C Slave support for FLEXCOM and TWIHS peripheral
+  - Added 9-bit UART mode support
+  - Added UART FIFO support for FLEXCOM peripheral
+  - Added SPI FIFO and multiple chip-select support for FLEXCOM and SPI peripheral
+  - Added CRC support for DMA peripheral
+  - Added Timer, Compare and Capture mode support for TCC peripheral
+  - Added DWT peripheral library for Cortex-M4 and Cortex-M7
+  - Added support to configure security bit to lock FLASH memory for SAM MCUs
+  - Added Power peripheral library to support low power mode for PIC32M MCUs
+  - Added support for DMA chaining, Auto-enable, Half-done and pattern match features in PIC32M DMA peripheral
+  - Added NAND Flash driver support on SAM 9X60
+  - Added Mbed OS 6 RTOS support for Cortex M0+, M4 and M7
+  - Updated Fat-fs code to version R0.14a and removed support for older Fat-fs version R0.11a
+  - Updated Time System Service to work with Systick
+
+[Release of CSP v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.9.0)
+
+[Release of CSP v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.9.0)
+
+[Release of BSP v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.9.0)
+
+[Release of BSP v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.9.0)
+
+[Release of Core v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.9.0)
+
+[Release of Core v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.9.0)
+
 # AWS Cloud v3.2.0 update
 ## 2021/02/02
 
