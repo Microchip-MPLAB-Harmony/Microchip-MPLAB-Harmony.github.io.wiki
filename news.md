@@ -1,3 +1,16 @@
+# Important changes - Content Manager v1.6.0 update now available
+## 2021/02/24
+
+Content Manager v1.6.0 has been updated with the following changes:
+* Added support to load project manifest file automatically from project directory.
+* Added support to warn user if mhc update is available in remote.
+* Added support to warn user when Content Manager is closed if any download/update/checkout operation are in progress.
+* Fixed trustzone project copy issue in Application Browser.
+
+[Release of Content Manager v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/contentmanager/releases/tag/v1.6.0)
+
+[Release of Content Manager v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/contentmanager/releases/v1.6.0)
+
 # dev_packs, CSP, BSP and Core packages v3.9.0 update now available
 ## 2021/02/23
 
