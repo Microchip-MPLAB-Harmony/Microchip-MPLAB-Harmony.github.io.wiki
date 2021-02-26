@@ -1,3 +1,14 @@
+# Aerospace package v3.3.0 update
+## 2021/02/26
+
+Aerospace v3.3.0 has been updated with the following changes:
+- Regenerated Harmony examples with new DFP 2.2.112 version and CSP v3.9.0 version.
+- Update warning compiler switches in the configuration of examples projects.
+
+[Release of Aerospace v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.3.0)
+
+[Release of Aerospace v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.3.0)
+
 # MHC Package v3.7.0 Update
 ## 2021/02/23
 
