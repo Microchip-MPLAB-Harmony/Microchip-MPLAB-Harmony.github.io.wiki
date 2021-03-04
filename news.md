@@ -1,3 +1,16 @@
+# New Harmony package - Mbed OS RTOS v3.0.0
+## 2021/03/04
+
+- This release introduces support for Harmony 3 Mbed OS RTOS v6.7.0 on Microchip 32 bit SAM MCU devices based on Cortex-M0+, Cortex-M4 and Cortex-M7 core
+
+[Release of mbed_os_rtos v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mbed_os_rtos/releases/tag/v3.0.0)
+
+[Release of mbed_os_rtos v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mbed_os_rtos/releases/v3.0.0)
+
+[Release of mbed_os_rtos_apps v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mbed_os_rtos_apps/releases/tag/v3.0.0)
+
+[Release of mbed_os_rtos_apps v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mbed_os_rtos_apps/releases/v3.0.0)
+
 # Aerospace package v3.3.0 update
 ## 2021/02/26
 
