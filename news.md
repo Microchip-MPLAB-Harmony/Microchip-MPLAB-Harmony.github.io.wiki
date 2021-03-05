@@ -1,3 +1,17 @@
+# Net Package v3.7.1 Update
+## 2021/03/09
+
+MPLAB Harmony Net package is updated with following changes:
+
+* SNTP Added run time enable/disable functionality
+* TCP Allows disabling of the Crypt RNG usage
+* DHCPV6 client now has MHC support
+* Various bug fixes
+
+[Release of Net v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.7.1)
+
+[Release of Net v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.7.1)
+
 # New Harmony package - Mbed OS RTOS v3.0.0
 ## 2021/03/04
 
