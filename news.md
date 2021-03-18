@@ -1,3 +1,79 @@
+# Graphics Package v3.9.2 Update
+## 2021/03/22
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+New Features
+* MH3-50862 Add Image Preprocessing UI and code generation support
+* MH3-51432 Add 8-bit LUT support for LCC on Legato for SAM E70
+* MH3-46945 H3 Segment LCD support for SAML22
+
+Issues Fixed
+* MH3-46974 Reset sequence not proper for OLED C click
+* MH3-46942 No test for invalid index parameter in list widget code
+* MH3-50874 Legato Radio button widget doesn't work after destroying it
+* MH3-50912 Scroll Bar Widget "swapDimensions" incorrect
+* MH3-50961 Selecting more than one widget in the designer crashes Composer
+* MH3-50971 Line Graph Widget Skin Classic Compile Error
+* MH3-50972 Legato Widget InvalidateBorderAreas function has unused code
+* MH3-51106 Legato GFX - The Radio button CallbackEvent function are not generated
+* MH3-51130 Legato Composer - Image Manager Tree Drag Crash
+* MH3-51402 GFX Legato "Uses Cache" option for LCC doesn't work if is unchecked for ATSAME70Q21B
+
+Legato Composer Linux/PC Build v1.14.4b
+Legato Composer Mac Build v1.14.4b
+
+[See release notes for Graphics v3.9.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.2/release_notes.md)
+
+[See release notes for Graphics v3.9.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.2/release_notes.md)
+
+# Graphics Application Examples for SAM 9x60 Family Release v3.9.2
+## 2021/03/19
+
+Graphics Application Examples for SAM 9x60 Family has been updated with the following changes:
+
+New Features
+* Added Legato Quickstart WVGA configuration with 270 Orientation
+
+[See information for Graphics Application Examples for SAM 9x60 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.2/readme.md)
+
+[See information for Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.2/readme.md)
+
+# Graphics Application Examples for SAM A5D2x Family Release v3.9.1
+## 2021/03/19
+
+Graphics Application Examples for SAM A5D2x Family has been updated with the following changes:
+
+Issues Fixed
+* Fixed issues with packages and documentation
+
+[See information for Graphics Application Examples for SAM A5D2x Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.1/readme.md)
+
+[See information for Graphics Application Examples for SAM A5D2x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.1/readme.md)
+
+# Graphics Application Examples for PIC32MZ DA Family Release v3.9.1
+## 2021/03/19
+
+Graphics Application Examples for PIC32MZ DA Family has been updated with the following changes:
+
+New Features
+* Added Legato Quickstart Vertical Orientation for PIC32 MZ DA Curiosity
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.1/readme.md)
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.1/readme.md)
+
+# Graphics Application Examples for SAM L22 Family Release v3.9.0
+## 2021/03/19
+
+This is the initial release of Graphics Application Examples for SAM L22 Family.
+
+* Added Quickstart application with Segmented LCD Controller support
+
+[See information for Graphics Application Examples for SAM L22 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_l22/blob/v3.9.0/readme.md)
+
+[See information for Graphics Application Examples for SAM L22 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_l22/blob/v3.9.0/readme.md)
+
 # Net Package v3.7.1 Update
 ## 2021/03/09
 
