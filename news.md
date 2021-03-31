@@ -1,3 +1,18 @@
+# Touch package v3.9.2 update
+## 2021/03/31
+
+MH3 Touch package has been updated with the following changes:
+
+* Fixed issue - Touch configuration panel cannot open when MHC upgrades to 3.7.0
+* Fixed issue - Gesture disables timer start
+* Fixed issue - SAMD5x-E5x driven shield prescaler offset value
+* Fixed issue - Keys module for boost mode calibration issue
+
+[Release of Touch v3.9.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.9.2)
+
+[Release of Touch v3.9.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.9.2)
+
+
 # Graphics Package v3.9.2 Update
 ## 2021/03/22
 
