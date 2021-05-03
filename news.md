@@ -21,9 +21,10 @@ Issues Fixed
 * Legato Composer Linux/PC Build v1.14.4b
 * Legato Composer Mac Build v1.14.4b
 
-[See release notes for Graphics v3.9.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.3/release_notes.md)
+[See release notes for Graphics v3.9.3 in GitHub](https://microchip-mplab-harmony.github.io/gfx/release_notes.html)
 
 [See release notes for Graphics v3.9.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.3/release_notes.md)
+
 
 # Graphics Application Examples for SAM D5x E5x Family Release v3.9.1
 ## 2021/05/05
@@ -31,37 +32,41 @@ Issues Fixed
 Graphics Application Examples for SAM D5x E5x Family has been updated with the following changes:
 
 New Features
-* Added Legato Quickstart WVGA configuration with 270 Orientation
+* Added Legato Quickstart for the IGAT Development Board
+* Added Legato IGAT Showcase for the IGAT Development Board
 
-[See information for Graphics Application Examples for SAM 9x60 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.2/readme.md)
+[See information for Graphics Application Examples for SAM D5x E5x Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/)
 
-[See information for Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.2/readme.md)
+[See information for Graphics Application Examples for SAM D5x E5x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/blob/v3.9.1/readme.md)
 
-# Graphics Application Examples for SAM A5D2x Family Release v3.9.1
-## 2021/03/19
 
-Graphics Application Examples for SAM A5D2x Family has been updated with the following changes:
+# Graphics Application Examples for SAM E70/S70/V70/V71 Family Release v3.9.1
+## 2021/05/05
+
+Graphics Application Examples for SAM E70/S70/V70/V71 Family has been updated with the following changes:
 
 Issues Fixed
-* Fixed issues with packages and documentation
+* Added Legato Quickstart with SAM E70 LCC Global Palette 8-LUT WQVGA
+* Added Legato Quickstart in 90-Orientation with SAM E70 LCC WQVGA
 
-[See information for Graphics Application Examples for SAM A5D2x Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.1/readme.md)
+[See information for Graphics Application Examples for SAM E70/S70/V70/V71 Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_sam_e70_s70_v70_v71/)
 
-[See information for Graphics Application Examples for SAM A5D2x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.1/readme.md)
+[See information for Graphics Application Examples for SAM E70/S70/V70/V71 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_e70_s70_v70_v71/blob/v3.9.1/readme.md)
 
-# Graphics Application Examples for PIC32MZ DA Family Release v3.9.1
-## 2021/03/19
 
-Graphics Application Examples for PIC32MZ DA Family has been updated with the following changes:
+# Graphics Application Examples for PIC32MZ EF Family Release v3.9.1
+## 2021/05/05
+
+Graphics Application Examples for PIC32MZ EF Family has been updated with the following changes:
 
 New Features
-* Added Legato Quickstart Vertical Orientation for PIC32 MZ DA Curiosity
+* Added Legato Quickstart for PIC32MZ EF Curiosity 2.0 with maXTouch Curiosity Pro Display via 16-bit parallel interface
+* Added Legato Quickstart in 90-orientation for PIC32MZ EF Curiosity 2.0 with High-Performance 4.3" WQVGA Display Module with maXTouch® Technology
+* Added Legato Quickstart for PIC32MZ EF Curiosity 2.0 using 8-bit CLUT with High-Performance WVGA LCD Display Module with maXTouch ® Technology
 
-[See information for Graphics Application Examples for PIC32MZ DA Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.1/readme.md)
+[See information for Graphics Application Examples for PIC32MZ EF Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_pic32mz_ef/)
 
-[See information for Graphics Application Examples for PIC32MZ DA Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.1/readme.md)
-
-
+[See information for Graphics Application Examples for PIC32MZ EF Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_ef/blob/v3.9.1/readme.md)
 
 
 # Touch package v3.9.2 update
