@@ -1,3 +1,69 @@
+# Graphics Package v3.9.3 Update
+## 2021/05/05
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+New Features
+* MH3-51808 Add Integrated Graphics Touch Driver support
+
+Issues Fixed
+* MH3-45527 add touch rotation to generic touch controller
+* MH3-51417 Evaluate GPU blit of pre-processed images
+* MH3-51419 Evaluate how GFX2D handles image blits with non-opaque pixels differently with Base Layer vs OVR1 and OVR2
+* MH3-51547 Enable Scratch Buffer padding if MZDA is selected in project wizard
+* MH3-51669 Display polarity settings not changing
+* MH3-51749 Support LCD backlight brightness control
+* MH3-51796 duplicate 'const' declaration specifier in sys_input_listener.c
+* MH3-51809 libnano compile error: 'memset' used with length equal to number of elements without multiplication by element size
+* MH3-51845 LCDC Driver Layer DMA interrupt not firing
+* MH3-52004 Add Layer IRQ Callback in LCDC driver
+* MH3-52089 Double buffering feature appears broken for LCDC (SAM 9x60/A5D2)
+* Legato Composer Linux/PC Build v1.14.4b
+* Legato Composer Mac Build v1.14.4b
+
+[See release notes for Graphics v3.9.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.3/release_notes.md)
+
+[See release notes for Graphics v3.9.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.3/release_notes.md)
+
+# Graphics Application Examples for SAM D5x E5x Family Release v3.9.1
+## 2021/05/05
+
+Graphics Application Examples for SAM D5x E5x Family has been updated with the following changes:
+
+New Features
+* Added Legato Quickstart WVGA configuration with 270 Orientation
+
+[See information for Graphics Application Examples for SAM 9x60 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.2/readme.md)
+
+[See information for Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.2/readme.md)
+
+# Graphics Application Examples for SAM A5D2x Family Release v3.9.1
+## 2021/03/19
+
+Graphics Application Examples for SAM A5D2x Family has been updated with the following changes:
+
+Issues Fixed
+* Fixed issues with packages and documentation
+
+[See information for Graphics Application Examples for SAM A5D2x Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.1/readme.md)
+
+[See information for Graphics Application Examples for SAM A5D2x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.1/readme.md)
+
+# Graphics Application Examples for PIC32MZ DA Family Release v3.9.1
+## 2021/03/19
+
+Graphics Application Examples for PIC32MZ DA Family has been updated with the following changes:
+
+New Features
+* Added Legato Quickstart Vertical Orientation for PIC32 MZ DA Curiosity
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.1/readme.md)
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.9.1/readme.md)
+
+
+
+
 # Touch package v3.9.2 update
 ## 2021/03/31
 
