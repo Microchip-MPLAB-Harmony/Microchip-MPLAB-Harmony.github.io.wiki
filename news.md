@@ -1,5 +1,16 @@
+# USB Package v3.7.2 Update
+## 2021/05/17
+
+MPLAB Harmony USB package is updated with following changes:
+
+ - MPLAB® Harmony USB Host and Device stack firmware has been updated to operate with MPLAB® XC32 v3.x Compiler.
+
+[Release of USB v3.7.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.7.2)
+
+[Release of USB v3.7.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.7.2)
+
 # Net Package v3.7.2 Update
-## 2021/05/14
+## 2021/05/17
 
 MPLAB Harmony Net package is updated with following changes:
 
@@ -15,7 +26,7 @@ MPLAB Harmony Net package is updated with following changes:
 [Release of Net v3.7.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.7.2)
 
 # CSP and Core packages v3.9.1 update
-## 2021/05/12
+## 2021/05/17
 
 * This release fixes the issues reported by MPLAB XC32 v3.00 compiler
 
@@ -227,9 +238,9 @@ MPLAB Harmony USB package is updated with following changes:
  - The USB applications examples are moved to the USB Functionality specific repositories.
  - Hardware periodic scheduler enabled for EHCI and OHCI Drivers.
 
-[Release of MHC v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.7.1)
+[Release of USB v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.7.1)
 
-[Release of MHC v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.7.1)
+[Release of USB v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.7.1)
 
 # MHC Package v3.7.0 Update
 ## 2021/02/23
