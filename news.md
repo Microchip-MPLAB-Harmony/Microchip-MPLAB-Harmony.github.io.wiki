@@ -1,3 +1,19 @@
+# Net Package v3.7.2 Update
+## 2021/05/14
+
+MPLAB Harmony Net package is updated with following changes:
+
+* FTP server added lower case commands support
+* DHCP Client uses the extended ID for virtual interfaces only
+* DNS client updated the selection of the DNS server index and interface
+* Packed attribute applied to all IGMP packet structures
+* Various fixes for build with xc32 v3.0
+* Various bug fixes
+
+[Release of Net v3.7.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.7.2)
+
+[Release of Net v3.7.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.7.2)
+
 # CSP and Core packages v3.9.1 update
 ## 2021/05/12
 
