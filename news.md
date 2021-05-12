@@ -1,3 +1,8 @@
+# CSP and Core packages v3.9.1 update
+## 2021/05/12
+
+* This release fixes the issues reported by MPLAB XC32 v3.00 compiler
+
 # Graphics Package v3.9.3 Update
 ## 2021/05/05
 
