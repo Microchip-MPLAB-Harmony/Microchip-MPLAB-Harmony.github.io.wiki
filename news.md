@@ -1,3 +1,86 @@
+# Bootloader Release v3.5.0 update
+## 2021/05/25
+
+The Harmony 3 Bootloader package has been updated with the following changes:
+
+* **Serial Memory Bootloader** for SAM, PIC32M and PIC32C family of 32-bit microcontrollers.
+    - I2C EEPROM
+    - SPI EEPROM
+    - SPI Flash
+    - QSPI Flash
+
+* **USB Live Update** for SAM and PIC32M family of 32-bit microcontrollers.
+
+* **Ethernet UDP Live Update** for SAM and PIC32M family of 32-bit microcontrollers.
+
+* **CAN Bootloader** for SAM family of 32-bit microcontrollers.
+
+* **PIC32CM MC family** of 32-bit microcontrollers
+    - UART Bootloader
+    - I2C Bootloader
+    - SD Card Bootloader
+
+* **PIC32MZ W1 family** of 32-bit microcontrollers
+    - UART Bootloader Bootloader
+    - USB Device HID Bootloader
+    - USB Host MSD Bootloader
+    - Ethernet UDP Bootloader
+    - SD Card Bootloader
+
+* Added new **File System Bootloader** component supporting below medias
+    - SD Card
+    - USB Host MSD
+    - Serial Memory
+
+* Updated default optimization level for all bootloaders to **-O2**
+
+* Added markdown based documentation for Bootloader Library
+
+[Release of Bootloader v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader/releases/tag/v3.5.0)
+
+[Release of Bootloader v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader/releases/v3.5.0)
+
+* Bootloader demo application are placed in below **GitHub repositories**
+    * [bootloader_apps_uart](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_can](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+
+* Bootloader demo application are placed in below **Gitee repositories**
+    * [bootloader_apps_uart](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_can](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+
+# New Bootloader application packages v3.0.0 now available
+## 2021/05/24
+
+Following new Harmony 3 Bootloader application packages have been released:
+
+* CAN Bootloader Applications
+* CAN Fail Safe Bootloader Applications
+
+[Release of CAN Bootloader Applications v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_can/releases/tag/v3.0.0)
+
+[Release of CAN Bootloader Applications v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_can/releases/tag/v3.0.0)
+
+* I2C EEPROM Bootloader Applications
+* SPI EEPROM Bootloader Applications
+* SPI Flash Bootloader Applications
+* QSPI Flash Bootloader Applications
+* FS SPI Flash Bootloader Applications
+* FS QSPI Flash Bootloader Applications
+
+[Release of Serial Memory Bootloader Applications v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory/releases/tag/v3.0.0)
+
+[Release of Serial Memory Bootloader Applications v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory/releases/tag/v3.0.0)
+
 # wireless_system_pic32mzw1_wfi32e01 v3.4.1 Update
 ## 2021/05/21
 
