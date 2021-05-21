@@ -1,3 +1,60 @@
+# wireless_system_pic32mzw1_wfi32e01 v3.4.1 Update
+## 2021/05/21
+
+MPLAB Harmony wireless_system_pic32mzw1_wfi32e01 package is updated with following changes:
+- 'Wireless' repository now renamed to 'Wireless_wifi'
+- Going Forward, Wireless system services component for PIC32MZW1 will reside in below repositories.
+
+[Release of wireless_system_pic32mzw1_wfi32e01 v3.4.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/releases/tag/v3.4.1)
+
+[Release of wireless_system_pic32mzw1_wfi32e01 v3.4.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/releases/v3.4.1)
+
+# wireless_apps_pic32mzw1_wfi32e01 v3.4.1 Update
+## 2021/05/21
+
+MPLAB Harmony wireless_apps_pic32mzw1_wfi32e01 package is updated with following changes:
+- 'Wireless' repository now renamed to 'Wireless_wifi'
+- Going Forward, example applications for PIC32MZW1 product will reside in below repositories.
+
+[Release of wireless_apps_pic32mzw1_wfi32e01 v3.4.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/releases/tag/v3.4.1)
+
+[Release of wireless_apps_pic32mzw1_wfi32e01 v3.4.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/releases/v3.4.1)
+
+# wireless_apps_winc3400 v3.4.1 Update
+## 2021/05/21
+
+MPLAB Harmony wireless_apps_winc3400 package is updated with following changes:
+- 'Wireless' repository now renamed to 'Wireless_wifi'
+- Going Forward, example applications for WINC3400 product will reside in below repositories.
+
+[Release of wireless_apps_winc3400 v3.4.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/releases/tag/v3.4.1)
+
+[Release of wireless_apps_winc3400 v3.4.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/releases/v3.4.1)
+
+# wireless_apps_winc1500 v3.4.1 Update
+## 2021/05/21
+
+MPLAB Harmony wireless_apps_winc1500 package is updated with following changes:
+- 'Wireless' repository now renamed to 'Wireless_wifi'
+- Going Forward, example applications for WINC1500 product will reside in below repositories.
+
+[Release of wireless_apps_winc1500 v3.4.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/releases/tag/v3.4.1)
+
+[Release of wireless_apps_winc1500 v3.4.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/releases/v3.4.1)
+
+# Wireless_wifi v3.4.1 Update
+## 2021/05/21
+
+MPLAB Harmony Wireless_wifi package is updated with following changes:
+- 'Wireless' repository now renamed to 'Wireless_wifi'
+- Going Forward, example applications and system services for wireless_wifi products will reside in separate repositories.
+- PIC32MZW1: Bifurcation of repo components (Firmware, Host Driver etc) from Example applications.
+- WINC: Bifurcation of repo components (Firmware, Host Driver etc) from Example applications.
+
+[Release of Wireless_wifi v3.4.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/Wireless_wifi/releases/tag/v3.4.1)
+
+[Release of Wireless_wifi v3.4.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/Wireless_wifi/releases/v3.4.1)
+
 # USB Package v3.7.2 Update
 ## 2021/05/17
 
