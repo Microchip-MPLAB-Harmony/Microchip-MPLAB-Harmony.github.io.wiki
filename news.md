@@ -1,3 +1,34 @@
+# MPLAB Harmony v3 Reference Apps package v1.3.0 Update
+## 2021/06/29
+
+New demo applications on the following development boards are added.
+- SAM E51 Curiosity Nano Evaluation Kit
+- SAM E54 Curiosity Ultra Development Board
+- PIC32CM MC00 Curiosity Nano Evaluation Kit
+- SAM E54 Xplained Pro Evaluation Kit
+- SAM C21 Xplained Pro Evaluation Kit
+
+For details – Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)
+
+[Release of Reference Apps v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.3.0)  
+[Release of Reference Apps v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.3.0)  
+[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)  
+
+
+
+# MPLAB Harmony v3 Quick Docs package v1.3.0 update
+## 2021/06/29
+ 
+Following new doc pages are added
+- Getting Started with Harmony v3 Drivers on SAM E5x MCUs Using FreeRTOS
+- Getting Started with Harmony v3 Drivers on SAM C2x MCUs Using FreeRTOS
+ 
+[Release of Quick Docs v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.3.0)  
+[Release of Quick Docs v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.3.0)  
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)  
+
+
+
 # Wireless_wifi v3.5.0 Update
 ## 2021/06/18
 
