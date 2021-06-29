@@ -1,3 +1,13 @@
+# MHC Package v3.8.0 Update
+## 2021/06/29
+
+MPLAB Harmony Configurator is updated with following changes:
+* New feature: introducing Harmony Package Plugins support.
+
+[Release of MHC v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.8.0)
+
+[Release of MHC v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.8.0)
+
 # MPLAB Harmony v3 Reference Apps package v1.3.0 Update
 ## 2021/06/29
 
@@ -10,24 +20,20 @@ New demo applications on the following development boards are added.
 
 For details – Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)
 
-[Release of Reference Apps v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.3.0)  
-[Release of Reference Apps v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.3.0)  
-[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)  
-
-
+[Release of Reference Apps v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.3.0)
+[Release of Reference Apps v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.3.0)
+[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)
 
 # MPLAB Harmony v3 Quick Docs package v1.3.0 update
 ## 2021/06/29
- 
+
 Following new doc pages are added
 - Getting Started with Harmony v3 Drivers on SAM E5x MCUs Using FreeRTOS
 - Getting Started with Harmony v3 Drivers on SAM C2x MCUs Using FreeRTOS
- 
-[Release of Quick Docs v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.3.0)  
-[Release of Quick Docs v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.3.0)  
-[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)  
 
-
+[Release of Quick Docs v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.3.0)
+[Release of Quick Docs v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.3.0)
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)
 
 # Wireless_wifi v3.5.0 Update
 ## 2021/06/18
@@ -37,14 +43,14 @@ the **PIC32MZW1 device only**.
 
 **Devtools Note: PIC32MZW1 supports MPLABX IDE v5.50 & XC32 v2.50 version of the compiler with this release(not XC32 v3.00 yet).**
 
-### New Features
+**New Features**
 - PIC32MZW1: Improved Scanning.
 - PIC32MZW1: Configurable group rekey timeout API in softAP mode.
 - PIC32MZW1: API to disconnect an associated STA associated with softAP based on the input association handle.
 
-##### `Recommendation for UDP Rx usage: Applications which use the Harmony implementation of UDP Rx should update the UDP Rx Queue limit to 16 (up from the default value of 7). In Microchip Harmony Configurator, this setting is in: UDP -> Advanced Settings -> RX Queue Limit. `
+**`Recommendation for UDP Rx usage: Applications which use the Harmony implementation of UDP Rx should update the UDP Rx Queue limit to 16 (up from the default value of 7). In Microchip Harmony Configurator, this setting is in: UDP -> Advanced Settings -> RX Queue Limit. `**
 
-### Bug fixes
+**Bug fixes**
 - PIC32MZW1: Assert in call to WDRV_PIC32MZW_BSSConnect() if configUSE_TIMERS is enabled.
 - PIC32MZW1: Data frames are sent as 'Data' not 'QOSData'
 - PIC32MZW1: Ethernet driver double de-init causes crash on RTOS.
