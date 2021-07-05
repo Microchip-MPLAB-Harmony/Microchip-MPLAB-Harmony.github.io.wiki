@@ -1,3 +1,14 @@
+# PIC32CM MC00 Class B package v1.0.0 is released
+## 2021/07/07
+
+The Harmony 3 'PIC32CM MC00 Class B' package is released.
+
+This is the initial release to support PIC32CM MC00 devices.
+
+[Release of PIC32CM MC00 Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32cm_mc/releases/tag/v1.0.0)
+
+[Release of PIC32CM MC00 Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32cm_mc/releases/v1.0.0)
+
 # MHC Package v3.8.0 Update
 ## 2021/06/29
 
