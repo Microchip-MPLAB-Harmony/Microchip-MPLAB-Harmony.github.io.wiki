@@ -1,3 +1,42 @@
+# USB Package v3.8.0 Update
+## 2021/07/09
+
+MPLAB Harmony USB is updated with the following changes:
+* The following mew USB Device demonstration applications are added.
+    - HID Basic Remote Wakeup Example (hid_basic_remote_wakeup)
+    - USB-UART Bridge Single Channel Example (usb_uart_bridge_single)
+    - MSD Multiple LUN Example (msd_multiple_luns)
+    - CDC Serial Emulator MSD Example (cdc_serial_emulator_msd)
+- Added MPLABX USB Device, Host and Dual_role demonstration application configurations for following development boards.
+    - [Curiosity PIC32MZ EF 2.0 Development Board](https://www.microchip.com/Developmenttools/ProductDetails/DM320209)
+    - [Curiosity PIC32MX470 Development Board](https://www.microchip.com/Developmenttools/ProductDetails/dm320103)
+    - [SAM9X60-EK Evaluation Board](https://www.microchip.com/developmenttools/ProductDetails/DT100126)
+    - [SAMA5D2 Xplained Ultra Board](https://www.microchip.com/Developmenttools/ProductDetails/ATSAMA5D2C-XULT)
+    - [SAMA5D27 SOM1 Kit1](https://www.microchip.com/developmenttools/ProductDetails/atsama5d27-som1-ek1)
+    - [ATSAMA5D27-WLSOM1 Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320117)
+
+[Release of USB v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.8.0)
+
+[Release of USB v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.8.0)
+
+* USB demo application are placed in the following **GitHub repositories**
+   * [Release of usb_apps_device v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.1.0)
+
+   * [Release of usb_apps_host v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.1.0)
+
+   * [Release of usb_apps_dual_role v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/releases/tag/v3.1.0)
+
+   * [Release of usb_apps_multi_controller v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/releases/tag/v3.8.0)
+
+* USB demo application are placed in the following **GitTee repositories**
+  * [Release of usb_apps_device v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.1.0)
+
+  * [Release of usb_apps_host v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.1.0)
+
+  * [Release of usb_apps_dual_role v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/releases/tag/v3.1.0)
+
+  * [Release of usb_apps_multi_controller v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/releases/tag/v3.8.0)
+
 # PIC32CM MC00 Class B package v1.0.0 is released
 ## 2021/07/07
 
