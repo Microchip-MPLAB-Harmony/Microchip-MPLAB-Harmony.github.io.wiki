@@ -1,3 +1,21 @@
+# Net Package v3.7.3 Update
+## 2021/07/12
+
+This Harmony Net release provides support for Microsoft NetxDuo and Azure IoT demos.
+
+This release changes the allocation of the MAC packets and the payload alignment.
+Protocol structures are now 32 bit boundary aligned.
+MAC drivers have been updated to work with the new packet layout.
+
+**Regular Harmony networking demos should use the previous v3.7.2 release!**
+Complete testing with the new allocation scheme will be part of the net v3.8.0 release.
+
+* MAC drivers: Updated the MC packet structure for a more efficient payload alignment. Protocol structures are now 32 bit aligned.
+
+[Release of Net v3.7.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.7.3)
+
+[Release of Net v3.7.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.7.3)
+
 # USB Package v3.8.0 Update
 ## 2021/07/09
 
