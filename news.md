@@ -1,3 +1,17 @@
+# Touch package v3.10.0 update
+## 2021/07/14
+
+Harmony 3 Touch package has been updated following changes:
+* Driven shield support extended for - SAM D1x, SAM D20 
+* Acquisition engine and library are separate in MHC project graph 
+* PIC32MZDA device support 
+
+All applications within touch_apps repository have been rebuilt - [Touch Applications](https://github.com/Microchip-MPLAB-Harmony/touch_apps/blob/master/readme.md)
+
+[Release of Touch v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.10.0)
+
+[Release of Touch v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.10.0)
+
 # Net Package v3.7.3 Update
 ## 2021/07/12
 
