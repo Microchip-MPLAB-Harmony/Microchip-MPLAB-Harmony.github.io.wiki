@@ -1,10 +1,75 @@
+# Graphics Package v3.9.4 Update
+## 2021/07/26
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+### New Features
+
+* MH3-53713	LCDC HEO Layer Support
+
+### Issues Fixed
+
+* MH3-51543	GFX Composer: Memory mapped locations ID are not set to 0
+* MH3-51576	Can't load a Aria Composer Project using Legato Composer
+* MH3-53057	Composer crashes when importing Aria project
+* MH3-53111	touch down event missing rect-to-layer space translation
+* MH3-54915	Legato Checkbox Widget Bevel Generates Exception, doesn't respond to Touch
+* MH3-54996	Legato leWidget* root variables issue
+* Fixed LCDC driver double buffer issue
+
+* Legato Composer Linux/PC Build v1.16.6b
+* Legato Composer Mac Build v1.16.6b
+
+[See release notes for Graphics v3.9.4 in GitHub](https://microchip-mplab-harmony.github.io/gfx/release_notes.html)
+
+[See release notes for Graphics v3.9.4 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.4/release_notes.md)
+
+
+# Graphics Application Examples for SAM 9x60 Family Release v3.9.3
+## 2021/07/26
+
+Graphics Application Examples for SAM 9x60 Family has been updated with the following changes:
+
+### New Features
+
+New features added in this release are as follows:
+
+- Added Blank Quickstart (Single-Buffered) WVGA configuration
+- Added Blank Quickstart (Double-Buffered) WVGA configuration
+- Added Blank Canvas Quickstart WVGA configuration
+- Added Legato Canvas Quickstart WVGA configuration
+
+
+[See information for Graphics Application Examples for SAM 9x60 Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_sam_9x60/release_notes.html)
+
+[See information for Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/blob/v3.9.3/readme.md)
+
+
+# Graphics Application Examples for SAM A5D2x Family Release v3.9.2
+## 2021/07/26
+
+Graphics Application Examples for SAM A5D2x Family has been updated with the following changes:
+
+### New Features
+
+New features added in this release are as follows:
+
+- Added Blank Quickstart (Single-Buffered) WVGA configuration
+- Added Blank Quickstart (Double-Buffered) WVGA configuration
+- Added Blank Canvas Quickstart WVGA configuration
+- Added Legato Canvas Quickstart WVGA configuration
+
+[See information for Graphics Application Examples for SAM A5D2x Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_sam_a5d2/release_notes.html)
+
+[See information for Graphics Application Examples for SAM A5D2x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/blob/v3.9.2/readme.md)
+
 # Touch package v3.10.0 update
 ## 2021/07/14
 
 Harmony 3 Touch package has been updated following changes:
-* Driven shield support extended for - SAM D1x, SAM D20 
-* Acquisition engine and library are separate in MHC project graph 
-* PIC32MZDA device support 
+* Driven shield support extended for - SAM D1x, SAM D20
+* Acquisition engine and library are separate in MHC project graph
+* PIC32MZDA device support
 
 All applications within touch_apps repository have been rebuilt - [Touch Applications](https://github.com/Microchip-MPLAB-Harmony/touch_apps/blob/master/readme.md)
 
