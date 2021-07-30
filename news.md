@@ -1,5 +1,5 @@
 # Wireless System for PIC32MZW1/WFI32 v3.5.0 Update
-## 2021/07/28
+## 2021/07/30
 
 MPLAB Wireless system for PIC32MZW1/WFI32 has been updated with the following changes:
 
@@ -34,7 +34,7 @@ MPLAB Wireless system for PIC32MZW1/WFI32 has been updated with the following ch
 
 
 # Wireless Applications for PIC32MZW1/WFI32 v3.5.0 Update
-## 2021/07/28
+## 2021/07/30
 
 MPLAB Wireless applications for PIC32MZW1/WFI32 has been updated with the following changes:
 
