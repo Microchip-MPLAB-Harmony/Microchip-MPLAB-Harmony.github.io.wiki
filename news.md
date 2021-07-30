@@ -1,3 +1,56 @@
+# Wireless System for PIC32MZW1/WFI32 v3.5.0 Update
+## 2021/07/28
+
+MPLAB Wireless system for PIC32MZW1/WFI32 has been updated with the following changes:
+
+### New Features
+
+* Updated dependencies. Please refer to package.xml to see the versions used in this release.
+* New OTA update service and bootloader.
+* System Component group has been renamed to System Confugiration.
+* [WIFI] Wi-Fi service control message SYS_WIFI_GETCONFIG renamed to SYS_WIFI_GETWIFICONFIG
+* [WIFI] No reboot required for AP-STA mode switch.
+* [WIFI] Advanced scanning options in Wi-Fi service menu.
+* [WIFI] Functionality to disconnect a STA in AP mode.
+* [WIFI] Scan support in AP mode (feature enabled in from underlying wireless library.)
+* [WIFIPROV] User storage option for Wi-Fi provisioning credentials.
+* [WIFIPROV] Provisioning data will be stored in last 4 KB of NVM. This region will be reserved by the compiler.
+* [MQTT] Includes MQTT callback template and intialization in generated code.
+* Note: All system components are now available under the wireless component tree in MHC.
+
+### Bug fixes and Improvements
+
+* Migration to XC32 v3.01
+* Services updated to use latest netpres component.
+* Improvements in DHCP component instantiation by services.
+* UDP Rx queue limit auto-configuration by Net Service.
+* Documentation updates and addition of developer guides.
+* Improved MQTT reconnection logic to handle network disconnections.
+* Stability improvements.
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_pic32mzw1_wfi32e01/release_notes.html)
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/blob/v3.5.0/release_notes.md)
+
+
+# Wireless Applications for PIC32MZW1/WFI32 v3.5.0 Update
+## 2021/07/28
+
+MPLAB Wireless applications for PIC32MZW1/WFI32 has been updated with the following changes:
+
+### New Features
+* Please refer to the system services release notes.
+
+### Bug fixes and Improvements
+
+* Please refer to the system services release notes.
+* UART3 is now configured to use RK13/RK14 pins.
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_pic32mzw1_wfi32e01/release_notes.html)
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/blob/v3.5.0/release_notes.md)
+
+
 # Graphics Package v3.9.4 Update
 ## 2021/07/26
 
