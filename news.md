@@ -1,3 +1,43 @@
+# Motor Control package v3.7.0 update
+## 2020/08/05
+
+MPLAB Harmony Motor Control package has been been updated with following changes:
+
+* SAMC2x and PIC32CM MC device support - Added Reduced Order Leuemberger Observer on SAMC21 and PIC32CM MC devices in PMSM_FOC component.
+* Added open loop support in encoder based FOC
+* Supported user input for speed reference and current reference
+* Added pmsm_foc_hall_sam_e54_mclv2 static example project
+
+[Release of motor_control v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/releases/tag/v3.7.0)
+
+[Release of motor_control v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/releases/v3.7.0)
+
+### Motor control demo applications repositories:
+[Release of mc_apps_pic32cm_mc v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/releases/tag/v3.1.0)
+
+[Release of mc_apps_pic32cm_mc v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/releases/v3.1.0)
+
+[Release of mc_apps_pic32mk v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/releases/tag/v3.1.0)
+
+[Release of mc_apps_pic32mk v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/releases/v3.1.0)
+
+[Release of mc_apps_sam_c2x v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/releases/tag/v3.1.0)
+
+[Release of mc_apps_sam_c2x v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/releases/v3.1.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/releases/tag/v3.1.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/releases/v3.1.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/releases/tag/v3.1.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/releases/v3.1.0)
+
+[Release of mc_apps_sam_rh71 v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/releases/tag/v3.1.0)
+
+[Release of mc_apps_sam_rh71 v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/releases/v3.1.0)
+
+
 # Wireless System for PIC32MZW1/WFI32 v3.5.0 Update
 ## 2021/07/30
 
