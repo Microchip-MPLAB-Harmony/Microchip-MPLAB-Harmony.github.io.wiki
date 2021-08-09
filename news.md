@@ -1,3 +1,19 @@
+# Graphics Application Examples for SAM D5x E5x Family Release v3.9.2
+## 2021/08/11
+
+Graphics Application Examples for SAM D5x E5x Family has been updated with the following changes:
+
+New Features
+
+* Added Legato Showcase Plus for the SAM E54 Curiosity Ultra Development Board
+* USB MSD reader support added to Legato Flash
+* Legato Cooker, Legato Adventure and Legato Monitor are removed as their features are replicated in Legato Showcase Plus
+
+[See information for Graphics Application Examples for SAM D5x E5x Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/)
+
+[See information for Graphics Application Examples for SAM D5x E5x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/blob/v3.9.2/readme.md)
+
+
 # Motor Control package v3.7.0 update
 ## 2020/08/05
 
