@@ -1,3 +1,25 @@
+# 10BASE-T1S package v1.0.0 released
+## 2021/08/12
+
+This release adds support for the LAN867x 10BASE-T1S PHY device family.
+
+Microchip's LAN8670, LAN8671 and LAN8672 Ethernet Physical Layer (PHY) transceivers are
+high-performance, small-footprint devices enabling connections to standard systems of
+low-speed devices including sensors and actuators that previously required their own
+communication systems.
+With the LAN8670/1/2 devices, all-Ethernet infrastructures in most OT and IT systems can be
+expanded to the edges of the network. Microchip's LAN8670/1/2 devices eliminate the need for
+gateways that in the past were needed to interconnect incompatible communication systems.
+The single pair of wires reduces cost, while the multidrop bus architecture reduces the need
+for expensive switches and enhances scalability.
+Several nodes can operate on the same bus line with high data throughput.
+
+For more information please contact Microchip Support or Sales.
+
+[Release of net_10base_t1s v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.0.0)
+
+[Release of net_10base_t1s v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.0.0)
+
 # Graphics Application Examples for SAM D5x E5x Family Release v3.9.2
 ## 2021/08/11
 
