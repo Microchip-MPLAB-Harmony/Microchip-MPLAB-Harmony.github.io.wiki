@@ -50,7 +50,7 @@ MPLAB Harmony Motor Control package has been been updated with following changes
 
 [Release of motor_control v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/releases/v3.7.0)
 
-### Motor control demo applications repositories:
+Motor control demo applications repositories:
 [Release of mc_apps_pic32cm_mc v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/releases/tag/v3.1.0)
 
 [Release of mc_apps_pic32cm_mc v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/releases/v3.1.0)
@@ -81,7 +81,7 @@ MPLAB Harmony Motor Control package has been been updated with following changes
 
 MPLAB Wireless system for PIC32MZW1/WFI32 has been updated with the following changes:
 
-### New Features
+New Features
 
 * Updated dependencies. Please refer to package.xml to see the versions used in this release.
 * New OTA update service and bootloader.
@@ -96,7 +96,7 @@ MPLAB Wireless system for PIC32MZW1/WFI32 has been updated with the following ch
 * [MQTT] Includes MQTT callback template and intialization in generated code.
 * Note: All system components are now available under the wireless component tree in MHC.
 
-### Bug fixes and Improvements
+Bug fixes and Improvements
 
 * Migration to XC32 v3.01
 * Services updated to use latest netpres component.
@@ -116,10 +116,10 @@ MPLAB Wireless system for PIC32MZW1/WFI32 has been updated with the following ch
 
 MPLAB Wireless applications for PIC32MZW1/WFI32 has been updated with the following changes:
 
-### New Features
+New Features
 * Please refer to the system services release notes.
 
-### Bug fixes and Improvements
+Bug fixes and Improvements
 
 * Please refer to the system services release notes.
 * UART3 is now configured to use RK13/RK14 pins.
@@ -134,11 +134,11 @@ MPLAB Wireless applications for PIC32MZW1/WFI32 has been updated with the follow
 
 MPLAB Harmony Graphics Package has been updated with the follow changes:
 
-### New Features
+New Features
 
 * MH3-53713	LCDC HEO Layer Support
 
-### Issues Fixed
+Issues Fixed
 
 * MH3-51543	GFX Composer: Memory mapped locations ID are not set to 0
 * MH3-51576	Can't load a Aria Composer Project using Legato Composer
@@ -161,7 +161,7 @@ MPLAB Harmony Graphics Package has been updated with the follow changes:
 
 Graphics Application Examples for SAM 9x60 Family has been updated with the following changes:
 
-### New Features
+New Features
 
 New features added in this release are as follows:
 
@@ -181,7 +181,7 @@ New features added in this release are as follows:
 
 Graphics Application Examples for SAM A5D2x Family has been updated with the following changes:
 
-### New Features
+New Features
 
 New features added in this release are as follows:
 
