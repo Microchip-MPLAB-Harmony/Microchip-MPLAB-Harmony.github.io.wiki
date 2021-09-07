@@ -1,3 +1,14 @@
+# PIC32MZW1 Class B package v1.0.0 is released
+## 2021/09/20
+
+The Harmony 3 'PIC32MZW1 Class B' package is released.
+
+This is the initial release to support PIC32MZW1 devices.
+
+[Release of PIC32MZW1 Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32mzw1_wfi32e01/releases/tag/v1.0.0)
+
+[Release of PIC32MZW1 Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32mzw1_wfi32e01/releases/v1.0.0)
+
 # Touch package v3.10.1 update
 ## 2021/09/14
 
