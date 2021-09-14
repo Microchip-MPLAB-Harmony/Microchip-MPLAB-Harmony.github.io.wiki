@@ -1,3 +1,43 @@
+# dev_packs, CSP, BSP and Core packages v3.10.0 update now available
+## 2021/09/22
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+[PIC32MM](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mm),
+[WFI32E01](https://www.microchip.com/en-us/product/WFI32E01PE) and
+[SAMRH707](https://www.microchip.com/en-us/product/SAMRH707)
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.10.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.10.0/apps/readme.md)
+ 
+ All MPLAB X applications are updated to work with both MHC and MCC tools.
+
+- **New Features and Enhancements**
+  - Added CMSIS v5.8.0 Support
+  - Added blocking millisecond and microsecond delay APIs for MCU and MPU products
+  - Added DMA mode support, Digital Comparator and Digital Filter support in ADCHS peripheral library used in PIC32MZ and PIC32MK products
+  - Added polled mode support in DMA peripheral library
+  - Added edge interrupt support for PIC32M/PIC32C products
+  - Emulated EEPROM support for ARM Cortex based MCUs
+  - Optimized read transfer with unaligned buffers in MPFS/FatFS
+  - Added littleFS support in File System Service
+  - RAM media support in File System Service
+  - Lock and Unlock support in SPI driver to transfer multiple SPI frames without preemption
+
+[Release of CSP v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.10.0)
+
+[Release of CSP v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.10.0)
+
+[Release of BSP v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.10.0)
+
+[Release of BSP v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.10.0)
+
+[Release of Core v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.10.0)
+
+[Release of Core v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.10.0)
+
 # PIC32MZW1 Class B package v1.0.0 is released
 ## 2021/09/20
 
