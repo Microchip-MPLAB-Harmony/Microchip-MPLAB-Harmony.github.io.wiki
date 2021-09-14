@@ -1,3 +1,14 @@
+# MHC Package v3.8.1 Update
+## 2021/09/14
+
+MPLAB Harmony Configurator is updated with following changes:
+* Added WLR device Family Support.
+* Minor bug fixes.
+
+[Release of MHC v3.8.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mhc/releases/tag/v3.8.1)
+
+[Release of MHC v3.8.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mhc/releases/v3.8.1)
+
 # 10BASE-T1S package v1.0.0 released
 ## 2021/08/12
 
