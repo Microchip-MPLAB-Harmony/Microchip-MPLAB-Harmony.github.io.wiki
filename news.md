@@ -1,3 +1,14 @@
+# Touch package v3.10.1 update
+## 2021/09/14
+
+Harmony 3 Touch package has been updated following changes:
+* Low-power related bug fixes for SAMD1x and software low-power
+
+[Release of Touch v3.10.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.10.1)
+
+[Release of Touch v3.10.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.10.1)
+
+
 # MHC Package v3.8.1 Update
 ## 2021/09/14
 
