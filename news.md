@@ -1,3 +1,15 @@
+# Content Manager v1.7.0 update is available
+# 2021/09/24
+
+This release brings some additions and bug fixes:
+* Added support to clone submodules for both cloning and updating.
+* Added support to allow any type of tag(version) for third party repositories.
+* Provided a link in Application browser page to open MPLAB Discover on web.
+
+[Release of Content Manager v1.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/contentmanager/releases/tag/v1.7.0)
+
+[Release of Content Manager v1.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/contentmanager/releases/v1.7.0)
+
 # dev_packs, CSP, BSP and Core packages v3.10.0 update now available
 ## 2021/09/22
 
