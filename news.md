@@ -1,3 +1,17 @@
+# Azure_rtos v1.0.0 is available
+## 2021/09/29
+
+This beta release introduces initial Harmony support for [Azure-RTOS](https://github.com/azure-rtos) a Microsoft RTOS for connecting deeply embedded IoT devices.
+
+Applications demonstrating Azure IoT hub connections and basic TCP/IP functionality using NetX Duo are included for both Ethernet and Wi-Fi.
+
+Supported platform is [SAM E54 Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/ATSAME54-XPRO) 
+
+
+[Release of azure_rtos v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/azure_rtos/releases/tag/v1.0.0)
+
+[Release of azure_rtos v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/azure_rtos/releases/v1.0.0)
+
 # Content Manager v1.7.0 update is available
 # 2021/09/24
 
