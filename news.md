@@ -1,3 +1,14 @@
+# PIC32CM MC00 Class B package v1.0.2 is released
+## 2021/10/22
+
+The Harmony 3 'PIC32CM MC00 Class B' package is released.
+
+This is an update done as part of VDE certification.
+
+[Release of PIC32CM MC00 Class B v1.0.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32cm_mc/releases/tag/v1.0.2)
+
+[Release of PIC32CM MC00 Class B v1.0.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32cm_mc/releases/v1.0.2)
+
 
 # Content Manager v1.7.1 update is available
 ## 2021/10/21
@@ -107,6 +118,106 @@ Supported platform is [SAM E54 Xplained Pro Evaluation Kit](https://www.microchi
 
 [Release of azure_rtos v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/azure_rtos/releases/v1.0.0)
 
+=======
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+>>>>>>> .theirs
 # Content Manager v1.7.0 update is available
 ## 2021/09/24
 
