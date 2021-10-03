@@ -1,3 +1,39 @@
+# Graphics Package v3.9.5 Update
+## 2021/10/06
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+### New Features
+
+* Displays and Template support for PIC32MZ DA Radial Development Board
+* Duplicate Screen Button in Graphics Composer
+
+### Issues Fixed
+
+* MH3-59974 MZ DA GPU incorrect in blit-ing images with semi-transparent pixels
+* MH3-50911	MZ DA GPU blit preprocessed images has artifacts with width not multiple of 4
+* MH3-51057	Composer Project Wizard: Automatically enable scratch buffer padding when MZ DA profile is selected
+* MH3-51060	MZDA image pre-processing with GPU blit does not work for non x4 wide images 
+* MH3-51454	Add an option to byte-swap generated assets to support external controller with opposite endianness
+* MH3-51464	Unable to set pre-process for multiple image assets
+* MH3-51546	GFX: Legato: Buttons may not paint when orientation is set at 90 and 270
+* MH3-51677	Add option to not store rasterized glyph data in Composer save data (glyphs.json)
+* MH3-52808	Legato paints only to visible area of a layer that have areas clip from view
+* MH3-55278	Legato Line Graph is not drawn if the axis is entirely below origin
+* MH3-55403	button text not vertically centered
+* MH3-59264	RGB565 GPU support for both PIC32MZ DA and SAM9x60 needs word aligned addressing
+* MH3-59468	Latest Gfx release breaks existing 8-bit applications
+* MH3-53723	Display Manager / GFX Core LE does not save resolution and timing values for custom display
+* MH3-51215	Master clock value in GLCD component does not match out value from REFCLK5
+* MH3-59484	GFX: PIC32MZDA - Clock Setting in LE GLCD Configuration Options window does not get updated
+
+* Legato Composer Linux/PC Build v1.20.2b
+* Legato Composer Mac Build v1.20.2b
+
+[See release notes for Graphics v3.9.5 in GitHub](https://microchip-mplab-harmony.github.io/gfx/release_notes.html)
+
+[See release notes for Graphics v3.9.5 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/blob/v3.9.5/release_notes.md)
+
 # USB Package v3.8.1 Update
 ## 2021/10/06
 
@@ -20,7 +56,6 @@ MPLAB Harmony USB is updated with the following changes:
   
 [Release of usb_apps_device v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.2.0)
 
-
 # Azure_rtos v1.0.0 is available
 ## 2021/09/29
 
@@ -36,7 +71,7 @@ Supported platform is [SAM E54 Xplained Pro Evaluation Kit](https://www.microchi
 [Release of azure_rtos v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/azure_rtos/releases/v1.0.0)
 
 # Content Manager v1.7.0 update is available
-# 2021/09/24
+## 2021/09/24
 
 This release brings some additions and bug fixes:
 * Added support to clone submodules for both cloning and updating.
