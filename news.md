@@ -1,3 +1,26 @@
+# USB Package v3.8.1 Update
+## 2021/10/06
+
+MPLAB Harmony USB is updated with the following changes:
+* This release introduces support for [PIC32MM](hhttps://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mm), [PIC32MX420F/440F/460F ](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mx), [WFI32E01](https://www.microchip.com/en-us/product/WFI32E01PE), [SAM R21](https://www.microchip.com/wwwproducts/en/ATSAMR21G18A), [SAM R30](https://www.microchip.com/en-us/products/wireless-connectivity/sub-ghz/sam-r30), and [SAM R34/R35](https://www.microchip.com/en-us/products/wireless-connectivity/lora-technology/sam-r34-r35) families of 32-bit microcontrollers. 
+*  The following USB Device demonstration applications are added for [PIC32MM USB Curiosity Development Board](https://www.microchip.com/en-us/development-tool/dm320107).  
+    - CDC COM Port Single Example (cdc_com_port_single) 
+    - CDC COM Port Dual Example (cdc_com_port_dual)
+    - HID Basic demo (hid_basic_remote_wakeup)
+    - MSD Basic Example (msd_basic)
+    - Vendor Example (vendor)
+- Added USB Device HID Basic Remote Wakeup Example (hid_basic_remote_wakeup) conifiguration for [SAML21 Xplained Pro Board](https://www.microchip.com/developmenttools/ProductDetails/PartNO/ATSAML21-XPRO-B).
+
+[Release of USB v3.8.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.8.1)
+
+[Release of USB v3.8.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.8.1)
+
+[Release of usb_apps_device v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.2.0)
+
+  
+[Release of usb_apps_device v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.2.0)
+
+
 # Azure_rtos v1.0.0 is available
 ## 2021/09/29
 
