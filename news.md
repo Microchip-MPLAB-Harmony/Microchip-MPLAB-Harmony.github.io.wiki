@@ -1,3 +1,30 @@
+# Net Package v3.7.4 Update
+## 2021/10/15
+
+This Harmony Net release provides support for Microchip Wi-Fi demos.
+
+As with the Release v3.7.3 this release uses updated MAC drivers to work with the new packet allocation and layout.  
+
+**Regular Harmony networking demos should use the previous v3.7.2 release!**
+Complete testing with the new allocation scheme will be part of the net v3.8.0 release.
+
+### New Features
+* IPv4 routing:
+    - Added dynamic routing API.
+    - Allowed internal routing of broadcast packets with source IP address == 0.
+
+* MAC bridging:
+    - Added bridge ports glue code for ARP and IPv4.
+    - Update the MAC bridge to do its own time keeping.
+
+* DHCP Server:
+    - Added ICMP support, renewal and rebind option support  
+
+
+[Release of Net v3.7.4 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.7.4)
+
+[Release of Net v3.7.4 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.7.4)
+
 # Graphics Package v3.9.5 Update
 ## 2021/10/06
 
