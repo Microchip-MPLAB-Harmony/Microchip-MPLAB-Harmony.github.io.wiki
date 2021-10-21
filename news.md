@@ -1,3 +1,13 @@
+
+# Content Manager v1.7.1 update is available
+## 2021/10/21
+
+This dot release fixes some minor bugs.
+
+[Release of Content Manager v1.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/contentmanager/releases/tag/v1.7.1)
+
+[Release of Content Manager v1.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/contentmanager/releases/v1.7.1)
+
 # Net Package v3.7.4 Update
 ## 2021/10/15
 
