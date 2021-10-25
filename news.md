@@ -1,3 +1,19 @@
+# Graphics Application Examples for SAM D5x E5x Family Release v3.9.3
+## 2021/10/25
+
+Graphics Application Examples for SAM D5x E5x Family has been updated with the following changes:
+
+New features added in this release are as follows:
+
+- Added Low Power mode and Proximity Sensing support to **Legato IGaT Showcase**
+- Added RTOS version of **Legato IGaT Showcase** with CPU usage metrics
+
+
+[See information for Graphics Application Examples for SAM D5x E5x Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_sam_d5x_e5x/)
+
+[See information for Graphics Application Examples for SAM D5x E5x Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/blob/v3.9.3/readme.md)
+
+
 # PIC32CM MC00 Class B package v1.0.2 is released
 ## 2021/10/22
 
