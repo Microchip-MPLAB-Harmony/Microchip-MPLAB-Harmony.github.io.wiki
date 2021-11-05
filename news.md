@@ -1,3 +1,16 @@
+
+# Touch package v3.11.0 update
+## 2021/11/09
+
+Harmony 3 Touch package has been updated following changes:
+* Two-way debug protocol is supported.
+  * Now user can select between MPLAB Data Visualizer Touch plugin and old Data Visualizer in the **Parameters->Tune** tab of Touch Configurator.
+  * Refer to [Introduction to Touch Plugin](https://microchipdeveloper.com/touch:introduction-to-touch-plugin) for more details on MPLAB Data Visualizer Touch Plugin.
+  
+[Release of Touch v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.11.0)
+
+[Release of Touch v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.11.0)
+
 # Graphics Application Examples for SAM D5x E5x Family Release v3.9.3
 ## 2021/10/25
 
