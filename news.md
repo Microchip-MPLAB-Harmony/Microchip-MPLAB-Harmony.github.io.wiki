@@ -1,3 +1,39 @@
+# Wireless_wifi Release v3.6.0 Update
+## 2021/11/10
+
+This release includes additions and improvements to
+**PIC32MZW1 and WINC**.
+
+## Note: This release does not include the older WINC1500 v19.7.3 driver/firmware.
+## Please make use of the Wireless_wifi release v3.5.1 if you have a strong reason to remain on v19.7.3
+
+### New Features
+
+- WINC: Support update for NET v3.7.4, ThreadX, - Harmony TCP/IP stack dependency and OSAL heap use
+- WINC: Adds support for WINC1500 FW v19.7.6.
+- WINC: Improved Gain Tables and carrier supporession margin.
+- WINC & PIC32MZW1: Implement FragAttack Countermeasures.
+- PIC32MZW1: Add API for Vendor specific IE in Becaon frame(soft AP).
+- PIC32MZW1: Adapt WiFi firmware library alarm clock rate to PBCLK3 rate.
+
+
+### Bug fixes
+- PIC32MZW1: AP SSID leaks as 'wifi' when starting Soft-AP
+- PIC32MZW1: Ethernet MAC driver unchecked pointer use
+- PIC32MZW1: STA mode interop issue with APs that reverse the byte order of IGTK key id.
+- PIC32MZW1: Fix rare Wake-up issue with Wireless powersave.
+
+### Known Issues/Limitations
+- PIC32MZW1: RegDomain name used as part of WDRV_PIC32MZW_RegDomainSet() supports limited customization.
+- WINC MISRA warnings/false positives(same as previous releases):
+    - driver/winc/drv/driver/m2m_wifi.c(1039) 	644 	9.1 	Variable 'strNetworkId' (line 1030) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
+    - driver/winc/wdrv_winc_authctx.c(122) 	530 	9.1 	Symbol 'PKCS1_RSA_PRIVATE_KEY' (line 105) not initialized [MISRA 2012 Rule 9.1, mandatory]
+    - driver/winc/drv/driver/nmspi.c(928) 	644 	9.1 	Variable 'tmpBuf' (line 905) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
+    - driver/winc/drv/socket/socket.c(574) 	644 	9.1 	Variable 'pstrSock' (line 535) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
+
+[Release of Wireless_wifi v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/Wireless_wifi/releases/tag/v3.6.0)
+
+[Release of Wireless_wifi v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/Wireless_wifi/releases/v3.6.0)
 
 # Touch package v3.11.0 update
 ## 2021/11/09
