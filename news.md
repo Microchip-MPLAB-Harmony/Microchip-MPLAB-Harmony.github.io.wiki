@@ -1,11 +1,10 @@
 # Wireless_wifi Release v3.6.0 Update
 ## 2021/11/10
 
-This release includes additions and improvements to
-**PIC32MZW1 and WINC**.
+This release includes additions and improvements to **PIC32MZW1 and WINC**.
 
-## Note: This release does not include the older WINC1500 v19.7.3 driver/firmware.
-## Please make use of the Wireless_wifi release v3.5.1 if you have a strong reason to remain on v19.7.3
+** Note: This release does not include the older WINC1500 v19.7.3 driver/firmware. **
+** Please make use of the Wireless_wifi release v3.5.1 if you have a strong reason to remain on v19.7.3 **
 
 ### New Features
 
@@ -183,106 +182,6 @@ Supported platform is [SAM E54 Xplained Pro Evaluation Kit](https://www.microchi
 
 [Release of azure_rtos v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/azure_rtos/releases/v1.0.0)
 
-=======
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
->>>>>>> .theirs
 # Content Manager v1.7.0 update is available
 ## 2021/09/24
 
