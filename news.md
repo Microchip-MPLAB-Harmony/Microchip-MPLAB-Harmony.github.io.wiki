@@ -1,3 +1,13 @@
+# 10BASE-T1S package v1.0.1 Update
+## 2021/11/15
+
+The 10BASE-T1S package is updated with following changes:
+* Minor bug fixes.
+
+[Release of net_10base_t1s v1.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.0.1)
+
+[Release of net_10base_t1s v1.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.0.1)
+
 # Wireless_wifi Release v3.6.0 Update
 ## 2021/11/10
 
