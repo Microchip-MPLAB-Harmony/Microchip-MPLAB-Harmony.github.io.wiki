@@ -1,3 +1,28 @@
+# Wireless Applications for WINC1500 v3.5.0 Update
+## 2021/11/19
+
+Wireless Applications for WINC1500 v3.5.0 Update
+
+[See release notes for Wireless Application for WINC1500 v3.5.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_winc1500/docs/release_notes.html)
+[See release notes for Wireless Application for WINC1500 v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/blob/master/release_notes.md)
+
+# Wireless System for PIC32MZW1/WFI32 v3.6.0 Update
+## 2021/11/19
+
+Wireless System for PIC32MZW1/WFI32 v3.6.0 Update
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_pic32mzw1_wfi32e01/release_notes.html)
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/blob/v3.6.0/release_notes.md)
+
+
+# Wireless Applications for PIC32MZW1/WFI32 v3.6.0 Update
+## 2021/11/19
+
+Wireless Applications for PIC32MZW1/WFI32 v3.6.0 Update
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_pic32mzw1_wfi32e01/release_notes.html)
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/blob/v3.6.0/release_notes.md)
+
 # 10BASE-T1S package v1.0.1 Update
 ## 2021/11/15
 
