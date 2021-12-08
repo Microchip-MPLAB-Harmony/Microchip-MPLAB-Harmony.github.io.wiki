@@ -1,3 +1,15 @@
+# Touch Apps package v3.2.0 update
+## 2021/12/08
+
+Harmony 3 Touch apps package has been updated following changes:
+* T10 Xplained Pro Mutual Capacitance example projects are added for SAM D21, C21 and L10 devices
+* Microchip Touch Bridge board's bootloader and application examples are added
+* The existing touch examples migrated to MPLABX Data Visualizer tool support for two-way Touch tuning
+
+[Release of Touch Apps v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/releases/tag/v3.2.0)
+
+[Release of Touch Apps v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/releases/v3.2.0)
+
 # Wireless Applications for WINC1500 v3.5.0 Update
 ## 2021/11/19
 
@@ -76,7 +88,7 @@ Harmony 3 Touch package has been updated following changes:
 * Two-way debug protocol is supported.
   * Now user can select between MPLAB Data Visualizer Touch plugin and old Data Visualizer in the **Parameters->Tune** tab of Touch Configurator.
   * Refer to [Introduction to Touch Plugin](https://microchipdeveloper.com/touch:introduction-to-touch-plugin) for more details on MPLAB Data Visualizer Touch Plugin.
-  
+
 [Release of Touch v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.11.0)
 
 [Release of Touch v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.11.0)
@@ -123,7 +135,7 @@ This dot release fixes some minor bugs.
 
 This Harmony Net release provides support for Microchip Wi-Fi demos.
 
-As with the Release v3.7.3 this release uses updated MAC drivers to work with the new packet allocation and layout.  
+As with the Release v3.7.3 this release uses updated MAC drivers to work with the new packet allocation and layout.
 
 **Regular Harmony networking demos should use the previous v3.7.2 release!**
 Complete testing with the new allocation scheme will be part of the net v3.8.0 release.
@@ -138,7 +150,7 @@ Complete testing with the new allocation scheme will be part of the net v3.8.0 r
     - Update the MAC bridge to do its own time keeping.
 
 * DHCP Server:
-    - Added ICMP support, renewal and rebind option support  
+    - Added ICMP support, renewal and rebind option support
 
 
 [Release of Net v3.7.4 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.7.4)
@@ -160,7 +172,7 @@ MPLAB Harmony Graphics Package has been updated with the follow changes:
 * MH3-59974 MZ DA GPU incorrect in blit-ing images with semi-transparent pixels
 * MH3-50911	MZ DA GPU blit preprocessed images has artifacts with width not multiple of 4
 * MH3-51057	Composer Project Wizard: Automatically enable scratch buffer padding when MZ DA profile is selected
-* MH3-51060	MZDA image pre-processing with GPU blit does not work for non x4 wide images 
+* MH3-51060	MZDA image pre-processing with GPU blit does not work for non x4 wide images
 * MH3-51454	Add an option to byte-swap generated assets to support external controller with opposite endianness
 * MH3-51464	Unable to set pre-process for multiple image assets
 * MH3-51546	GFX: Legato: Buttons may not paint when orientation is set at 90 and 270
@@ -185,9 +197,9 @@ MPLAB Harmony Graphics Package has been updated with the follow changes:
 ## 2021/10/06
 
 MPLAB Harmony USB is updated with the following changes:
-* This release introduces support for [PIC32MM](hhttps://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mm), [PIC32MX420F/440F/460F ](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mx), [WFI32E01](https://www.microchip.com/en-us/product/WFI32E01PE), [SAM R21](https://www.microchip.com/wwwproducts/en/ATSAMR21G18A), [SAM R30](https://www.microchip.com/en-us/products/wireless-connectivity/sub-ghz/sam-r30), and [SAM R34/R35](https://www.microchip.com/en-us/products/wireless-connectivity/lora-technology/sam-r34-r35) families of 32-bit microcontrollers. 
-*  The following USB Device demonstration applications are added for [PIC32MM USB Curiosity Development Board](https://www.microchip.com/en-us/development-tool/dm320107).  
-    - CDC COM Port Single Example (cdc_com_port_single) 
+* This release introduces support for [PIC32MM](hhttps://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mm), [PIC32MX420F/440F/460F ](https://www.microchip.com/en-us/products/microcontrollers-and-microprocessors/32-bit-mcus/pic32-32-bit-mcus/pic32mx), [WFI32E01](https://www.microchip.com/en-us/product/WFI32E01PE), [SAM R21](https://www.microchip.com/wwwproducts/en/ATSAMR21G18A), [SAM R30](https://www.microchip.com/en-us/products/wireless-connectivity/sub-ghz/sam-r30), and [SAM R34/R35](https://www.microchip.com/en-us/products/wireless-connectivity/lora-technology/sam-r34-r35) families of 32-bit microcontrollers.
+*  The following USB Device demonstration applications are added for [PIC32MM USB Curiosity Development Board](https://www.microchip.com/en-us/development-tool/dm320107).
+    - CDC COM Port Single Example (cdc_com_port_single)
     - CDC COM Port Dual Example (cdc_com_port_dual)
     - HID Basic demo (hid_basic_remote_wakeup)
     - MSD Basic Example (msd_basic)
@@ -200,7 +212,7 @@ MPLAB Harmony USB is updated with the following changes:
 
 [Release of usb_apps_device v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.2.0)
 
-  
+
 [Release of usb_apps_device v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.2.0)
 
 # Azure_rtos v1.0.0 is available
@@ -210,7 +222,7 @@ This beta release introduces initial Harmony support for [Azure-RTOS](https://gi
 
 Applications demonstrating Azure IoT hub connections and basic TCP/IP functionality using NetX Duo are included for both Ethernet and Wi-Fi.
 
-Supported platform is [SAM E54 Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/ATSAME54-XPRO) 
+Supported platform is [SAM E54 Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/ATSAME54-XPRO)
 
 
 [Release of azure_rtos v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/azure_rtos/releases/tag/v1.0.0)
@@ -242,7 +254,7 @@ These releases bring support for new parts and many improvements, in addition to
 - **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
  [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.10.0/apps/readme.md)
  [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.10.0/apps/readme.md)
- 
+
  All MPLAB X applications are updated to work with both MHC and MCC tools.
 
 - **New Features and Enhancements**
