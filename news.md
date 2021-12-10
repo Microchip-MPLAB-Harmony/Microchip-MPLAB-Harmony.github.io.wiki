@@ -1,3 +1,20 @@
+# MPLAB Harmony v3 Quick Docs package v1.4.0 update
+## 2021/12/10
+
+Following new doc pages are added
+- Create a new MPLAB Harmony v3 project using MCC
+- Update and Configure an Existing MHC-based MPLAB Harmony v3 Project to MCC-based Project
+- Low Power Application on SAM D21 (Cortex M0+) MCU Using MPLAB Harmony v3 Peripheral Libraries
+- Rapid prototyping with Curiosity Nano Evaluation Kit using MPLAB Harmony v3
+- Add a New Configuration to an Existing MPLAB Harmony v3 Project
+- MPLAB Harmony v3 Project Manifest Feature
+
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)  
+[Release of Quick Docs v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.4.0)  
+[Release of Quick Docs v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.4.0)  
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)  
+
+
 # Touch Apps package v3.2.0 update
 ## 2021/12/08
 
