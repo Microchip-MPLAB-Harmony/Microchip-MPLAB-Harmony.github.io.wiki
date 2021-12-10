@@ -1,3 +1,18 @@
+# MPLAB Harmony v3 Reference Apps package v1.4.0 Update
+## 2021/12/13
+
+- Added MCC support for all demo applications
+- New demo applications on the following development boards are added.
+  - Curiosity PIC32MZ EF 2.0 Development Board
+  - PIC32CM MC00 Curiosity Nano Evaluation Kit
+  - SAM D21 Xplained Pro Evaluation Kit
+  - SAM E51 Curiosity Nano Evaluation Kit
+
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)
+[Release of Reference Apps v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.4.0)
+[Release of Reference Apps v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.4.0)
+[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)
+
 # MPLAB Harmony v3 Quick Docs package v1.4.0 update
 ## 2021/12/10
 
@@ -9,10 +24,10 @@ Following new doc pages are added
 - Add a New Configuration to an Existing MPLAB Harmony v3 Project
 - MPLAB Harmony v3 Project Manifest Feature
 
-For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)  
-[Release of Quick Docs v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.4.0)  
-[Release of Quick Docs v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.4.0)  
-[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)  
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)
+[Release of Quick Docs v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.4.0)
+[Release of Quick Docs v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.4.0)
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)
 
 
 # Touch Apps package v3.2.0 update
