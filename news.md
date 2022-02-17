@@ -1,3 +1,33 @@
+# dev_packs, CSP and BSP packages v3.11.0 update now available
+## 2022/02/17
+
+These releases bring support for a new part and some bug fixes:
+
+- **New part support**  - This release introduces support for [LAN9255](https://www.microchip.com/en-us/product/LAN9255) device.
+
+- **New BSP support** - This release adds support for the following development kits:
+  - [LAN9255 Evaluation Board](https://www.microchip.com/en-us/development-tool/EV25Y25A)
+  - [PIC32MK1024 Motor Control Plug In Module](https://www.microchip.com/en-us/development-tool/MA320024)
+  - [ATSAME54 Motor Control Plug In Module](https://www.microchip.com/en-us/development-tool/MA320207)
+  - [ATSAME70 Motor Control Plug In Module](https://www.microchip.com/en-us/development-tool/MA320203)
+  - [PIC32MK MCM Motor Control Plug In Module](https://www.microchip.com/en-us/development-tool/MA320211)
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.11.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.11.0/apps/readme.md)
+
+- **New Features and Enhancements**
+  - None
+
+[Release of CSP v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.11.0)
+
+[Release of CSP v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.11.0)
+
+[Release of BSP v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.11.0)
+
+[Release of BSP v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.11.0)
+
+
 # MPLAB Harmony v3 Reference Apps package v1.4.0 Update
 ## 2021/12/13
 
