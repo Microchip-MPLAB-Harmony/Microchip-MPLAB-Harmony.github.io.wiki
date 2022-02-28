@@ -18,6 +18,18 @@ Harmony 3 Touch package has been updated following changes:
 
 [Release of Touch v3.11.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.11.1)
 
+# 10BASE-T1S package v1.1.0 Update
+## 2022/02/28
+
+The 10BASE-T1S package is updated with following changes:
+* Add FreeRTOS example project for LAN867x.
+* Convert MHC (Harmony Configurator) project into MCC (Code Configurator) project.
+
+[Release of net_10base_t1s v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.1.0)
+
+[Release of net_10base_t1s v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.1.0)
+
+
 # dev_packs, CSP and BSP packages v3.11.0 update now available
 ## 2022/02/17
 
