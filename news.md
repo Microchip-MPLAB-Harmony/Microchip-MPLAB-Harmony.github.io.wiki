@@ -1,3 +1,17 @@
+# Touch package v3.11.1 update
+## 2022/03/01
+
+Harmony 3 Touch package has been updated following changes:
+* Bug related to SAME5x Prescaler is resolved.
+* Bug related to Touch timer periodicity is resolved.
+* Data Streamer tune data is sent only once after each touch measurement.
+* Compilation error on SAMD10 device is resolved.
+* Boost mode libraries and API files are NOT added when Boost mode is enabled. This is resolved.
+
+[Release of Touch v3.11.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.11.1)
+
+[Release of Touch v3.11.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.11.1)
+
 # dev_packs, CSP and BSP packages v3.11.0 update now available
 ## 2022/02/17
 
