@@ -1,3 +1,9 @@
+# MHC Package v3.8.3 Update - Transition to MCC
+## 2022/03/03
+
+MPLAB Harmony Configurator is updated with following changes:
+* Added information dialog for transition to MCC.
+
 # Touch package v3.11.1 update
 ## 2022/03/01
 
