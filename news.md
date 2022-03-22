@@ -1,3 +1,11 @@
+# Touch package v3.11.2 update
+## 2022/03/24
+
+Harmony 3 Touch package has been updated following changes:
+* Bug related to Touch Configurator not opening in MPLAB® Code Configurator (MCC) is resolved. Prerequisite MCC Plugin v5.1.2 and MCC Harmony Core v1.1.0.
+* Touch files not properly added to project for Trustzone applications. This is resolved.
+* The protocol version used in TouchTune.c file is updated to match with MPLAB® Touch Plugin v2.0.0.
+
 # 10BASE-T1S package v1.1.0 Update
 ## 2022/03/10
 
