@@ -5,6 +5,17 @@ Harmony 3 Touch package has been updated following changes:
 * Bug related to Touch Configurator not opening in MPLAB® Code Configurator (MCC) is resolved. Prerequisite MCC Plugin v5.1.2 and MCC Harmony Core v1.1.0.
 * Touch files not properly added to project for Trustzone applications. This is resolved.
 * The protocol version used in TouchTune.c file is updated to match with MPLAB® Touch Plugin v2.0.0.
+# MPLAB Harmony v3 TensorFlow Lite for Microcontroller (TFLM) first release
+## 2022/03/23
+
+This release introduces Harmony support for TensorFlow Lite for Microcontroller (TFM). It includes the following
+- Harmony 3 component to easily configure and generate code for TFLM runtime engine
+- Example applications to demonstrate how to deploy TensorFlow Lite model for inferencing on Microcontrollers with TFLM run time engine
+- Example scripts to create Neural Network model with Google Colaboratory for digit recognition and covert the model to TensorFlow Lite format using TensorFlow Lite Converter
+
+[Release of TFLM v1.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/tflite-micro-apps/releases/tag/v1.0.1)
+
+[Release of TFLM v1.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/tflite-micro-apps/releases/v1.0.1)
 
 # 10BASE-T1S package v1.1.0 Update
 ## 2022/03/10
