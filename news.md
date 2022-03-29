@@ -1,3 +1,66 @@
+# Graphics Application Examples for SAM 9x60 Family Release v3.10.0
+## 2022/04/08
+
+Graphics Application Examples for SAM 9x60 Family has been updated with the following changes:
+
+### New Features
+
+New features added in this release are as follows:
+
+- Added Burst mode support for DMA when double-buffer is enabled
+- Added a camera (OV5640) example using the ISI interface
+- Added support for MPLAB Code Configurator
+
+
+[Release of Graphics Application Examples for SAM 9x60 Family in GitHub](https://microchip-mplab-harmony.github.io/gfx_apps_sam_9x60/tag/v3.10.0)
+
+[Release of Graphics Application Examples for SAM 9x60 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/releases/v3.10.0)
+
+
+# Graphics Package v3.10.0 Update
+## 2022/04/08
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+### New Features
+
+* SAM9X60: Added support for Image Sensor Interface (ISI)
+* Anti-alias Font Fast-Rendering System
+
+### Issues Fixed
+
+* MH3-44161   Legato button toggle-able behavior
+* MH3-44200   Legato generic controller driver interrupt mode is needed
+* MH3-44862   PNG images are not rendered correctly
+* MH3-45241   Better user experience with adding layers in Legato Composer
+* MH3-45248   wrong register in LCDC_SetHorizontalBackPorchWidth
+* MH3-45460   Legato Composer - remember last location for importing assets
+* MH3-45526   MHC generate wrong code for HVsync polarity in legato display manager
+* MH3-51678   Optimized legato_color_blend.c
+* MH3-53112   LCDC peripheral missing APIs for DBLO and BLEN bits for the Layer Config
+* MH3-53113   LCDC Driver: Layer System Bus Burst Support
+* MH3-54591   GFX2D implementation has a bug causing the images to be displayed very glitchy
+* MH3-59698   old legato project build error with GFX 3.9.4 and text display incorrectly in legato
+* MH3-60482   legato displays garbage data during system initialization in PIC32MZDA with canvas mode
+* MH3-61252   Missing declaration in drv_gfx_ssd1963.c
+* MH3-61255   maXTouch Driver lacking runtime re-initialization capability
+* MH3-61362   Legato GFX Composer crashes in certain situations
+* MH3-62205   In “legato_tablestring.h” the keyword "this" causes compiler error
+* MH3-62206   le_gen_harmony.h is missing C++ guard for C++ compilation
+* MH3-62776   Widget Drag and Drop not working on Mac
+* MH3-62918   SAM 9x60 LCDC Driver Swap Interrupt not aligned with V-sync
+* MH3-63144   clean cache before doing a DMA transfer instead of assigning frame buffer in no cache region
+* MH3-63194   Legato - The text on the button widget won't update when the user use setString
+
+
+* Legato Composer Linux/PC Build v1.25.2b
+* Legato Composer Mac Build v1.25.2b
+
+
+[Release of Graphics v3.10.0 in GitHub](https://microchip-mplab-harmony.github.io/gfx/tag/v3.10.0)
+
+[Release of Graphics v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/releases/v3.10.0)
+
 # EtherCAT package v3.2.0 update
 ## 2022/03/31
 
@@ -64,10 +127,10 @@ MPLAB® Harmony Motor Control package has been been updated with following chang
 * Added following **Motor Control Plant** generated example projects for dsPICDEM MCLV2 board:
   * mcp_pmsm_foc_encoder_pic32_mk
   * mcp_pmsm_foc_pll_estimator_pic32_mk
-	* mcp_pmsm_foc_encoder_sam_e54
+  * mcp_pmsm_foc_encoder_sam_e54
   * mcp_pmsm_foc_pll_estimator_sam_e54
-	* mcp_pmsm_foc_encoder_sam_e70
-	* mcp_pmsm_foc_pll_estimator_sam_e70
+  * mcp_pmsm_foc_encoder_sam_e70
+  * mcp_pmsm_foc_pll_estimator_sam_e70
 
 * Migrated the older example projects from MHC platform to MCC platform
 
