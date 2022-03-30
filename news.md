@@ -1,14 +1,42 @@
+# USB Package v3.9.0 Update
+## 2022/03/30
+
+MPLAB® Harmony USB package is updated with the following changes:
+* Added MPLAB® Code Configurator (MCC) configurations for all demonstration configurations.
+* DMA support is enabled in the USB Device Mode driver for MPUs. The driver uses the dedicated DMA available with the UDPHS peripheral.
+* Added USB Device CDC + MSD SD Card Example (cdc_msd_sdcard) demos for MPUs. 
+* Added USB Host Root Hub Dual MSD demonstration (root_hub_dual_msd) for MPUs. This application demonstrates connecting multiple USB Devices to a single USB peripheral through multiple ports available on the Root Hub. 
+
+[Release of USB v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.9.0)
+
+[Release of USB v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/releases/v3.9.0)
+
+[Release of usb_apps_device v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.3.0)
+
+[Release of usb_apps_device v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.3.0)
+
+[Release of usb_apps_host v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.3.0)
+
+[Release of usb_apps_host v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.3.0)
+
+[Release of usb_apps_dual_role v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/releases/tag/v3.3.0)
+
+[Release of usb_apps_dual_role v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/releases/tag/v3.3.0)
+
+[Release of usb_apps_multi_controller v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/releases/tag/v3.3.0)
+
+[Release of usb_apps_multi_controller v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/releases/tag/v3.3.0)
 
 # Motor Control package v3.8.0 update
 ## 2022/03/30
 
-MPLAB Harmony Motor Control package has been been updated with following changes:
+MPLAB® Harmony Motor Control package has been been updated with following changes:
 * **Motor Control plant** support to configure and generate motor control application code for PIC32MK, SAME70, SAME54 devices.	
 * Added following **Motor Control Plant** generated example projects for dsPICDEM MCLV2 board:
-    * mcp_pmsm_foc_encoder_pic32_mk
-    * mcp_pmsm_foc_pll_estimator_pic32_mk 
+  * mcp_pmsm_foc_encoder_pic32_mk
+  * mcp_pmsm_foc_pll_estimator_pic32_mk 
 	* mcp_pmsm_foc_encoder_sam_e54
-    * mcp_pmsm_foc_pll_estimator_sam_e54
+  * mcp_pmsm_foc_pll_estimator_sam_e54
 	* mcp_pmsm_foc_encoder_sam_e70
 	* mcp_pmsm_foc_pll_estimator_sam_e70
 		
@@ -44,7 +72,6 @@ Motor control demo applications repositories:
 
 [Release of mc_apps_sam_rh71 v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/tree/v3.2.0)
 
-
 # Touch package v3.11.2 update
 ## 2022/03/24
 
@@ -57,7 +84,7 @@ Harmony 3 Touch package has been updated following changes:
 
 [Release of Touch v3.11.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.11.2)
 
-# MPLAB Harmony v3 TensorFlow Lite for Microcontroller (TFLM) first release
+# MPLAB® Harmony v3 TensorFlow Lite for Microcontroller (TFLM) first release
 ## 2022/03/23
 
 This release introduces Harmony support for TensorFlow Lite for Microcontroller (TFM). It includes the following
@@ -83,7 +110,7 @@ The 10BASE-T1S package is updated with following changes:
 # MHC Package v3.8.3 Update - Transition to MCC
 ## 2022/03/03
 
-MPLAB Harmony Configurator is updated with following changes:
+MPLAB® Harmony Configurator is updated with following changes:
 * Added information dialog for transition to MCC.
 
 # Touch package v3.11.1 update
