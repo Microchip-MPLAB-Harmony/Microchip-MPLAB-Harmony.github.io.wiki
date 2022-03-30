@@ -1,3 +1,50 @@
+
+# Motor Control package v3.8.0 update
+## 2022/03/30
+
+MPLAB Harmony Motor Control package has been been updated with following changes:
+* **Motor Control plant** support to configure and generate motor control application code for PIC32MK, SAME70, SAME54 devices.	
+* Added following **Motor Control Plant** generated example projects for dsPICDEM MCLV2 board:
+    * mcp_pmsm_foc_encoder_pic32_mk
+    * mcp_pmsm_foc_pll_estimator_pic32_mk 
+	* mcp_pmsm_foc_encoder_sam_e54
+    * mcp_pmsm_foc_pll_estimator_sam_e54
+	* mcp_pmsm_foc_encoder_sam_e70
+	* mcp_pmsm_foc_pll_estimator_sam_e70
+		
+* Migrated the older example projects from MHC platform to MCC platform
+
+[Release of motor_control v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/releases/tag/v3.8.0)
+
+[Release of motor_control v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.8.0)
+
+Motor control demo applications repositories:
+
+[Release of mc_apps_pic32cm_mc v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/releases/tag/v3.2.0)
+
+[Release of mc_apps_pic32cm_mc v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/tree/v3.2.0)
+
+[Release of mc_apps_pic32mk v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/releases/tag/v3.2.0)
+
+[Release of mc_apps_pic32mk v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/tree/v3.2.0)
+
+[Release of mc_apps_sam_c2x v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/releases/tag/v3.2.0)
+
+[Release of mc_apps_sam_c2x v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/tree/v3.2.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/releases/tag/v3.2.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/tree/v3.2.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/releases/tag/v3.2.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/tree/v3.2.0)
+
+[Release of mc_apps_sam_rh71 v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/releases/tag/v3.2.0)
+
+[Release of mc_apps_sam_rh71 v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/tree/v3.2.0)
+
+
 # Touch package v3.11.2 update
 ## 2022/03/24
 
