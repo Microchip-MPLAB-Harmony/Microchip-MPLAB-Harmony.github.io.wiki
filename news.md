@@ -1,3 +1,21 @@
+# EtherCAT package v3.2.0 update
+## 2022/03/31
+
+The MPLAB Harmony 3 EtherCAT package provides a convenient method  to create LAN9253 and LAN9255 based EtherCAT slave nodes that can then connect to a EtherCAT master (TwinCAT manager). Customers that have previously developed with **EVB-LAN9253-D51** can now enjoy higher levels of integration with **EVB-LAN9255**.The included EtherCAT applications demonstrate File over EtherCAT (FOE) operation on a  LAN925x-SAM D51 Evaluation Board(LAN9253) and EVB-LAN9255 (LAN9255)
+
+This release brings support for a new part and some bug fixes:
+
+- **New part support**  - This release introduces support for [LAN9255](https://www.microchip.com/en-us/development-tool/EV25Y25A) device.
+
+- Added EtherCAT support in Harmony 3 for LAN9255 (SAME53+LAN9253 system in package)
+- Demonstrate File over EtherCAT (FOE) using LAN9255 Evaluation Board
+- SQI Interface support for LAN9253
+- Added production **hex** files for application demonstration
+
+[Release of EtherCAT v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/ethercat/releases/tag/v3.2.0)
+
+[Release of EtherCAT v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/ethercat/releases/v3.2.0)
+
 # X2C package v1.2.0 update
 ## 2022/03/31
 
@@ -15,8 +33,8 @@ MPLAB® Harmony X2C package is updated with following changes:
 MPLAB® Harmony USB package is updated with the following changes:
 * Added MPLAB® Code Configurator (MCC) configurations for all demonstration configurations.
 * DMA support is enabled in the USB Device Mode driver for MPUs. The driver uses the dedicated DMA available with the UDPHS peripheral.
-* Added USB Device CDC + MSD SD Card Example (cdc_msd_sdcard) demos for MPUs. 
-* Added USB Host Root Hub Dual MSD demonstration (root_hub_dual_msd) for MPUs. This application demonstrates connecting multiple USB Devices to a single USB peripheral through multiple ports available on the Root Hub. 
+* Added USB Device CDC + MSD SD Card Example (cdc_msd_sdcard) demos for MPUs.
+* Added USB Host Root Hub Dual MSD demonstration (root_hub_dual_msd) for MPUs. This application demonstrates connecting multiple USB Devices to a single USB peripheral through multiple ports available on the Root Hub.
 
 [Release of USB v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.9.0)
 
@@ -42,15 +60,15 @@ MPLAB® Harmony USB package is updated with the following changes:
 ## 2022/03/30
 
 MPLAB® Harmony Motor Control package has been been updated with following changes:
-* **Motor Control plant** support to configure and generate motor control application code for PIC32MK, SAME70, SAME54 devices.	
+* **Motor Control plant** support to configure and generate motor control application code for PIC32MK, SAME70, SAME54 devices.
 * Added following **Motor Control Plant** generated example projects for dsPICDEM MCLV2 board:
   * mcp_pmsm_foc_encoder_pic32_mk
-  * mcp_pmsm_foc_pll_estimator_pic32_mk 
+  * mcp_pmsm_foc_pll_estimator_pic32_mk
 	* mcp_pmsm_foc_encoder_sam_e54
   * mcp_pmsm_foc_pll_estimator_sam_e54
 	* mcp_pmsm_foc_encoder_sam_e70
 	* mcp_pmsm_foc_pll_estimator_sam_e70
-		
+
 * Migrated the older example projects from MHC platform to MCC platform
 
 [Release of motor_control v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/releases/tag/v3.8.0)
