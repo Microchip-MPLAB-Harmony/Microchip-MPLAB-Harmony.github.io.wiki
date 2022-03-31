@@ -1,3 +1,14 @@
+# X2C package v1.2.0 update
+## 2022/03/31
+
+MPLAB® Harmony X2C package is updated with following changes:
+* Added transmit and receive pin symbols in the component to establish communication with Motor Control BSP
+
+[Release of X2C v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.2.0)
+
+[Release of X2C v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/tree/v1.2.0)
+
+
 # USB Package v3.9.0 Update
 ## 2022/03/30
 
