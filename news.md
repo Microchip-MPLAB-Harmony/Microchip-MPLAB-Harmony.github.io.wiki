@@ -1,3 +1,27 @@
+# dev_packs, CSP and BSP packages v3.12.0 update now available
+## 2022/04/22
+
+These releases bring support for a new part and some bug fixes:
+
+- **New part support**  - This release introduces basic support for CEC173x family of devices
+
+- **New BSP support** - This release adds support for the following development kits:
+  - CEC1736 Evaluation Board
+
+- **Applications** - The CSP and Core applications examples are available in the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.12.0/apps/readme.md)
+
+- **New Features and Enhancements**
+  - None
+
+[Release of CSP v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.12.0)
+
+[Release of CSP v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.12.0)
+
+[Release of BSP v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.12.0)
+
+[Release of BSP v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.12.0)
+
 # Graphics Application Examples for SAM 9x60 Family Release v3.10.0
 ## 2022/04/08
 
