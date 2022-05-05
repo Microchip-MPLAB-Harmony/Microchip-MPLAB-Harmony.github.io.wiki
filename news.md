@@ -1,3 +1,22 @@
+# Net Package v3.8.0 Update
+## 2022/07/15
+
+This Harmony Net release migrated all demos to configuration using MCC.
+
+### New Features
+* Migration of select applications to the Net Plugin (**beta**)
+* Added configuration help for all modules and drivers
+* DHCP Server V2 (**beta**):
+    - A new implementation of the DCP server.
+    - Improved functionality over multiple interfaces and configuration.
+* New SAM9X60 and SAMA5D2 MPLABX demos
+* MPLABX Layer 2 bridge application for PIC32MZ platform
+* MPLABX IPv4 forwarding/routing application for PIC32MZ platform
+
+[Release of Net v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.8.0)
+
+[Release of Net v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.8.0)
+
 # Touch package v3.12.1 update
 ## 2022/07/01
 
