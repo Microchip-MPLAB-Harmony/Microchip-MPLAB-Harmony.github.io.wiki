@@ -1,3 +1,22 @@
+# Smart Energy v1.0.0 first release
+## 2022/05/13
+
+This release introduces Harmony support for Smart Energy solutions. It includes the following
+- Harmony 3 drivers and services component to easily configure and generate code for PLC devices
+- Example G3-PLC/PRIME applications to demonstrate the typical or interesting usage models of the PHY layer of the G3-PLC/PRIME communication stack provided by Microchip
+
+[Release of SE v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.0.0)
+
+[Release of SE v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/releases/v1.0.0)
+
+[Release of SE G3-PLC Apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.0.0)
+
+[Release of SE G3-PLC Apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/v1.0.0)
+
+[Release of SE PRIME Apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/releases/tag/v1.0.0)
+
+[Release of SE PRIME Apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/releases/v1.0.0)
+
 # dev_packs, CSP and BSP packages v3.12.0 update now available
 ## 2022/04/22
 
