@@ -1,3 +1,30 @@
+# Audio Solutions updates
+## 2022/06/10
+
+**From this release of Audio v3.6.0, applications that were previously in the audio repository have been moved to the new audio_apps repository**
+
+The MPLAB Harmony 3 Audio package has been updated with:
+ - New headset Application, based on PIC32MZ EF
+ - Addition of FLAC decoder library and applications based on it
+
+The FLAC Library must be downloaded along with the Audio repository for any FLAC projects.
+
+[Audio v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/audio/tree/v3.6.0)
+
+[Audio v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/audio/tree/v3.6.0)
+
+[Audio Apps v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.1.0)
+
+[Audio Apps v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.1.0)
+
+[Helix MP3 v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/helix_mp3/tree/v1.1.0)
+
+[Helix MP3 v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/helix_mp3/tree/v1.1.0)
+
+[Xiph Flac v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/xiph_flac/tree/v1.0.0)
+
+[Xiph Flac v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/xiph_flac/tree/v1.0.0)
+
 # Touch package v3.12.0 update
 ## 2022/05/31
 
