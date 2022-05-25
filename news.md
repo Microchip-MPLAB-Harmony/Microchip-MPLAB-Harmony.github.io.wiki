@@ -1,3 +1,26 @@
+# Touch package v3.12.0 update
+## 2022/05/31
+
+Harmony 3 Touch package has been updated following changes:
+* PIC32CM JH device support is done.
+* RTC CountSync is disabled by default for all touch projects.
+
+# Touch Applications package v3.3.0 update
+## 2022/05/31
+
+Harmony 3 Touch Apps package has been updated following changes:
+* PIC32CM JH device support is done.
+* PIC32CM LE example projects for onboard sensor, QT7 and T10 Extensions.
+
+# Touch Host Driver package v1.0.0 update
+## 2022/05/31
+
+Harmony 3 Touch Host Driver package has been added with the following features:
+* Drivers for following Turnkey Capacitive Touch devices are supported
+  ** AT42QT1110
+  ** AT42QT2120
+* Option to tune touch parameters of turnkey devices using MPLAB Touch Plugin is supported.
+
 # Smart Energy v1.0.0 first release
 ## 2022/05/13
 
