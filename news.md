@@ -1,3 +1,36 @@
+# MPLAB Harmony v3 Reference Apps package v1.5.0 Update
+## 2022/06/29
+
+- Removed MHC plugin configuration for all demo applications
+- New demo applications on the following development boards are added.
+  - SAM L21 Xplained Pro Evaluation Kit
+  - SAM E51 Curiosity Nano Evaluation Kit
+  - PIC32MK MCM Curiosity Pro Development Board
+  - SAM L22 Xplained Pro Evaluation Kit
+  - SAM E54 Xplained Pro
+
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)
+[Release of Reference Apps v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.5.0)
+[Release of Reference Apps v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.5.0)
+[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)
+
+# MPLAB Harmony v3 Quick Docs package v1.5.0 update
+## 2022/06/29
+
+Following new doc pages are added
+- MPLAB Harmony v3 Project Migration
+- Digit Recognition AI/ML Application on SAM E51 IGAT CURIOSITY EVALUATION KIT Using MPLAB Harmony v3
+- MPLAB Code Configurator (MCC) for Harmony 3 Projects
+
+Following doc pages are updated
+
+- Getting started with SAM MPUs using MPLAB® Harmony 3
+
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)
+[Release of Quick Docs v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.5.0)
+[Release of Quick Docs v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.5.0)
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)
+
 # Graphics Application Examples for PIC32MZ DA Family Release v3.10.0
 ## 2022/06/23
 
@@ -12,7 +45,6 @@ New features added in this release are as follows:
 [See information for Graphics Application Examples for PIC32MZ DA Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.10.0/readme.md)
 
 [See information for Graphics Application Examples for PIC32MZ DA Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.10.0/readme.md)
-
 
 # Audio Solutions updates
 ## 2022/06/10
@@ -131,12 +163,12 @@ New features added in this release are as follows:
 
 MPLAB Harmony Graphics Package has been updated with the follow changes:
 
-### New Features
+New Features
 
 * SAM9X60: Added support for Image Sensor Interface (ISI)
 * Anti-alias Font Fast-Rendering System
 
-### Issues Fixed
+Issues Fixed
 
 * MH3-44161   Legato button toggle-able behavior
 * MH3-44200   Legato generic controller driver interrupt mode is needed
@@ -445,7 +477,7 @@ This release includes additions and improvements to **PIC32MZW1 and WINC**.
 ** Note: This release does not include the older WINC1500 v19.7.3 driver/firmware. **
 ** Please make use of the Wireless_wifi release v3.5.1 if you have a strong reason to remain on v19.7.3 **
 
-### New Features
+New Features
 
 - WINC: Support update for NET v3.7.4, ThreadX, - Harmony TCP/IP stack dependency and OSAL heap use
 - WINC: Adds support for WINC1500 FW v19.7.6.
@@ -455,13 +487,13 @@ This release includes additions and improvements to **PIC32MZW1 and WINC**.
 - PIC32MZW1: Adapt WiFi firmware library alarm clock rate to PBCLK3 rate.
 
 
-### Bug fixes
+Bug fixes
 - PIC32MZW1: AP SSID leaks as 'wifi' when starting Soft-AP
 - PIC32MZW1: Ethernet MAC driver unchecked pointer use
 - PIC32MZW1: STA mode interop issue with APs that reverse the byte order of IGTK key id.
 - PIC32MZW1: Fix rare Wake-up issue with Wireless powersave.
 
-### Known Issues/Limitations
+Known Issues/Limitations
 - PIC32MZW1: RegDomain name used as part of WDRV_PIC32MZW_RegDomainSet() supports limited customization.
 - WINC MISRA warnings/false positives(same as previous releases):
     - driver/winc/drv/driver/m2m_wifi.c(1039) 	644 	9.1 	Variable 'strNetworkId' (line 1030) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
@@ -554,12 +586,12 @@ Complete testing with the new allocation scheme will be part of the net v3.8.0 r
 
 MPLAB Harmony Graphics Package has been updated with the follow changes:
 
-### New Features
+New Features
 
 * Displays and Template support for PIC32MZ DA Radial Development Board
 * Duplicate Screen Button in Graphics Composer
 
-### Issues Fixed
+Issues Fixed
 
 * MH3-59974 MZ DA GPU incorrect in blit-ing images with semi-transparent pixels
 * MH3-50911	MZ DA GPU blit preprocessed images has artifacts with width not multiple of 4
