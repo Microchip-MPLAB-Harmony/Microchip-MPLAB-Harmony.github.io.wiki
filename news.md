@@ -1,3 +1,19 @@
+# Graphics Application Examples for PIC32MZ DA Family Release v3.10.0
+## 2022/06/23
+
+Graphics Application Examples for PIC32MZ DA Family has been updated with the following changes:
+
+New features added in this release are as follows:
+ - Added MCC configurations to all applications
+ - Added Legato Quickstart application for Radial Graphics Development Board
+ - Added Legato Dashboard Round application for Radial Graphics Development Board
+ - Added Legato Showcase Round application for Radial Graphics Development Board
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.10.0/readme.md)
+
+[See information for Graphics Application Examples for PIC32MZ DA Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/blob/v3.10.0/readme.md)
+
+
 # Audio Solutions updates
 ## 2022/06/10
 
