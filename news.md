@@ -1,3 +1,42 @@
+# dev_packs, CSP and BSP packages v3.13.0 and Core package v3.11.0 update now available
+## 2022/07/01
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+PIC32CM-JH,
+PIC32MK-MCA,
+PIC32CX-BZ2 family of wireless microcontrollers (MCUs) and WBZ451 modules,
+[ATSAMA5D29](https://www.microchip.com/en-us/product/ATSAMA5D29),
+[SAMA7G54](https://www.microchip.com/en-us/product/sama7g54)
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.13.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.11.0/apps/readme.md)
+
+- **New Features and Enhancements**
+  - MISRA-C 2012 required rules compliance for all M0+, M4F, M23 based MCUs
+  - Updated FatFS to R0.14b
+  - Updated CMSIS-FreeRTOS to v10.4.6
+  - Added pin export feature to export pin configurations to a CSV file for all SAM devices
+  - Added ADC comparision mode in SAM E70/S70/V70/V71 and SAM G51/G53/G54/G55 Family of devices
+  - Added support for non-blocking delay in Systick Plib
+  - Updated SST26 driver to support DMA based transfers when SPI mode is used. Added capability to use SST26 driver with SPI driver.
+  - Updated AT25DF driver to support AT25DF081A flash memory
+  - Updated MX25L driver to support 4 byte address mode and added support for all MX25L Flash devices
+
+[Release of CSP v3.13.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.13.0)
+
+[Release of CSP v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.13.0)
+
+[Release of BSP v3.13.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.13.0)
+
+[Release of BSP v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.13.0)
+
+[Release of Core v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.11.0)
+
+[Release of Core v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.11.0)
+
 # MPLAB Harmony v3 Reference Apps package v1.5.0 Update
 ## 2022/06/29
 
