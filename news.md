@@ -1,3 +1,13 @@
+# Touch package v3.12.1 update
+## 2022/07/01
+
+Harmony 3 Touch package has been updated with following changes:
+* Bug related to enabling Drivenshield is resolved
+
+[Release of Touch v3.12.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.12.1)
+
+[Release of Touch v3.12.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.12.1)
+
 # dev_packs, CSP and BSP packages v3.13.0 and Core package v3.11.0 update now available
 ## 2022/07/01
 
