@@ -1,3 +1,16 @@
+# 10BASE-T1S package v1.1.1 Update
+## 2022/07/20
+
+The 10BASE-T1S package is updated with following changes:
+* Update LAN867x driver component path in module file.
+* Update offline docs using SDL.
+* Update meta-data JSON file to register Bare-metal content into MCHP Discover portal.
+* Update meta-data JSON file to register FreeRTOS content into MCHP Discover portal.
+
+[Release of net_10base_t1s v1.1.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.1.1)
+
+[Release of net_10base_t1s v1.1.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.1.1)
+
 # USB Package v3.10.0 Update
 ## 2022/07/20
 
@@ -15,7 +28,6 @@ MPLAB® Harmony USB package have been updated to include the following features:
 [Release of usb_apps_host v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.4.0)
 
 [Release of usb_apps_host v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.4.0)
-
 
 # Net Package v3.8.0 Update
 ## 2022/07/15
