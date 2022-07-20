@@ -1,3 +1,22 @@
+# USB Package v3.10.0 Update
+## 2022/07/20
+
+MPLAB® Harmony USB package have been updated to include the following features:
+* USB Host Hub demo configurations have been added for SAMG55 XPRO.  These examples demonstrate the use of a Hub to connect multiple USB devices to a single USB peripheral.
+
+[Release of USB v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.10.0)
+
+[Release of USB v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/tree/v3.10.0/)
+
+[Release of usb_apps_device v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.4.0)
+
+[Release of usb_apps_device v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.4.0)
+
+[Release of usb_apps_host v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.4.0)
+
+[Release of usb_apps_host v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.4.0)
+
+
 # Net Package v3.8.0 Update
 ## 2022/07/15
 
