@@ -1,3 +1,29 @@
+# Aerospace Library v3.4.0 and Application update
+## 2022/07/29
+
+- **Library**
+
+  Aerospace v3.4.0 has been updated with the following changes:
+
+  * Remove Applications examples from aerospace repository to have them in dedicated repository.
+  * Update peripheral libraries to add SAMRH707 support and new registers.
+  * Fix compilation issues with XC32 v4.00.
+
+  [Release of Aerospace v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.4.0)
+
+  [Release of Aerospace v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.4.0)
+
+- **Applications Examples Repositories**
+
+  [Release of Aerospace Application Examples v3.0.0 for SAMRH71 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.0.0)
+
+  [Release of Aerospace Application Examples v3.0.0 for SAMRH71 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.0.0)
+
+  [Release of Aerospace Application Examples v3.0.0 for SAMRH707 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.0.0)
+
+  [Release of Aerospace Application Examples v3.0.0 for SAMRH707 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.0.0)
+
+
 # 10BASE-T1S package v1.1.1 Update
 ## 2022/07/20
 
