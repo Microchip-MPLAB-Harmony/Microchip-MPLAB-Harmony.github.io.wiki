@@ -1,3 +1,64 @@
+# Graphics Application Examples for SAM A5D2 Family Release v3.10.0
+## 2022/04/08
+
+Graphics Application Examples for SAM A5D2 Family has been updated with the following changes:
+
+### New Features
+
+New features added in this release are as follows:
+
+- Added a camera (OV5640) example using the ISC interface
+- Added support for MPLAB Code Configurator
+
+
+[Release of Graphics Application Examples for SAM A5D2 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/releases/tag/v3.10.0)
+
+[Release of Graphics Application Examples for SAM A5D2 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/releases/v3.10.0)
+
+
+# Graphics Package v3.11.0 Update
+## 2022/08/11
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+New Features
+
+* Replaced Legato Graphics Composer with **Microchip Graphics Composer with Legato**
+* SAMA5D2: Added support for Image Sensor Controller (ISC)
+* Added SLCC: Low-Cost Controllerless driver for Segmented LCD
+* Added support for OV5640 image sensor
+* Added support for Azure RTOS ThreadX
+
+Issues Fixed
+
+* MH3-44161 Legato button toggle-able behavior
+* MH3-45241 Better user experience with adding layers in Legato Composer
+* MH3-45460 Legato Composer - remember last location for importing assets
+* MH3-55204 png & RGBA images display incorrectly in legato
+* MH3-61178 Embed videos to Gfx canvas documentation
+* MH3-62199 Legato Composer - Alpha blending doesn't work
+* MH3-62217 very hard to check/uncheck the checkbox
+* MH3-63790 Legato - LineGraph code generated doesn't build
+* MH3-68565 RGDB BSP LED switches defaults to analog, needs to be output/input
+* MH3-68613 Harmony 3 - Legato: toChar pointer method of leTableString doesn't have any method assigned
+* MH3-68614 Harmony 3 - Legato: leSetLanguageChangedCallback() is not present
+* MH3-69308 5" Display MHC Component Timing is incorrect
+* MH3-69618 LCDDISP/DISP signal from PIC32MZ development boards must be driven high
+* MH3-69638 Point Rotation Is Incorrect in 270 mode
+* MH3-69769 Bug in the keypad widget in harmony graphics
+* MH3-69853 Direct Blit causes exception
+* MH3-69854 Unable to delete multiple selected images in Composer
+* MH3-69925 Add support for Global alpha for LCDC driver
+
+
+* Microchip Graphics Composer v1.3.0a
+  * Legato Plugin Linux/Windows/Mac Build v2.2.4b
+
+
+[Release of Graphics v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.11.0)
+
+[Release of Graphics v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/releases/v3.11.0)
+
 # Aerospace Library v3.4.0 and Application update
 ## 2022/07/29
 
