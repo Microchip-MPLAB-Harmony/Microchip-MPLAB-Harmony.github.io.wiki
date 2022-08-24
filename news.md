@@ -1,3 +1,17 @@
+# Audio Applications Release v3.2.0
+## 2022/23/08
+
+Audio Demo Applications have been updated with a new application.
+
+### New Features
+
+This release adds support for SAM G55 Audio Curiosity Development Board. 
+* A simple audio tone generator application is added 
+
+[Audio Apps v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.2.0)
+
+[Audio Apps v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.2.0)
+
 # Graphics Application Examples for SAM A5D2 Family Release v3.10.0
 ## 2022/04/08
 
@@ -247,9 +261,9 @@ The FLAC Library must be downloaded along with the Audio repository for any FLAC
 
 [Audio v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/audio/tree/v3.6.0)
 
-[Audio Apps v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.1.0)
+[Audio Apps v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.1.0)
 
-[Audio Apps v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.1.0)
+[Audio Apps v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/audio_apps/tree/v3.1.0)
 
 [Helix MP3 v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/helix_mp3/tree/v1.1.0)
 
