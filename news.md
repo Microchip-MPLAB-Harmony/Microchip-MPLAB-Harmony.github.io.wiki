@@ -1,3 +1,46 @@
+# Graphics Package v3.11.1 and Graphics Examples update
+## 2022/09/15
+
+- **Graphics Package**
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+Issues Fixed
+
+* MH3-70249 Composer does not correctly show Global Palette enabled design
+* MH3-70248 leGetRenderState() is deprecated without replacement
+* MH3-63712 Legato PNG decoder doesn't work properly part 2
+* MH3-70533 Rendering issue with 270 degree code
+* MH3-70535 Graphics artifacts when using layers with transparent background (RGBA)
+* MH3-70860 Legato Composer - Screens not saving event enable states
+
+
+* Microchip Graphics Composer v1.3.0a
+  * Legato Plugin Linux/Windows/Mac Build v2.3.1b
+
+- **Graphics Examples Updated**
+
+[Graphics Application Examples for SAM E70/S70/V70/V71 Family v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_e70_s70_v70_v71/releases/tag/v3.10.0)
+
+[Graphics Application Examples for SAM E70/S70/V70/V71 Family v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_e70_s70_v70_v71/releases/v3.10.0)
+
+[Graphics Application Examples for PIC32MZ EF Family v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_ef/releases/tag/v3.10.0)
+
+[Graphics Application Examples for PIC32MZ EF Family v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_ef/releases/v3.10.0)
+
+[Graphics Application Examples for PIC32MZ DA Family v3.10.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/releases/tag/v3.10.1)
+
+[Graphics Application Examples for PIC32MZ DA Family v3.10.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/releases/v3.10.1)
+
+[Graphics Application Examples for SAM A5D2 Family v3.10.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/releases/tag/v3.10.1)
+
+[Graphics Application Examples for SAM A5D2 Family v3.10.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/releases/v3.10.1)
+
+[Graphics Application Examples for SAM L22 Family v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_l22/releases/tag/v3.10.0)
+
+[Graphics Application Examples for SAM L22 Family v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_l22/releases/v3.10.0)
+
+
 # PIC32CXBZ/WBZ45 Wireless BLE Release v1.0.0
 ## 2022/09/08
 
