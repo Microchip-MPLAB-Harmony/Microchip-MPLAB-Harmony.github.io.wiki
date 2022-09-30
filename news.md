@@ -1,3 +1,24 @@
+# dev_packs v3.14.0, CSP v3.14.0 and cec173x_soteria_lib v3.1.0 packages update now available
+## 2022/10/26
+
+This release adds support for QMSPI, SMBUS and DMA peripheral libraries for CEC173x family of devices
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.14.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.11.0/apps/readme.md)
+
+- **New Features**
+  - Added peripheral library support for QMSPI, SMBUS and DMA peripherals
+  - Added demo applications for QMSPI and SMBUS peripherals in [csp_apps_cec173x Github](https://github.com/Microchip-MPLAB-Harmony/csp_apps_cec173x) and [csp_apps_cec173x Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp_apps_cec173x) repository
+
+[Release of CSP v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.14.0)
+
+[Release of CSP v3.14.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.14.0)
+
+[Release of cec173x_soteria_lib v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/cec173x_soteria_lib/releases/tag/v3.1.0)
+
+[Release of cec173x_soteria_lib v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/cec173x_soteria_lib/releases/v3.1.0)
+
 # Motor Control package v3.9.0 update
 ## 2022/10/14
 
