@@ -1,3 +1,24 @@
+# PIC32CXBZ/WBZ45 Wireless ZigBee stack v5.0.0 and Application v1.1.0 Release
+## 2022/10/14
+
+This release includes the PIC32CXBZ2 / WBZ45x device Zigbee stack and PIC32CXBZ System Services libraries with Wireless ZigBee and BLE Combo Applications. Also as part of the release few system service components were provided for developing advanced applications.
+
+[Wireless Zigbee v5.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v5.0.0)
+
+[Wireless Zigbee v5.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v5.0.0)
+
+[Wireless PIC32CXBZ System Services v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.1.0)
+
+[Wireless PIC32CXBZ System Services v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.1.0)
+
+[Wireless BLE Apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v1.1.0)
+
+[Wireless BLE Apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v1.1.0)
+
+[Wireless BLE System Service v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.1.0)
+
+[Wireless BLE System Service v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.1.0)
+
 # Wireless_wifi Release v3.7.0 Update
 ## 2022/09/16
 
