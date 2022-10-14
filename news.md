@@ -1,3 +1,44 @@
+# Motor Control package v3.9.0 update
+## 2022/10/14
+
+MPLAB® Harmony Motor Control package has been been updated with following changes:
+* Motor Control graphical configuration is renamed as **QSpin Motor Control Configuration**
+* Added support for High voltage board MCHV3 in Harmony QSpin
+* Added support for PIC32MK MCA device in Harmony QSpin
+* Added example projects for SAMRH707
+
+[Release of motor_control v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/releases/tag/v3.9.0)
+
+[Release of motor_control v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.9.0)
+
+Motor control demo applications repositories:
+
+[Release of mc_apps_pic32mk v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/releases/tag/v3.3.0)
+
+[Release of mc_apps_pic32mk v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/tree/v3.3.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/releases/tag/v3.3.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/tree/v3.3.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/releases/tag/v3.3.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/tree/v3.3.0)
+
+[Release of mc_apps_sam_rh707 v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh707/releases/tag/v3.0.0)
+
+[Release of mc_apps_sam_rh707 v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh707/tree/v3.0.0)
+
+# X2C package v1.3.0 update
+## 2022/10/14
+
+MPLAB® Harmony X2C package is updated with following changes:
+* Added support for SAMRH707 device
+
+[Release of X2C v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.3.0)
+
+[Release of X2C v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/tree/v1.3.0)
+
 # PIC32CXBZ/WBZ45 Wireless ZigBee stack v5.0.0 and Application v1.1.0 Release
 ## 2022/10/14
 
