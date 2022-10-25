@@ -1,3 +1,12 @@
+# NET Applications for SAMRH71 v3.8.0 Update
+## 2022/10/28
+
+New TCP-IP application examples are available for SAMRH71 device in this release:
+
+[Release of NET Applications for SAMRH71 v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_rh71/releases/tag/v3.8.0)
+
+[Release of NET Applications for SAMRH71 v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_rh71/tree/v3.8.0/)
+
 # dev_packs v3.14.0, CSP v3.14.0 and cec173x_soteria_lib v3.1.0 packages update now available
 ## 2022/10/26
 
