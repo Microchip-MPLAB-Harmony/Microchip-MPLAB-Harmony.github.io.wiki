@@ -1,5 +1,55 @@
+# Bootloader Release v3.6.0 update
+## 2022/11/09
+
+The Harmony 3 Bootloader package has been updated with the following changes:
+
+### New Features
+
+- This release adds support for
+    - **I2C bootloader** for PIC32M family of 32-bit microcontrollers.
+    - **SPI bootloader** for SAM and PIC32M family of 32-bit microcontrollers.
+    - **PIC32CM JH00/01 family** of 32-bit microcontrollers
+    - **PIC32MK MCA family** of 32-bit microcontrollers
+
+- Below are new bootloader application repos added
+    - [bootloader_apps_spi](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_spi)
+
+- The Factory programmed I2C bootloader for SAM D20 WLCSP has been moved from [bootloader_apps_i2c](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c) repository to the new [bootloader_apps_sam_d20](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sam_d20) repository
+
+[Release of Bootloader v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader/releases/tag/v3.6.0)
+
+[Release of Bootloader v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader/releases/v3.6.0)
+
+* Bootloader demo application are placed in below **GitHub repositories**
+    * [bootloader_apps_uart](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_spi](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_spi)
+    * [bootloader_apps_can](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+
+* Bootloader demo application are placed in below **Gitee repositories**
+    * [bootloader_apps_uart](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_spi](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_spi)
+    * [bootloader_apps_can](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+
+* Factory programmed bootloader applications are placed in below **GitHub repositories**
+    * [bootloader_apps_pic32cm_jh00_jh01](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_jh00_jh01)
+    * [bootloader_apps_sam_d20](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sam_d20)
+
+* Factory programmed bootloader applications are placed in below **Gitee repositories**
+    * [bootloader_apps_pic32cm_jh00_jh01](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_jh00_jh01)
+    * [bootloader_apps_sam_d20](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sam_d20)
+
 # Wireless Application for PIC32MZW1/WFI32 v3.7.0 Update
-## 2022/11/08
+## 2022/11/09
 
 Wireless Application for PIC32MZW1/WFI32 v3.7.0 Update
 
@@ -8,7 +58,7 @@ Wireless Application for PIC32MZW1/WFI32 v3.7.0 Update
 [See release notes for Wireless System for PIC32MZW1/WFI32 v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/blob/v3.7.0/release_notes.md)
 
 # Wireless System for PIC32MZW1/WFI32 v3.7.0 Update
-## 2022/11/08
+## 2022/11/09
 
 Wireless System for PIC32MZW1/WFI32 v3.7.0 Update
 
@@ -17,7 +67,7 @@ Wireless System for PIC32MZW1/WFI32 v3.7.0 Update
 [See release notes for Wireless System for PIC32MZW1/WFI32 v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/blob/v3.7.0/release_notes.md)
 
 # Wireless Application for WINC1500 v3.6.0 Update
-## 2022/11/08
+## 2022/11/09
 
 Wireless Application for WINC1500 v3.6.0 Update
 
@@ -26,7 +76,7 @@ Wireless Application for WINC1500 v3.6.0 Update
 [See release notes for Wireless Application for WINC1500 v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/blob/master/release_notes.md)
 
 # Wireless Application for WINC3400 v3.5.0 Update
-## 2022/11/08
+## 2022/11/09
 
 Wireless Application for WINC3400 v3.5.0 Update
 
@@ -34,8 +84,8 @@ Wireless Application for WINC3400 v3.5.0 Update
 
 [Release of wireless_apps_winc3400 v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/releases/v3.5.0)
 
-# Class B package for PIC32MZW1 v2.0.0 Update  
-## 2022/11/08
+# Class B package for PIC32MZW1 v2.0.0 Update
+## 2022/11/09
 
 Class B package for PIC32MZW1 v2.0.0 Update
 
