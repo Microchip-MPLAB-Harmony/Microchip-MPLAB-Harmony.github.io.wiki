@@ -1,3 +1,44 @@
+# Wireless Application for PIC32MZW1/WFI32 v3.7.0 Update
+## 2022/11/08
+
+Wireless Application for PIC32MZW1/WFI32 v3.7.0 Update
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.7.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_pic32mzw1_wfi32e01/release_notes.html)
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/blob/v3.7.0/release_notes.md)
+
+# Wireless System for PIC32MZW1/WFI32 v3.7.0 Update
+## 2022/11/08
+
+Wireless System for PIC32MZW1/WFI32 v3.7.0 Update
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.7.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_pic32mzw1_wfi32e01/release_notes.html)
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/blob/v3.7.0/release_notes.md)
+
+# Wireless Application for WINC1500 v3.6.0 Update
+## 2022/11/08
+
+Wireless Application for WINC1500 v3.6.0 Update
+
+[See release notes for Wireless Application for WINC1500 v3.6.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_winc1500/docs/release_notes.html)
+[See release notes for Wireless Application for WINC1500 v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/blob/master/release_notes.md)
+
+# Wireless Application for WINC3400 v3.5.0 Update
+## 2022/11/08
+
+Wireless Application for WINC3400 v3.5.0 Update
+
+
+[Release of wireless_apps_winc3400 v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/releases/tag/v3.5.0)
+[Release of wireless_apps_winc3400 v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/releases/v3.5.0)
+
+# Class B package for PIC32MZW1 v2.0.0 Update  
+## 2022/11/08
+
+Class B package for PIC32MZW1 v2.0.0 Update
+
+[Release of PIC32MZW1 Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32mzw1_wfi32e01/releases/tag/v2.0.0)
+[Release of PIC32MZW1 Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32mzw1_wfi32e01/releases/v2.0.0)
+
 # NET Applications for SAMRH71 v3.8.0 Update
 ## 2022/10/28
 
