@@ -1,3 +1,23 @@
+# Touch package v3.13.0 update
+## 2022/11/22
+
+Harmony 3 Touch package has been updated following changes:
+* Touch Tune tab provides information to user on bidirectional or unidirectional interface.
+* Fixed bug related to CSD option shown for devices which doesn't have CSD feature.
+* Driven shield on SAMD2x wasn't working correctly. This is fixed.
+* Bug related to gesture timing periodicity is fixed.
+* Scroller configuration related bug is fixed in GUI.
+* Unintended braces in touch timer function is removed.
+* SAMD2x Low power related issues are fixed.
+
+# Touch Applications package v3.4.0 update
+## 2022/11/22
+
+Harmony 3 Touch Apps package has been updated following changes:
+* PIC32CM JH Example Projects for QT7 Extension boards.
+* The existing touch examples are regenerated using MCC.
+
+
 # Bootloader Release v3.6.0 update
 ## 2022/11/09
 
