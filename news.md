@@ -1,3 +1,17 @@
+# Net Package v3.9.0 Update
+## 2023/01/06
+
+This Harmony Net release added Beta support for the PIC32CZ_CA platform.
+
+### New Features
+* Beta support for PIC32CZ_CA platform
+* New demo applications for SAM9X60 and SAMA5D2 platforms
+* All released applications have been migrated to MCC and to the Net Plugin (beta)
+
+[Release of Net v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.9.0)
+
+[Release of Net v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.9.0)
+
 # Graphics Package v3.12.1 and Graphics Examples update
 ## 2023/01/11
 
@@ -10,8 +24,8 @@ Issues Fixed
 * MH3-73631 Composer crashes when deleting a layer
 * MH3-73702	Composer Crash when opening Image Manager Import Color Map
 
-* Microchip Graphics Composer v1.5.0b 
-  * Legato Plugin Linux/Windows/Mac Build v2.3.14b 
+* Microchip Graphics Composer v1.5.0b
+  * Legato Plugin Linux/Windows/Mac Build v2.3.14b
 
 
 [Release of Graphics v3.12.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.12.1)
@@ -28,7 +42,7 @@ MPLAB Harmony Graphics Package has been updated with the follow changes:
 
 New Features
 
-* Added Right-To-Left Font support for languages such as Arabic, Hebrew, Cyrillic 
+* Added Right-To-Left Font support for languages such as Arabic, Hebrew, Cyrillic
 * Added PIC32CX MT Family Segmented SLCDC driver support
 * Added SAM9x60 Curiosity Board template support
 * Added SAMA5D27-SOM1-EK1 Board template support
@@ -61,8 +75,8 @@ Issues Fixed
 * MH3-72327 Composer crashes when importing a bad rgb as a palette
 
 
-* Microchip Graphics Composer v1.4.1b 
-  * Legato Plugin Linux/Windows/Mac Build v2.3.12b 
+* Microchip Graphics Composer v1.4.1b
+  * Legato Plugin Linux/Windows/Mac Build v2.3.12b
 
 - **Graphics Examples Repositories Added**
 
@@ -84,7 +98,6 @@ Issues Fixed
 [Graphics Application Examples for SAM D5x/E5x Family v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/releases/tag/v3.11.1)
 
 [Graphics Application Examples for SAM D5x/E5x Family v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/releases/v3.11.0)
-
 
 # Touch package v3.13.0 update
 ## 2022/11/22
