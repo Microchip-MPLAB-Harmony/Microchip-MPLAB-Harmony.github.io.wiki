@@ -1,3 +1,70 @@
+# Graphics Package v3.12.0 and Graphics Examples update
+## 2022/12/19
+
+- **Graphics Package**
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+New Features
+
+* Added Right-To-Left Font support for languages such as Arabic, Hebrew, Cyrillic 
+* Added PIC32CX MT Family Segmented SLCDC driver support
+* Added SAM9x60 Curiosity Board template support
+* Added SAMA5D27-SOM1-EK1 Board template support
+* Added ATSAMA5D27-WLSOM1 Board template support
+* Added PIC32CZ CA Family driver and template support
+* MH3-71833 Add Scheme Accelerator support for list wheel widget
+
+Issues Fixed
+
+* MH3-68743 GFX: Add conditional check for blending based on color mode
+* MH3-70582 bug in the drv_isc.c
+* MH3-70594 Button is not drawn properly on click
+* MH3-70843 List widget setSize is not forcing recalculation of the outer window height
+* DSCAPP-6321 PIC32MZ DA - Color LookUp Table (CLUT) -> RGB565
+* MH3-71537 Rounded Rectangle Fix from Github
+* MH3-71549 GFX: Mismatched widget label
+* MH3-71550 GFX: Widget border doesn't get updated when property change
+* MH3-71551 GFX: leGPU_BlitBuffer passes different destination rectangle for GPU interface blitBuffer
+* MH3-71628 Fixes to legato_widget_line_graph by apapillon on GitHub
+* MH3-71645 maXTouch driver does not support I2C NACK error handling
+* MH3-71655 GFX: Add API to change z-order of widget
+* MH3-71698 Radial Menu Widget file not being handled in python script
+* MH3-71742 Fixed heap memory leak during screen change
+* MH3-71793 Legato Composer - New project wizard is failing
+* MH3-71948 GFX: Composer Crashes when configuring Keypad Widget
+* MH3-71965 Pre-release SLCDC issues
+* MH3-72140 GFX Composer: Monochrome color mode is not supported in screen preview
+* MH3-72295 Generate multiple asset files and font files generates one single file for each only
+* MH3-72316 GFX: Composer Aria Project Import File filter does not work
+* MH3-72327 Composer crashes when importing a bad rgb as a palette
+
+
+* Microchip Graphics Composer v1.4.1b 
+  * Legato Plugin Linux/Windows/Mac Build v2.3.12b 
+
+- **Graphics Examples Repositories Added**
+
+[Graphics Application Examples for PIC32CZ CA Family v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/releases/tag/v3.12.0)
+
+[Graphics Application Examples for PIC32CZ CA Family v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/releases/v3.12.0)
+
+
+- **Graphics Examples Repositories Updated**
+
+[Graphics Application Examples for SAM A5D2 Family v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/releases/tag/v3.10.0)
+
+[Graphics Application Examples for SAM A5D2 Family v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/releases/v3.10.0)
+
+[Graphics Application Examples for SAM 9x60 Family v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/releases/tag/v3.10.0)
+
+[Graphics Application Examples for SAM 9x60 Family v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/releases/v3.10.0)
+
+[Graphics Application Examples for SAM D5x/E5x Family v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/releases/tag/v3.11.1)
+
+[Graphics Application Examples for SAM D5x/E5x Family v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/releases/v3.11.0)
+
+
 # Touch package v3.13.0 update
 ## 2022/11/22
 
