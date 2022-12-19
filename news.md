@@ -45,9 +45,9 @@ Issues Fixed
 
 - **Graphics Examples Repositories Added**
 
-[Graphics Application Examples for PIC32CZ CA Family v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/releases/tag/v3.12.0)
+[Graphics Application Examples for PIC32CZ CA Family v3.0.0-E1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/releases/tag/v3.0.0-E1)
 
-[Graphics Application Examples for PIC32CZ CA Family v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/releases/v3.12.0)
+[Graphics Application Examples for PIC32CZ CA Family v3.0.0-E1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/releases/v3.0.0-E1)
 
 
 - **Graphics Examples Repositories Updated**
