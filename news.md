@@ -1,3 +1,24 @@
+# Graphics Package v3.12.1 and Graphics Examples update
+## 2023/01/11
+
+- **Graphics Package**
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+Issues Fixed
+
+* MH3-73631 Composer crashes when deleting a layer
+* MH3-73702	Composer Crash when opening Image Manager Import Color Map
+
+* Microchip Graphics Composer v1.5.0b 
+  * Legato Plugin Linux/Windows/Mac Build v2.3.14b 
+
+
+[Release of Graphics v3.12.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.12.1)
+
+[Release of Graphics v3.12.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/releases/v3.12.1)
+
+
 # Graphics Package v3.12.0 and Graphics Examples update
 ## 2022/12/19
 
