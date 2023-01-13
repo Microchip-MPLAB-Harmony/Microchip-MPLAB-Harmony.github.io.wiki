@@ -1,3 +1,18 @@
+# Touch package v3.13.1 update
+## 2023/1/13
+
+Harmony 3 Touch package has been updated with the following changes:
+* Fixed bug related to SERCOM getting disconnected from Touch Library component when MCC is closed.
+* Software based low power code compilation error is fixed.
+* Sleep code moved to touch_example template.
+* Fixed bug related to PTC clock mask being disabled for PIC32CMJH device.
+* Updated SAML1x and PIC32CM LE00/LS00/LS60 device acquisition libraries for bug fix related to overwriting PORT_MUX registers for pins adjacent to touch pins.
+* Touch Configurator summary page update for displaying versions of few acquisition libraries.
+
+[Release of Touch v3.13.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.13.1)
+
+[Release of Touch v3.13.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.13.1)
+
 # Net Package v3.9.0 Update
 ## 2023/01/06
 
