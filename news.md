@@ -1,3 +1,14 @@
+# Touch Applications package v3.5.0 update
+## 2023/02/28
+
+Harmony 3 Touch Apps package has been updated following changes:
+*  Self-Capacitance example projects are added for [T9 Xplained Pro](https://www.microchip.com/en-us/development-tool/AC89D55A) with following MCU Evaluation kits.
+  - [PIC32CM JH01 Curiosity Pro](https://www.microchip.com/en-us/development-tool/EV81X90A)
+  - [SAM D21 Xplained Pro](https://www.microchip.com/en-us/development-tool/atsamd21-xpro)
+  - [SAM C21 Xplained Pro](https://www.microchip.com/en-us/development-tool/atsamc21-xpro)
+  - [SAM E54 Xplained Pro](https://www.microchip.com/en-us/development-tool/atsame54-xpro)
+  - [SAM L10 Xplained Pro](https://www.microchip.com/en-us/development-tool/dm320204)
+
 # Smart Energy Package v1.1.0 update
 ## 2023/02/08
 
@@ -56,8 +67,8 @@ Issues Fixed
 * MH3-74027 Add callback mechanism for SB blit status or completion
 * MH3-74169	Composer crash when adding new screen and adding widgets
 
-* Microchip Graphics Composer v1.5.0b 
-  * Legato Plugin Linux/Windows/Mac Build v2.3.15b 
+* Microchip Graphics Composer v1.5.0b
+  * Legato Plugin Linux/Windows/Mac Build v2.3.15b
 
 
 [Release of Graphics v3.12.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.12.2)
