@@ -1,3 +1,32 @@
+# dev_packs v3.15.0, CSP v3.15.0, BSP v3.15.0, csp_apps_pic32cx_mt v3.0.0 and core_apps_pic32cx_mt v3.0.0 packages update now available
+## 2023/02/06
+
+This release adds support for PIC32CXMT family of devices
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.15.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.11.0/apps/readme.md)
+
+- **New Features**
+  - Added support for PIC32CXMT family of devices
+  - Added CSP and Core demo applications for PIC32CXMT family of devices
+
+[Release of CSP v3.15.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.15.0)
+
+[Release of CSP v3.15.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.15.0)
+
+[Release of BSP v3.15.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.15.0)
+
+[Release of BSP v3.15.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.15.0)
+
+[Release of csp_apps_pic32cx_mt v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp_apps_pic32cx_mt/releases/tag/v3.0.0)
+
+[Release of core_apps_pic32cx_mt v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core_apps_pic32cx_mt/releases/tag/v3.0.0)
+
+[Release of csp_apps_pic32cx_mt v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp_apps_pic32cx_mt/releases/v3.0.0)
+
+[Release of core_apps_pic32cx_mt v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core_apps_pic32cx_mt/releases/v3.0.0)
+
 # Graphics Package v3.12.2 update
 ## 2023/02/01
 
@@ -19,7 +48,6 @@ Issues Fixed
 [Release of Graphics v3.12.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.12.2)
 
 [Release of Graphics v3.12.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/releases/v3.12.2)
-
 
 # Touch package v3.13.1 update
 ## 2023/1/13
