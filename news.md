@@ -1,3 +1,26 @@
+# Graphics Package v3.12.2 update
+## 2023/02/01
+
+- **Graphics Package**
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+Issues Fixed
+
+* MH3-73806 LCDC driver not using LCDC_SetPixelClockPolarity PLIB call to set Pixel Clock Signal Polarity
+* MH3-73811 The MCC plugin for MGC is still called Legato Graphics Composer as shown in the screenshot
+* MH3-74027 Add callback mechanism for SB blit status or completion
+* MH3-74169	Composer crash when adding new screen and adding widgets
+
+* Microchip Graphics Composer v1.5.0b 
+  * Legato Plugin Linux/Windows/Mac Build v2.3.15b 
+
+
+[Release of Graphics v3.12.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.12.2)
+
+[Release of Graphics v3.12.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/releases/v3.12.2)
+
+
 # Touch package v3.13.1 update
 ## 2023/1/13
 
