@@ -1,3 +1,18 @@
+# Smart Energy Package v1.1.0 update
+## 2023/02/08
+
+- **Smart Energy Package**
+
+MPLAB Harmony Smart Energy package has been updated with the following changes:
+
+* Includes a new driver and metrology library for Metering solutions.
+* Includes Metering Demo applications with Bare-metal and FreeRTOS support.
+* Includes Dual Core demo applications.
+
+[Release of Smart Energy v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.1.0)
+
+[Release of Smart Energy v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/releases/v1.1.0)
+
 # dev_packs v3.15.0, CSP v3.15.0, BSP v3.15.0, csp_apps_pic32cx_mt v3.0.0 and core_apps_pic32cx_mt v3.0.0 packages update now available
 ## 2023/02/06
 
