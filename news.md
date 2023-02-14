@@ -103,6 +103,32 @@ This Harmony Net release added support for the LAN865x 10BASE-T1S and client cer
 
 [Release of Net v3.9.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.9.1)
 
+# wireless_apps_pic32cxbz2_wbz45 v1.2.0 Release
+## 2023/03/10
+
+- **IEEE 802.15.4 P2P Phy Application Package**
+
+MPLAB Harmony wireless_apps_pic32cxbz2_wbz45 package has been updated with the following changes:
+
+* Includes a P2P PHY Application demo built on top of the Standalone IEEE 802.15.4 Physical Layer for PIC32CX-BZ2 platform devices which demonstrates the usage of Standalone 15.4 PHY MCC compoenent.
+
+[Release of Wireless Apps v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v1.2.0)
+
+[Release of Wireless Apps v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v1.2.0)
+
+# wireless_system_pic32cxbz_wbz v1.2.0 Release
+## 2023/03/10
+
+- **IEEE 802.15.4 P2P Phy Application Package**
+
+MPLAB Harmony wireless_system_pic32cxbz_wbz package has been updated with the following changes:
+
+* Includes a P2P PHY Application built on top of the Standalone IEEE 802.15.4 Physical Layer for PIC32CX-BZ2 platform devices which demonstrates the usage of Standalone 15.4 PHY MCC compoenent.
+
+[Release of Wireless System Service v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.2.0)
+
+[Release of Wireless System Service v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.2.0)
+
 # Wireless Application for WINC1500 v3.7.0 Update
 ## 2023/03/10
 This release includes support for the SAMA5D27 device support.
