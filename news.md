@@ -8,7 +8,7 @@ This Harmony Net release updates the Net package documentation
 
 [Release of Net v3.9.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.9.2)
 
-[Release of Net v3.9.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.9.2)
+[Release of Net v3.9.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.9.2)
 
 # SPI UHF Transceiver Release v1.0.0
 ## 2023/05/11
@@ -24,7 +24,23 @@ Supported derivatives:
 
 [Release of SPI UHF Transceiver v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/spi_uhf_transceiver/releases/tag/v1.0.0)
 
-[Release of SPI UHF Transceiver v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/ spi_uhf_transceiver /releases/v1.0.0)
+[Release of SPI UHF Transceiver v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/spi_uhf_transceiver_apps/releases/tag/v1.0.0)
+
+[Release of SPI UHF Transceiver v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/spi_uhf_transceiver/tree/v1.0.0)
+
+[Release of SPI UHF Transceiver v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/spi_uhf_transceiver_apps/tree/v1.0.0)
+
+# Wireless RNBD v1.0.0 update
+## 2023/03/16
+
+- **Wireless RNBD**
+  - Supports both RNBD and RN487x BLE Library for SAMD, SAME, SAML, PIC32CM, PIC32MK, PIC32MX and PIC32MZM  device family
+  - This Library uses (1) UART, (1) GPIO, and DELAY support at minimal
+  - The library module uses a Graphic User Interface (GUI) presented by MCC within MPLABX which allows for selection of desired configuration, and custom configurations of the protocol
+
+[Release of Wireless RNBD v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_rnbd/releases/tag/v1.0.0)
+
+[Release of Wireless RNBD v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/ wireless_rnbd/tree/v1.0.0)
 
 # 10BASE-T1S package v1.2.0 and v1.2.1 Update
 ## 2023/03/10
@@ -199,6 +215,9 @@ Harmony 3 Touch Apps package has been updated following changes:
   - [SAM L10 Xplained Pro](https://www.microchip.com/en-us/development-tool/dm320204)
 
 # Smart Energy Package v1.1.0 update
+
+# dev_packs v3.15.0, CSP v3.15.0, BSP v3.15.0, csp_apps_pic32cx_mt v3.0.0 and core_apps_pic32cx_mt v3.0.0 packages update now available
+
 ## 2023/02/08
 
 - **Smart Energy Package**
