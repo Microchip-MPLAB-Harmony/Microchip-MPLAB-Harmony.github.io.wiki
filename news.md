@@ -214,13 +214,21 @@ Harmony 3 Touch Apps package has been updated following changes:
   - [SAM E54 Xplained Pro](https://www.microchip.com/en-us/development-tool/atsame54-xpro)
   - [SAM L10 Xplained Pro](https://www.microchip.com/en-us/development-tool/dm320204)
 
+# wireless_15_4_phy v1.0.0 Release
+## 2023/02/16
+
+- **PIC32CXBZ/WBZ45 Wireless Standalone IEEE 802.15.4 PHY Library v1.0.0 Release**
+
+	- This release includes the PIC32CXBZ2/WBZ45x device Standalone IEEE 802.15.4 PHY Library.
+	- PHY layer module provides interface to access the 802.15.4 subsystem of PIC32CX-BZ2/WBZ45x devices through which
+	  user can enables various functionaities of the transceiver.
+
+[Release of Wireless 15.4 PHY v1.0.0 in GitHub](tbd)
+
+[Release of Wireless 15.4 PHY v1.1.0 in Gitee](tbd)
+
 # Smart Energy Package v1.1.0 update
-
-# dev_packs v3.15.0, CSP v3.15.0, BSP v3.15.0, csp_apps_pic32cx_mt v3.0.0 and core_apps_pic32cx_mt v3.0.0 packages update now available
-
 ## 2023/02/08
-
-- **Smart Energy Package**
 
 MPLAB Harmony Smart Energy package has been updated with the following changes:
 
