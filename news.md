@@ -1,3 +1,33 @@
+# dev_packs v3.16.0, CSP v3.16.0, core v3.12.0, csp_apps_cec173x v3.3.0 and core_apps_cec173x v3.0.0 packages update
+## 2023/03/01
+
+This release adds support for WDT, ICCT, Timer32, RTOS timer, Hibernation timer, Breathing LED, EC Register Bank and PWM peripheral libraries for CEC173x family of devices
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.16.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.12.0/apps/readme.md)
+
+- **New Features**
+  - Added peripheral library support for WDT, ICCT, Timer32, RTOS timer, Hibernation timer, Breathing LED, EC Register Bank and PWM peripherals
+  - Added 7 new demo applications in [csp_apps_cec173x Github](https://github.com/Microchip-MPLAB-Harmony/csp_apps_cec173x) and [csp_apps_cec173x Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp_apps_cec173x) repository
+  - Added 9 new demo applications in [core_apps_cec173x Github](https://github.com/Microchip-MPLAB-Harmony/core_apps_cec173x) and [core_apps_cec173x Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core_apps_cec173x) repository
+
+[Release of CSP v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.16.0)
+
+[Release of CSP v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.16.0)
+
+[Release of Core v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.12.0)
+
+[Release of Core v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.12.0)
+
+[Release of csp_apps_cec173x v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp_apps_cec173x/releases/tag/v3.3.0)
+
+[Release of csp_apps_cec173x v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp_apps_cec173x/releases/v3.3.0)
+
+[Release of core_apps_cec173x v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core_apps_cec173x/releases/tag/v3.0.0)
+
+[Release of core_apps_cec173x v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core_apps_cec173x/releases/v3.0.0)
+
 # Touch Applications package v3.5.0 update
 ## 2023/02/28
 
