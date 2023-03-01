@@ -1,3 +1,19 @@
+# Net Applications for SAMA7G5 package v3.0.0 and SAM9X75 package v3.0.0 are now available
+## 2023/03/10
+
+New TCP/IP application examples are available for SAMA7G5 device in this release:
+
+[Release of Net Applications for SAMA7G5 v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a7g5/releases/tag/v3.0.0)
+
+[Release of Net Applications for SAMA7G5 v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_a7g5/tree/v3.0.0/)
+
+
+New TCP/IP application examples are available for SAM9X75 device in this release:
+
+[Release of Net Applications for SAM9X75 v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/releases/tag/v3.0.0)
+
+[Release of Net Applications for SAM9X75 v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/tree/v3.0.0/)
+
 # Net Package v3.9.1 Update
 ## 2023/03/10
 
