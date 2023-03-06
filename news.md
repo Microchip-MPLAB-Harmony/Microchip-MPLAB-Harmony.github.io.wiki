@@ -1,3 +1,49 @@
+# Wireless_wifi Release v3.8.0 Update
+## 2023/03/10
+
+This release includes improvements to the WINC serial bridge application to support SAMA5D27 host.
+
+### New Features
+
+- WINC: Enhance serial bridge application to support SAMA5D27.
+
+### Note: WINC FW version is same as previous major release v3.7.0.
+###    - WINC1500(v19.7.7) & WINC3400(v1.4.4)
+
+### Bug fixes
+- WINC: WINC Harmony driver leaves WINC device enabled on de-initialisation .
+- WINC: WINC Harmony driver does not close DRV_SPI on de-initialisation.
+- WINC: Serial bridge fails on SAMA5D27 if firmware is 19.5.4.
+
+### Known Issues/Limitations
+
+- WINC MISRA warnings/false positives(same as previous releases):
+    - driver/winc/drv/driver/m2m_wifi.c(1039) 	644 	9.1 	Variable 'strNetworkId' (line 1030) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
+    - driver/winc/wdrv_winc_authctx.c(122) 	530 	9.1 	Symbol 'PKCS1_RSA_PRIVATE_KEY' (line 105) not initialized [MISRA 2012 Rule 9.1, mandatory]
+    - driver/winc/drv/driver/nmspi.c(928) 	644 	9.1 	Variable 'tmpBuf' (line 905) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
+    - driver/winc/drv/socket/socket.c(574) 	644 	9.1 	Variable 'pstrSock' (line 535) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
+
+### Development Tools(applicable for WINC only)
+
+- [MPLAB® X IDE v6.05](https://www.microchip.com/mplab/mplab-x-ide)
+- MPLAB® X IDE plug-ins:
+  - [MPLAB® Code Configurator (MCC) v5.1.17](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator)
+- [MPLAB® XC32 C/C++ Compiler v4.20](https://www.microchip.com/mplab/compilers)
+
+### Development Tools(applicable for PIC32MZW1 only)
+
+- [MPLAB® X IDE v6.00](https://www.microchip.com/mplab/mplab-x-ide)
+- MPLAB® X IDE plug-ins:
+    - [MPLAB® Code Configurator (MCC) v5.1.17](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator)
+- [MPLAB® XC32 C/C++ Compiler v3.01](https://www.microchip.com/mplab/compilers)
+- DFP 1.6.220
+
+**Other release notes for v3.7.0 apply here too as the firmware version of WINC has not changes in this release**
+
+[Release of Wireless_wifi v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/Wireless_wifi/releases/tag/v3.8.0)
+
+[Release of Wireless_wifi v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/Wireless_wifi/releases/v3.8.0)
+
 # dev_packs v3.16.0, CSP v3.16.0, core v3.12.0, csp_apps_cec173x v3.3.0 and core_apps_cec173x v3.0.0 packages update
 ## 2023/03/01
 
