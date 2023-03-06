@@ -1,3 +1,18 @@
+# Net Package v3.9.1 Update
+## 2023/03/10
+
+This Harmony Net release added support for the LAN865x 10BASE-T1S and client certificates API.
+
+### New Features
+* Support for the LAN865x 10BASE-T1S
+* Added support for the VSC8540 Ethernet PHY
+* Added Support for "More Client Certificates" in the NetPres MCC component
+* Fixed incorrect cache management in the V7x GMAC driver
+
+[Release of Net v3.9.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.9.1)
+
+[Release of Net v3.9.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.9.1)
+
 # Wireless Application for WINC1500 v3.7.0 Update
 ## 2023/03/10
 This release includes support for the SAMA5D27 device support.
