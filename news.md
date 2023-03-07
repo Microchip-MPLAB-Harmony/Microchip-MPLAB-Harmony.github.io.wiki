@@ -1,3 +1,27 @@
+# Wireless Application for WINC1500 v3.7.0 Update
+## 2023/03/10
+This release includes support for the SAMA5D27 device support.
+
+### New Features
+
+- WINC1500: Enhance socket mode application for SAMA5D27 device.
+
+[Release of Wireless Application WINC1500 v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/releases/tag/v3.7.0)
+
+[Release of Wireless Application WINC1500 v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/releases/v3.7.0)
+
+# Wireless Application for WINC3400 v3.6.0 Update
+## 2023/03/10
+This release includes support for the SAMA5D27 device support.
+
+### New Features
+
+- WINC3400: Enhance socket mode application for SAMA5D27 device.
+
+[Release of Wireless Application WINC3400 v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/releases/tag/v3.6.0)
+
+[Release of Wireless Application WINC3400 v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/releases/v3.6.0)
+
 # Wireless_wifi Release v3.8.0 Update
 ## 2023/03/10
 
