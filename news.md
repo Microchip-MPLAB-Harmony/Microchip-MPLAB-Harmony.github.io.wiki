@@ -1,3 +1,33 @@
+# 10BASE-T1S package v1.2.0 and v1.2.1 Update
+## 2023/03/10
+
+This Harmony net_10base_t1s release adds support for the LAN865x 10BASE-T1S
+Ethernet MAC-PHY product family and adds corresponding bare-metal as well as
+FreeRTOS example applications.
+
+The LAN8650 combines a Media Access Controller (MAC) and an Ethernet PHY to enable low-cost microcontrollers, including those without an on-board MAC, to access to 10BASE-T1S networks. The common standard Serial Peripheral Interface (SPI) of the LAN8650 allows interfacing with nearly any microcontroller, so that the transfer of Ethernet packets and LAN8650 control/status commands are performed over a single, serial interface. SPI also requires only 4 pins, enabling a simpler hardware interface with fewer pins than MII or RMII.
+
+Ethernet packets are segmented and transferred over the serial interface according to the OPEN Alliance 10BASE‑T1x MAC‑PHY Serial Interface specification. The serial interface protocol can simultaneously transfer both transmit and receive packets between the station controller and the LAN8650. Packets are typically stored within the LAN8650 before being forwarded to either the station microcontroller or to the network. Alternatively, packets may be transferred in a cut-through mode for applications needing reduced latency.
+
+Please refer to the Microchip LAN865x product websites for more information:
+- [LAN8650](https://www.microchip.com/en-us/product/lan8650)
+- [LAN8651](https://www.microchip.com/en-us/product/lan8651)
+
+### New Features
+* Support for the LAN865x 10BASE-T1S Ethernet MAC-PHY product family
+* Bare-metal and FreeRTOS example applications supporting LAN865x
+
+### Bug Fixes
+* Fix code generation fails with net v3.9.0
+
+[Release of net_10base_t1s v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.2.0)
+
+[Release of net_10base_t1s v1.2.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.2.1)
+
+[Release of net_10base_t1s v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.2.0)
+
+[Release of net_10base_t1s v1.2.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/v1.2.1)
+
 # Net Applications for SAMA7G5 package v3.0.0 and SAM9X75 package v3.0.0 are now available
 ## 2023/03/10
 
