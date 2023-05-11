@@ -1,3 +1,15 @@
+# Net Package v3.9.2 Update
+## 2023/05/15
+
+This Harmony Net release updates the Net package documentation
+
+### New Features
+* Documentation update and addition of the 'Create your first TCP/IP Application'
+
+[Release of Net v3.9.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.9.2)
+
+[Release of Net v3.9.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.9.2)
+
 # 10BASE-T1S package v1.2.0 and v1.2.1 Update
 ## 2023/03/10
 
