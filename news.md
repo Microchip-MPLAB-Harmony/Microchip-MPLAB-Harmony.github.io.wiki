@@ -10,6 +10,22 @@ This Harmony Net release updates the Net package documentation
 
 [Release of Net v3.9.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/releases/v3.9.2)
 
+# SPI UHF Transceiver Release v1.0.0
+## 2023/05/11
+
+This release contains SPI command sets for UHF transceivers implemented on Microchip`s 32-bit SAM C21 microcontrollers.
+
+Supported derivatives:
+- ATA5831, ATA5832, ATA5833
+- ATA5781, ATA5782, ATA5783, ATA5785
+- ATA8210, ATA8215
+- ATA8510, ATA8515
+- ATA8710
+
+[Release of SPI UHF Transceiver v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/spi_uhf_transceiver/releases/tag/v1.0.0)
+
+[Release of SPI UHF Transceiver v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/ spi_uhf_transceiver /releases/v1.0.0)
+
 # 10BASE-T1S package v1.2.0 and v1.2.1 Update
 ## 2023/03/10
 
