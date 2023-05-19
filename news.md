@@ -1,3 +1,14 @@
+# 10BASE-T1S package v1.2.2 Update
+## 2023/05/22
+
+The 10BASE-T1S package is updated with following changes:
+* Fix file generation fails with LAN867x.
+* Update LAN867x example projects with latest MPLAB® Harmony package.
+
+[Release of net_10base_t1s v1.2.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.2.2)
+
+[Release of net_10base_t1s v1.2.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/tree/v1.2.2)
+
 # Net Package v3.9.2 Update
 ## 2023/05/15
 
