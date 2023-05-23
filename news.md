@@ -1,3 +1,19 @@
+# Graphics Application Examples for PIC32 CM LE LS Family Release v3.0.0
+## 2023/05/24
+
+Graphics Application Examples for PIC32 CM LE LS Family has been added with the following changes:
+
+### New Features
+
+New features added in this release are as follows:
+
+- Added Legato Quickstart for the PIC32CM LE00 Curiosity Pro Evaluation Kit with the OLED Curiosity Extension Board
+- Added Legato OLED Showcase for the PIC32CM LE00 Curiosity Pro Evaluation Kit with the OLED Curiosity Extension Board
+
+[Release of Graphics Application Examples for PIC32 CM LE LS Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cm_le_ls/releases/tag/v3.0.0)
+
+[Release of Graphics Application Examples for PIC32 CM LE LS Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cm_le_ls/tree/v3.0.0)
+
 # 10BASE-T1S package v1.2.2 Update
 ## 2023/05/22
 
