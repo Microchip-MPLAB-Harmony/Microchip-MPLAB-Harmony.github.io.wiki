@@ -1,3 +1,39 @@
+# dev_packs v3.17.0, CSP v3.17.0, BSP v3.16.0 and Core package v3.13.0 update now available
+## 2023/06/12
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+  - PIC32CK-GC/SG
+  - PIC32CM LE/LS 128 KB parts
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.17.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.13.0/apps/readme.md)
+
+- **New Features and Enhancements**
+  - MISRA-C 2012 required rules compliance for all MCUs and MPUs Peripheral libraries, Drivers and System Services
+  - Link-time optimization (LTO) support in CSP
+  - Azure FileX support
+  - Updated FatFS to R0.15
+  - Updated CMSIS-FreeRTOS to v10.5.1
+  - FreeRTOS support for Cortex-M33 devices
+  - DMA CRC support in PIC32CZ-CA
+  - Added support for ADC temperature sensor channel in SAM E7X/V7X devices
+  - Bug fixes and enhancements
+
+[Release of CSP v3.17.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.17.0)
+
+[Release of CSP v3.17.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.17.0)
+
+[Release of BSP v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.16.0)
+
+[Release of BSP v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.16.0)
+
+[Release of Core v3.13.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.13.0)
+
+[Release of Core v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.13.0)
+
 # Graphics Application Examples for PIC32 CM LE LS Family Release v3.0.0 and v3.0.1 Update
 ## 2023/05/31
 
