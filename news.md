@@ -1,5 +1,5 @@
-# Graphics Application Examples for PIC32 CM LE LS Family Release v3.0.0
-## 2023/05/24
+# Graphics Application Examples for PIC32 CM LE LS Family Release v3.0.0 and v3.0.1 Update
+## 2023/05/31
 
 Graphics Application Examples for PIC32 CM LE LS Family has been added with the following changes:
 
