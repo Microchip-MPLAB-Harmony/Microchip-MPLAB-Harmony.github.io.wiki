@@ -1,3 +1,18 @@
+# 10BASE-T1S package v1.3.0 Update
+## 2023/07/13
+
+The 10BASE-T1S package is updated with following changes:
+### New Features
+  - Added support for LAN867x Rev. C1
+  
+### Bug Fixes
+  - Added mask to indirect read registers for LAN865x Rev. B0
+
+[Release of net_10base_t1s v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.3.0)
+
+[Release of net_10base_t1s v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/tree/v1.3.0)
+
+
 # dev_packs v3.17.0, CSP v3.17.0, BSP v3.16.0 and Core package v3.13.0 update now available
 ## 2023/06/12
 
