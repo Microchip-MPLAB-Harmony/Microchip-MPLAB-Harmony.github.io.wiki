@@ -1,3 +1,29 @@
+# Net v3.10.0, net_apps_pic32cx_sg41 v3.0.0 Packages Update
+## 2023/07/17
+
+These releases bring support for new parts and improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+  - PIC32CX_SG41
+
+- **Applications** - The Net application examples are in the product family specific repository:
+ [PIC32CX_SG41 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41#readme)
+
+
+### New Features
+* PHY driver support for LAN9354, LAN8770
+* MCC net plugin support for the PIC32CX_SG41 configuration
+* GMAC driver support for PIC32CX_SG41 
+* Various TCP, Manager, MIIM, PHY and DHCP fixes 
+
+[Release of Net v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.10.0)
+
+[Release of Net v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.10.0)
+
+[Release of Net Applications for PIC32CX_SG41 v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/releases/tag/v3.0.0)
+
+[Release of Net Applications for PIC32CX_SG41 v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/tree/v3.0.0/)
+
 # 10BASE-T1S package v1.3.0 Update
 ## 2023/07/13
 
