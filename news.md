@@ -4,14 +4,13 @@
 The 10BASE-T1S package is updated with following changes:
 ### New Features
   - Added support for LAN867x Rev. C1
-  
+
 ### Bug Fixes
   - Added mask to indirect read registers for LAN865x Rev. B0
 
 [Release of net_10base_t1s v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.3.0)
 
 [Release of net_10base_t1s v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/tree/v1.3.0)
-
 
 # dev_packs v3.17.0, CSP v3.17.0, BSP v3.16.0 and Core package v3.13.0 update now available
 ## 2023/06/12
@@ -39,15 +38,15 @@ These releases bring support for new parts and many improvements, in addition to
 
 [Release of CSP v3.17.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.17.0)
 
-[Release of CSP v3.17.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/releases/v3.17.0)
+[Release of CSP v3.17.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.17.0)
 
 [Release of BSP v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.16.0)
 
-[Release of BSP v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/releases/v3.16.0)
+[Release of BSP v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.16.0)
 
 [Release of Core v3.13.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/releases/tag/v3.13.0)
 
-[Release of Core v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/releases/v3.13.0)
+[Release of Core v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/tree/v3.13.0)
 
 # Graphics Application Examples for PIC32 CM LE LS Family Release v3.0.0 and v3.0.1 Update
 ## 2023/05/31
