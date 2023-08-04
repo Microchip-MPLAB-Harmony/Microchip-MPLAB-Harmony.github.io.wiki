@@ -1,3 +1,26 @@
+# Touch package v3.14.0 update
+## 2023/08/09
+
+Harmony 3 Touch package has been updated with the following changes:
+* MISRA-C 2012 Mandatory and Required rules Compliance achieved for Harmony generated Touch files.
+* Touch Configurator is upgraded to the latest framework.
+* Touch Tuning (bidirectional) support is extended for Surface and Gesture features from Touch plugin version 2.2.0.
+
+[Release of Touch v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.14.0)
+
+[Release of Touch v3.14.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.14.0)
+
+# Touch Applications package v3.6.0 update
+
+## 2023/08/09
+
+Harmony 3 Touch Apps package has been updated following change:
+* All example projects are rebuilt with MISRA C compliant Touch repository v3.14.0.
+
+[Release of Touch v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/releases/tag/v3.6.0)
+
+[Release of Touch v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/releases/tag/v3.6.0)
+
 # Vision Package v3.0.0 Release
 ## 2023/08/09
 
@@ -72,7 +95,6 @@ Issues Fixed
 
 [Graphics Application Examples for PICK32CK GC/SG Family v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32ck_sg_gc/releases/v3.0.0)
 
-
 # Net v3.10.0, net_apps_pic32cx_sg41 v3.0.0 Packages Update
 ## 2023/07/17
 
@@ -84,12 +106,11 @@ These releases bring support for new parts and improvements, in addition to bug 
 - **Applications** - The Net application examples are in the product family specific repository:
  [PIC32CX_SG41 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41#readme)
 
-
 ### New Features
 * PHY driver support for LAN9354, LAN8770
 * MCC net plugin support for the PIC32CX_SG41 configuration
-* GMAC driver support for PIC32CX_SG41 
-* Various TCP, Manager, MIIM, PHY and DHCP fixes 
+* GMAC driver support for PIC32CX_SG41
+* Various TCP, Manager, MIIM, PHY and DHCP fixes
 
 [Release of Net v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.10.0)
 
