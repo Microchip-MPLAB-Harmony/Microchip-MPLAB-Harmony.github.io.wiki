@@ -1,3 +1,59 @@
+# Graphics Package v3.13.0 and Graphics Examples update
+## 2023/08/09
+
+- **Graphics Package**
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+New Features
+
+* Added SAM9x7 MIPI-DSI display interface driver support
+* Added SAM9x7 LVDSC display interface driver support
+* Added SAM9x7 GFX2D graphics processor support
+* Added SAM9x7 Evaluator Board + Raspberry Pi 7" 800x480 Touch Display support
+* Added SAM9x7 Evaluator Board + AC69T88A LVDS 800x480 Touch Display support
+* Added SAM9x7 Evaluator Board + Waveshare 7.9" 400x1280 Touch Display support
+* Added SAM9x7 Evaluator Board + Waveshare 2.8" 480x640 Touch Display support
+* Added PIC32CK SG GC Family LCC driver and template support
+
+Issues Fixed
+
+* MH3-81984	UsageFault_Handler occurs while calculating the baudValue due to divide by zero error
+* MH3-53726	MZ DA Curiosity apps documentation talks about 24-bit pass through, but does not talk about jumper position
+* MH3-69618	LCDDISP/DISP signal from PIC32MZ development boards must be driven high
+* MH3-73607	Add LCC support for PIC32CK SG Unicorn Curiosity Board
+* MH3-73608	Add Graphics Template support for PIC32CK SG Unicorn Curiosity Board
+* MH3-74247	SLCDC driver has MISRA violations
+* MH3-74730	Add LVDS support for SAM 9x7 Early Adopter board
+* MH3-74765	Need to revert to SW blits if source buffer address is not 16-byte aligned for PIC32MZ DA GPU
+* MH3-74767	Fix build warnings/errors while building legato on emcc/clang
+* MH3-75441	GFX: Align all asset data
+* MH3-75665	Glyph table access is causing unaligned memory access
+* MH3-75738	Percentage math fixes for slider widget
+* MH3-80697	Legato library - Memory leakage when using LegatoBarGraph widget
+* MH3-81738	gfx canvas effects crash if no callback is defined
+* MH3-81739	SPI 4 Wire Driver dereferencing a -1 Pointer
+
+
+* Microchip Graphics Composer v1.4.1b
+  * Legato Plugin Linux/Windows/Mac Build v2.3.12b
+
+[Release of Graphics v3.13.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.13.0)
+
+[Release of Graphics v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/releases/v3.13.0)
+
+
+- **Graphics Examples Repositories Added**
+
+[Graphics Application Examples for SAM 9x7 Family v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x7/releases/tag/v3.0.0)
+
+[Graphics Application Examples for SAM 9x7 Family v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x7/releases/v3.0.0)
+
+[Graphics Application Examples for PIC32CK GC/SG Family v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32ck_sg_gc/releases/tag/v3.0.0)
+
+[Graphics Application Examples for PICK32CK GC/SG Family v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32ck_sg_gc/releases/v3.0.0)
+
+
 # Net v3.10.0, net_apps_pic32cx_sg41 v3.0.0 Packages Update
 ## 2023/07/17
 
