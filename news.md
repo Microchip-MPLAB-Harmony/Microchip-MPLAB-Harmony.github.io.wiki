@@ -1,3 +1,22 @@
+# Vision Package v3.0.0 Release
+## 2023/08/09
+
+- **Vision Package**
+
+Introducting MPLAB Harmony Vision Package.
+
+New Features
+
+* Adds Harmony 3 component to support MIPI-C-PHY peripheral
+* Adds Harmony 3 component to support Image Sensor peripheral
+* Adds Harmony 3 component to support Sony IMX219 Camera Module
+* Adds libCamera Demo for SAM9X75-DDR3-EB Early Access Evaluation Board using the MIPI CSI interface to capture video frames from the Sony IMX219 Camera Module and display it on to the AC69T88A LVDS display
+
+[Release of Vision v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/vision/releases/tag/v3.0.0)
+
+[Release of Vision v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/vision/tree/v3.0.0)
+
+
 # Graphics Package v3.13.0 and Graphics Examples update
 ## 2023/08/09
 
