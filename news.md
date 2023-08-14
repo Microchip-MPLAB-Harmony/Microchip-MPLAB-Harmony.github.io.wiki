@@ -8,7 +8,7 @@ Harmony 3 Touch package has been updated with the following changes:
 
 [Release of Touch v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.14.0)
 
-[Release of Touch v3.14.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.14.0)
+[Release of Touch v3.14.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/tree/v3.14.0)
 
 # Touch Applications package v3.6.0 update
 
@@ -19,7 +19,7 @@ Harmony 3 Touch Apps package has been updated following change:
 
 [Release of Touch v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/releases/tag/v3.6.0)
 
-[Release of Touch v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/releases/tag/v3.6.0)
+[Release of Touch v3.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.6.0)
 
 # Vision Package v3.0.0 Release
 ## 2023/08/09
