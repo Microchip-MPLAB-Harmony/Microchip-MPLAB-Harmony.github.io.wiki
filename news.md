@@ -1,3 +1,24 @@
+# Net v3.10.1, net_apps_pic32cx_sg41 v3.0.1 Packages Update
+## 2023/08/23
+
+These releases provide various bug fixes and some additions for G3-PLC support.
+
+- **Applications** - The Net application examples are in the product family specific repository:
+ [PIC32CX_SG41 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41#readme)
+
+### Bug Fixes and Updates
+* GMAC driver - iperf throughput improvement
+* UDP - Fixed the UDP socket matching to use the correct type of the destination address
+* IPv6 - Added G3 ADP MAC interface and G3-PLC support
+
+[Release of Net v3.10.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.10.1)
+
+[Release of Net v3.10.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.10.1)
+
+[Release of Net Applications for PIC32CX_SG41 v3.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/releases/tag/v3.0.1)
+
+[Release of Net Applications for PIC32CX_SG41 v3.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/tree/v3.0.1/)
+
 # Wireless_wifi Release v3.9.0 Update
 ## 2023/08/23
 
