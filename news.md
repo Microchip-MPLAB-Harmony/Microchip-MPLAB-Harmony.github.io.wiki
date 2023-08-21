@@ -1,3 +1,33 @@
+# Wireless_wifi Release v3.9.0 Update
+## 2023/08/23
+
+This release includes additions and improvements to the **PIC32MZW1 and WINC** devices.
+
+### New Features
+
+- PIC32MZW1:
+    - Enterprise - support EAP-TTLSv0/MSCHAPv2 method.
+    - RF Code versioning.
+    - Implement Fast join - initiate authentication automatically after scan(don't wait for beacon/TBTT).
+    - Support for WiFI/BT Co-existence.
+    - STA/AP mode code optimisations for reduced code size.
+
+### Bug fixes
+
+- WINC: Fix for GPIO interrupts using incorrect callback function.
+- WINC: Fix corrupted variable when calling WDRV_WINC_SSLRetrieveCert().
+- WINC: Fix issue with WDRV_WINC_SPIReceive transmitting last received bytes.
+- PIC32MZW1: Process plaintext handshake messages(M3) after installing keys.
+- PIC32MZW1: De-authenticate with reason code REASON_CIPHER_OUT_OF_POLICY if a second RSNE is received from an AP.
+- PIC32MZW1: Fix issue where PSK was computed for Enterprise/WPA3 without checking the support of PSK AKM suite.
+- PIC32MZW1: Cleanup MAC MIB initialisation.
+- PIC32MZW1: Fix an issue where STA enters power save before 4-way handshake.
+- PIC32MZW1: Fix regression where STA ignores M1 received from the AP.
+
+[Release of Wireless_wifi v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_wifi/releases/tag/v3.9.0)
+
+[Release of Wireless_wifi v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_wifi/tree/v3.9.0)
+
 # Touch package v3.14.0 update
 ## 2023/08/09
 
