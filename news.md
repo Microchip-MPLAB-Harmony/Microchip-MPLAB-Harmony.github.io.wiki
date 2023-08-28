@@ -1,5 +1,5 @@
 # SA Engine package v1.0.0 update
-## 2023/08/31
+## 2023/09/01
 
 In order to perform complex edge analytics on ATSAME54 device, MPLAB® Harmony SA Engine package is created. It contains-
 * Harmony component to create framework for modeling and deploying statistical and AI/ML models
@@ -10,7 +10,7 @@ In order to perform complex edge analytics on ATSAME54 device, MPLAB® Harmony S
 [Release of SA Engine v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/stream_analyze/tree/v1.0.0)
 
 # X2C package v1.4.0 update
-## 2023/08/31
+## 2023/09/01
 
 MPLAB® Harmony X2C package is updated with following changes:
 * Modify the template files for MISRA-C Compliance.
@@ -21,7 +21,7 @@ MPLAB® Harmony X2C package is updated with following changes:
 [Release of X2C v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/tree/v1.4.0)
 
 # Motor Control package v3.10.0 update
-## 2023/08/31
+## 2023/09/01
 
 MPLAB® Harmony Motor Control package has been been updated with following changes:
 * Adding SMO, Overmodulation, and MTPA support in QSpin.
@@ -63,6 +63,21 @@ Motor control demo applications repositories:
 [Release of mc_apps_pic32cm_mc v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/releases/tag/v3.3.0)
 
 [Release of mc_apps_pic32cm_mc v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/tree/v3.3.0)
+
+# net_apps_pic32ck_sg_gc v3.0.0 Packages Update
+## 2023/09/01
+
+This releases provide EA support for PIC32CK_SG_GC.
+
+- **Applications** - The Net application examples are in the product family specific repository:
+ [PIC32CK_SG_GC application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc#readme)
+
+### Updates
+* Provided support for the PIC32CK_SG_GC family.
+
+[Release of Net Applications for PIC32CK_SG_GC v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/releases/tag/v3.0.0)
+
+[Release of Net Applications for PIC32CK_SG_GC v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/tree/v3.0.0/)
 
 # Net v3.10.1, net_apps_pic32cx_sg41 v3.0.1 Packages Update
 ## 2023/08/23
