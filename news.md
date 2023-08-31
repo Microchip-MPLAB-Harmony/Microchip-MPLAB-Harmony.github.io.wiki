@@ -1,3 +1,14 @@
+# SA Engine package v1.0.0 update
+## 2023/08/31
+
+In order to perform complex edge analytics on ATSAME54 device, MPLAB® Harmony SA Engine package is created. It contains-
+* Harmony component to create framework for modeling and deploying statistical and AI/ML models
+* Example project for predictive maintenance of PMSM motors based on phase current signature analysis.
+
+[Release of SA Engine v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/stream_analyze/releases/tag/v1.0.0)
+
+[Release of SA Engine v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/stream_analyze/tree/v1.0.0)
+
 # X2C package v1.4.0 update
 ## 2023/08/31
 
