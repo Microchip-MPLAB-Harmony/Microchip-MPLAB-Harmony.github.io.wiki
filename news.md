@@ -1,3 +1,13 @@
+# X2C package v1.4.0 update
+## 2023/08/31
+
+MPLAB® Harmony X2C package is updated with following changes:
+* Modify the template files for MISRA-C Compliance.
+* Update X2C model template files for Harmony QSpin support
+
+[Release of X2C v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.4.0)
+
+[Release of X2C v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/tree/v1.4.0)
 
 # Motor Control package v3.10.0 update
 ## 2023/08/31
