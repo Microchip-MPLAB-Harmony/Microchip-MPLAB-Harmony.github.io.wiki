@@ -1,3 +1,31 @@
+# dev_packs v3.18.0, CSP v3.18.0 and BSP v3.17.0 update now available
+## 2023/09/05
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+  - PIC32CZ CA91
+  - PIC32MZ W1 2MB part
+  - CEC1734 S0 2HW/2ZW parts
+
+- **Applications** - The CSP and Core applications examples are moved to the product family specific repositories:
+ [CSP application examples](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.18.0/apps/readme.md)
+ [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.13.0/apps/readme.md)
+
+- **New Features and Enhancements**
+  - For the CEC173X device 
+    - Added SPI master mode support in QMSPI PLib.
+    - Added SPI peripheral target (SPT) PLib support.
+    - Updated SMBUS PLib to return the PEC byte to the application.
+
+[Release of CSP v3.18.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.18.0)
+
+[Release of CSP v3.18.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.18.0)
+
+[Release of BSP v3.17.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.17.0)
+
+[Release of BSP v3.17.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.17.0)
+
 # SA Engine package v1.0.0 update
 ## 2023/09/01
 
