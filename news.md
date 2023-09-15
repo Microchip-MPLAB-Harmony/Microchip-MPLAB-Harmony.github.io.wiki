@@ -1,3 +1,16 @@
+# PMCI v3.1.0 update is now available
+## 2023/09/15
+
+This release bring the following support:
+
+  - PLDM as a stack
+  - SPI peripheral target support for MCTP stack
+
+[Release of PMCI v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/pmci/releases/tag/v3.1.0)
+
+- **Applications** - The application examples are moved to the product family specific repositories:
+[PMCI application examples](https://github.com/Microchip-MPLAB-Harmony/pmci/tree/v3.1.0/apps/readme.md)
+
 # dev_packs v3.18.0, CSP v3.18.0 and BSP v3.17.0 update now available
 ## 2023/09/05
 
