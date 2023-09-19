@@ -18,14 +18,17 @@
   - SAM9X60 Curiosity Development Board
   - SAM9X60 Evaluation Kit
   - SAM9X75 Early Access Evaluation Board
-  - SAMA7G54 Evaluation Kit  
+  - SAMA7G54 Evaluation Kit
   - SAM E54 Xplained Pro Evaluation Kit
-   
-  
-For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)  
-[Release of Reference Apps v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.6.0)  
-[Release of Reference Apps v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.6.0)  
-[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)  
+
+
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)
+
+[Release of Reference Apps v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.6.0)
+
+[Release of Reference Apps v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.6.0)
+
+[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)
 
 
 # MPLAB Harmony v3 Quick Docs package v1.6.0 update
@@ -54,24 +57,46 @@ Following new doc pages are added
 Following doc pages are updated
 
 - Migrated from MHC to MCC
-	- Create First MPLAB Harmony 3 Project
-	- Create Hello World application on SAM MCUs
-	- MCC Clock Configuration
-	- MCC Pin Configuration
-	- MCC NVIC Configuration
-	- MCC Project Graph
-	- MCC DMA Configuration
-	- MCC Memory protection Unit Configuration
-	- MCC Code Generation
-	- Create Hello World application on PIC MCUs
-	- Creating an IAR or KEIL project using MCC
-	- Creating a New TrustZone Project
+  - Create First MPLAB Harmony 3 Project
+  - Create Hello World application on SAM MCUs
+  - MCC Clock Configuration
+  - MCC Pin Configuration
+  - MCC NVIC Configuration
+  - MCC Project Graph
+  - MCC DMA Configuration
+  - MCC Memory protection Unit Configuration
+  - MCC Code Generation
+  - Create Hello World application on PIC MCUs
+  - Creating an IAR or KEIL project using MCC
+  - Creating a New TrustZone Project
 
-For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)  
-[Release of Quick Docs v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.6.0)  
-[Release of Quick Docs v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.6.0)  
-[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)  
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)
 
+[Release of Quick Docs v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.6.0)
+
+[Release of Quick Docs v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.6.0)
+
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)
+
+# USB v3.11.0 update is now available
+## 2023/09/19
+
+This release bring the following support:
+
+ - Added USB Host Generic Driver Framework and demo application.
+ - Added USB Device demos for the SAM9X60 Curiosity Development Board.
+ - Added USB Device demos for the SAM9X75-EK Evaluation Board.
+ - USB Device Audio v1.0 function driver has been updated to add support for Asynch Isochronous Endpoints.
+
+[Release of USB v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.11.0)
+
+[Release of usb_apps_device v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.5.0)
+
+[Release of usb_apps_host v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.5.0)
+
+[Release of usb_apps_dual_role v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/releases/tag/v3.4.0)
+
+[Release of usb_apps_multi_controller v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/releases/tag/v3.4.0)
 
 # PMCI v3.1.0 update is now available
 ## 2023/09/15
@@ -101,7 +126,7 @@ These releases bring support for new parts and many improvements, in addition to
  [Core application examples](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.13.0/apps/readme.md)
 
 - **New Features and Enhancements**
-  - For the CEC173X device 
+  - For the CEC173X device
     - Added SPI master mode support in QMSPI PLib.
     - Added SPI peripheral target (SPT) PLib support.
     - Updated SMBUS PLib to return the PEC byte to the application.
@@ -692,9 +717,9 @@ Harmony 3 Touch Apps package has been updated following changes:
 
 - **PIC32CXBZ/WBZ45 Wireless Standalone IEEE 802.15.4 PHY Library v1.0.0 Release**
 
-	- This release includes the PIC32CXBZ2/WBZ45x device Standalone IEEE 802.15.4 PHY Library.
-	- PHY layer module provides interface to access the 802.15.4 subsystem of PIC32CX-BZ2/WBZ45x devices through which
-	  user can enables various functionaities of the transceiver.
+  - This release includes the PIC32CXBZ2/WBZ45x device Standalone IEEE 802.15.4 PHY Library.
+  - PHY layer module provides interface to access the 802.15.4 subsystem of PIC32CX-BZ2/WBZ45x devices through which
+    user can enables various functionaities of the transceiver.
 
 [Release of Wireless 15.4 PHY v1.0.0 in GitHub](tbd)
 
