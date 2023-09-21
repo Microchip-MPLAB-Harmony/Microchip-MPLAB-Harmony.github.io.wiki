@@ -1,3 +1,15 @@
+# wireless_15_4_mac v1.0.0 Release
+## 2023/09/27
+
+- **PIC32CXBZ2/WBZ45x Wireless Standalone IEEE 802.15.4 MAC v1.0.0 Release**
+
+  - This release includes the PIC32CXBZ2/WBZ45x device Standalone IEEE 802.15.4 MAC.
+  - The MAC core layer abstracts and implements IEEE 802.15.4 compliant functionalities for Non-Beacon enabled network support.
+
+[Release of Wireless 15.4 MAC v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/releases/tag/v1.0.0)
+
+[Release of Wireless 15.4 MAC v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/tree/v1.0.0)
+
 # wireless_15_4_phy v1.1.0 Release
 ## 2023/09/27
 
@@ -5,12 +17,12 @@
 
 - **New Features and Enhancements**
 
-	- PHY Library Update for handling Tx Power (EIRP)/Ant Gain Setting for WBZ451 and 450 based on the regions
-	- Introduced new API PHY_IsFramePendingFromNextLayer
+  - PHY Library Update for handling Tx Power (EIRP)/Ant Gain Setting for WBZ451 and 450 based on the regions
+  - Introduced new API PHY_IsFramePendingFromNextLayer
 
 - **Bug Fixes**
 
-	- Fix for checking the BMM buffer availability frequently if there is no buffer
+  - Fix for checking the BMM buffer availability frequently if there is no buffer
 
 [Release of Wireless 15.4 PHY v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/releases/tag/v1.1.0)
 
