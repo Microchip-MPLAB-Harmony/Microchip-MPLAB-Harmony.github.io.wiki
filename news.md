@@ -1,3 +1,33 @@
+# MPLAB Harmony v3 Reference Apps package v1.6.0 Update
+## 2023/09/27
+
+- New demo applications on the following development boards are added.
+  - PIC32CM LS60 Curiosity Pro Evaluation Kit
+  - PIC32CM LS60 Smart Lock Reference Board
+  - PIC32CM LS00 Curiosity Pro Evaluation Kit
+  - PIC32CM LE00 Curiosity Pro Evaluation Kit
+  - PIC32CX SG61 Curiosity Ultra Evaluation Board
+  - PIC32CX SG41 Curiosity Ultra Evaluation Board
+  - PIC32CZ CA90 Curiosity Ultra Development Board
+  - PIC32CZ CA80 Curiosity Ultra Development Board
+  - PIC32CM JH01 Curiosity Pro Development Board
+  - SAM E51 Curiosity Nano Evaluation Kit
+  - Curiosity PIC32MZ EF 2.0 Development Board
+  - SAM-IoT WX v2 Development Board
+  - Radial Graphics Development Board
+  - SAM9X60 Curiosity Development Board
+  - SAM9X60 Evaluation Kit
+  - SAM9X75 Early Access Evaluation Board
+  - SAMA7G54 Evaluation Kit  
+  - SAM E54 Xplained Pro Evaluation Kit
+   
+  
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)  
+[Release of Reference Apps v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.6.0)  
+[Release of Reference Apps v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.6.0)  
+[Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)  
+
+
 # MPLAB Harmony v3 Quick Docs package v1.6.0 update
 ## 2023/09/27
 
