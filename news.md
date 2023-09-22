@@ -1,3 +1,48 @@
+# MPLAB Harmony v3 Quick Docs package v1.6.0 update
+## 2023/09/27
+
+Following new doc pages are added
+
+- MPLAB Code Configurator Overview with MPLAB Harmony Content
+- MPLAB Code Configurator Options
+- Getting Started with MPLAB Harmony v3 to Create a Web-Enabled Digital Photo Frame
+- Secure Boot on PIC32CM LS60 Curiosity Pro Evaluation Kit using MPLAB Harmony v3
+- File Transfer Protocol Using MPLAB Harmony v3 TCP/IP Stack for SAM E54 MCU
+- Develop a harmony based application for SAM9X60 MPU using MPLAB® X IDE
+- Configure first stage bootloader for SAM9X60 MPU
+- Configure/built and debug second stage bootloader(at91bootstrap) for SAM9X60 MPU
+- Flash the at91bootstrap and harmony application binaries using SAM-BA tool
+- Configure at91bootstrap to enable QSPI-XIP on MPUs
+- Develop a harmony based application executed from QSPI for SAM9X60 MPU using MPLAB® X IDE
+- Configure first stage bootloader for SAMA7G5 MPU
+- Configure/built and debug second stage bootloader(at91bootstrap) for SAMA7G5 MPU
+- SAM-BA installation and initialization for SAMA7G5 MPU
+- Flash the at91bootstrap and harmony application binaries of SAMA7G5 MPU using SAM-BA tool
+- Migrating SAM9X60-EK Harmony Application to SAM9X60 Curiosity Development Board	Migration
+- Getting Started with Harmony v3 Peripheral Libraries on SAM9X60 MPUs
+
+Following doc pages are updated
+
+- Migrated from MHC to MCC
+	- Create First MPLAB Harmony 3 Project
+	- Create Hello World application on SAM MCUs
+	- MCC Clock Configuration
+	- MCC Pin Configuration
+	- MCC NVIC Configuration
+	- MCC Project Graph
+	- MCC DMA Configuration
+	- MCC Memory protection Unit Configuration
+	- MCC Code Generation
+	- Create Hello World application on PIC MCUs
+	- Creating an IAR or KEIL project using MCC
+	- Creating a New TrustZone Project
+
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)  
+[Release of Quick Docs v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.6.0)  
+[Release of Quick Docs v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.6.0)  
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)  
+
+
 # PMCI v3.1.0 update is now available
 ## 2023/09/15
 
