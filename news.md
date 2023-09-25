@@ -1,3 +1,42 @@
+# PIC32CXBZ/WBZ45 Wireless ZigBee stack v5.1.0, BLE v1.1.0, Application v2.0.0 Release
+## 2023/09/28
+
+### New Application Features
+- **WBZ451 BLE Central Transparent UART based code PHY for Long range BLE Application**
+- **WBZ451 BLE Peripheral HID Profile support BLE Keyboard Application**
+- **WBZ451 BLE Peripheral ANCS(Apple Notification Center Service client) profile for Notification Provider (NP) such as iPhone application**
+- **WBZ451 BLE Peripheral Pathloss threshold RSSI based Application**
+- **WBZ451 BLE Peripheral Transparent UART based code PHY for Long range BLE Application**
+- **WBZ451 BLE Peripheral Multiple Advertising Sets (Two Set Advertising) Application**
+- **WBZ451 Zigbee Custom Device type Application**
+- **WBZ451 Zigbee Custom Cluster Server Application**
+- **WBZ451 Zigbee Custom Cluster Client Application**
+- **WBZ451 Zigbee Custom Occupancy Light Clinet Application**
+- **WBZ451 Zigbee Multisensor DeepSleep Application**
+- **WBZ451 IEEE 802.15.4 MAC Harmony compoenent based application**
+
+This release includes the PIC32CXBZ2 / WBZ45x device Zigbee and BLE SW stacks and PIC32CXBZ System Services libraries with Wireless ZigBee and BLE Combo Applications. Also as part of the release few system service components were provided for developing advanced applications.
+
+[Wireless Zigbee v5.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v5.1.0)
+
+[Wireless Zigbee v5.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v5.1.0)
+
+[Wireless BLE v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.1.0)
+
+[Wireless BLE v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.1.0)
+
+[Wireless PIC32CXBZ Device Support v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.2.0)
+
+[Wireless PIC32CXBZ Device Support v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.2.0)
+
+[Wireless BLE Apps v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v2.0.0)
+
+[Wireless BLE Apps v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v2.0.0)
+
+[Wireless PIC32CXBZ System Service v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.3.0)
+
+[Wireless PIC32CXBZ System Service v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.3.0)
+
 # wireless_15_4_mac v1.0.0 Release
 ## 2023/09/27
 
