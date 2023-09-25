@@ -1,3 +1,21 @@
+# wireless_15_4_phy v1.1.0 Release
+## 2023/09/27
+
+- **PIC32CXBZ2/WBZ45x Wireless Standalone IEEE 802.15.4 PHY Library v1.1.0 Release**
+
+- **New Features and Enhancements**
+
+	- PHY Library Update for handling Tx Power (EIRP)/Ant Gain Setting for WBZ451 and 450 based on the regions
+	- Introduced new API PHY_IsFramePendingFromNextLayer
+
+- **Bug Fixes**
+
+	- Fix for checking the BMM buffer availability frequently if there is no buffer
+
+[Release of Wireless 15.4 PHY v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/releases/tag/v1.1.0)
+
+[Release of Wireless 15.4 PHY v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.1.0)
+
 # Wireless RNBD v2.0.0 update
 ## 2023/09/27
 
