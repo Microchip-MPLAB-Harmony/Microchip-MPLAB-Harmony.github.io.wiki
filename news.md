@@ -1,3 +1,21 @@
+# Wireless RNBD v2.0.0 update
+## 2023/09/27
+
+### New Features
+ - Added the wireless capability for RNBD to support HOST OTA DFU
+ - Added the event handlers support for OTA_REQ
+ - Added the Payload buffer size selection under the RNBD Dependency
+
+### Bug Fixes
+ - Added the new api to send command and receive response from rnbd
+ - Updated other existing api's with newly added send command receive response api
+ - RNBD Interface file folder is moved under default peripheral section
+ - Fixed the MISRA-C errors
+
+[Release of Wireless RNBD v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_rnbd/releases/tag/v2.0.0)
+
+[Release of Wireless RNBD v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_rnbd/tree/v2.0.0)
+
 # MPLAB Harmony v3 Reference Apps package v1.6.0 Update
 ## 2023/09/27
 
