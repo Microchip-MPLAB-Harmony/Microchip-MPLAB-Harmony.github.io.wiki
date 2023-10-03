@@ -1,5 +1,21 @@
-# wireless_thread v1.0.0 Release
-## 2023/10/05
+# PIC32CXBZ/WBZ45 Wireless Applications v3.0.0 Release
+## 2023/10/06
+
+### New Application Features
+- **WBZ451 Thread CLI Application for full Thread device.**
+- **WBZ451 Thread CLI Application for minimal Thread device.**
+- **WBZ451 Thread UDP demo Application for full Thread device.**
+- **WBZ451 Thread UDP demo application for minimal Thread device.**
+- **WBZ451 Thread Radio Co-Processor Application(UART to communicate with the host).**
+
+This release includes the PIC32CXBZ2 / WBZ45x device Thread stack with Wireless Thread Example Applications.
+
+[Wireless Thread Apps v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v3.0.0)
+
+[Wireless Thread Apps v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v3.0.0)
+
+# PIC32CXBZ/WBZ45 wireless_thread v1.0.0 Release
+## 2023/10/06
 
 - **PIC32CXBZ2/WBZ45x Wireless Thread v1.0.0 Release**
 
@@ -11,23 +27,13 @@
    - FTD : Leader, Router, FED.
    - MTD : MED, SED.
    - RCP : UART Support
-  - Thread v1.3.0 Pre-Certification 
+  - Thread v1.3.0 Pre-Certification
   – Thread SDK MCC component - FTD, MTD, RCP and CLI Application as MCC component.
   - TCP and Bootloader Supported.
 
 [Release of Wireless Thread v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_thread/releases/tag/v1.0.0)
 
 [Release of Wireless Thread v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.0.0)
-
-# Openthread
-## 2023/10/05
-- **Openthread v1.3.0 in Microchip MPLAB Harmony**
- 
-- This release includes open-source forked repo of Open thread tagged as wireless_thread_harmony_release_v1.0.0
-
-[Release of Open thread in GitHub](https://github.com/Microchip-MPLAB-Harmony/openthread/releases/tag/mchp_harmony_wireless_thread_v1.0.0)
-
-[Release of Open thread  in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/openthread/tree/mchp_harmony_wireless_thread_v1.0.0)
 
 # PIC32CXBZ/WBZ45 Wireless ZigBee stack v5.1.0, BLE v1.1.0, Application v2.0.0 Release
 ## 2023/09/28
