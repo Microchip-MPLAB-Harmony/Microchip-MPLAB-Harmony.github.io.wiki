@@ -1,3 +1,14 @@
+# PIC32CM JH Class B package v1.0.0 is released
+## 2023/10/16
+
+The Harmony 3 'PIC32CM JH Class B' package is released.
+
+This is the initial release to support PIC32CM JH devices.
+
+[Release of PIC32CM JH Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32cm_jh/releases/tag/v1.0.0)
+
+[Release of PIC32CM JH Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32cm_jh/releases/v1.0.0)
+
 # PIC32CXBZ/WBZ45 Wireless Applications v3.0.0 Release
 ## 2023/10/06
 
