@@ -1,18 +1,67 @@
-# PIC32CM JH Class B package v1.0.0 is released
-## 2023/10/16
+# Wireless Application for PIC32MZW1/WFI32 v3.8.0 Update
+## 2023/10/18
 
-The Harmony 3 'PIC32CM JH Class B' package is released.
+Wireless Application for PIC32MZW1/WFI32 v3.8.0 Update
 
-This is the initial release to support PIC32CM JH devices.
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.8.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_pic32mzw1_wfi32e01/release_notes.html)
 
-[Release of PIC32CM JH Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32cm_jh/releases/tag/v1.0.0)
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/blob/v3.8.0/release_notes.md)
 
-[Release of PIC32CM JH Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32cm_jh/releases/v1.0.0)
+# Wireless System for PIC32MZW1/WFI32 v3.8.0 Update
+## 2023/10/18
+
+Wireless System for PIC32MZW1/WFI32 v3.8.0 Update
+
+**New Features**
+
+- [OTA] Support of File downloader.
+
+- [OTA] Support of Interface selection for OTA.
+
+- [OTA] Support for OTA to work without file system.
+
+- [Websocket] Support of secure websocket Client.
+
+- [Wi-Fi] Support of EAP-TTLSv0/MSCHAPv2.
+
+- [Wi-Fi]/[NET] Support of IPv6.
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.8.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_pic32mzw1_wfi32e01/release_notes.html)
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/blob/v3.8.0/release_notes.md)
+
+# Wireless Application for WINC1500 v3.8.0 Update
+## 2023/10/18
+This release includes support for both SAMA5D27 and PIC32MZ_EF devices.
+
+**New Features**
+
+- WINC1500: Enhance bypass mode application for both SAMA5D27 and PIC32MZ_EF devices.
+
+- WINC1500: Enhance Socket mode application for PIC32MZ_EF devices.
+
+[Release of Wireless Application WINC1500 v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/tree/v3.8.0)
+
+[Release of Wireless Application WINC1500 v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc1500/tree/v3.8.0)
+
+# Wireless Application for WINC3400 v3.7.0 Update
+## 2023/10/18
+This release includes support for both SAMA5D27 and PIC32MZ_EF devices.
+
+**New Features**
+
+- WINC3400: Enhance bypass mode application for both SAMA5D27 and PIC32MZ_EF devices.
+
+- WINC3400: Enhance Socket mode application for PIC32MZ_EF devices.
+
+[Release of Wireless Application WINC3400 v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.0)
+
+[Release of Wireless Application WINC3400 v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.0)
 
 # PIC32CXBZ/WBZ45 Wireless Applications v3.0.0 Release
 ## 2023/10/06
 
-### New Application Features
+**New Application Features**
 - **WBZ451 Thread CLI Application for full Thread device.**
 - **WBZ451 Thread CLI Application for minimal Thread device.**
 - **WBZ451 Thread UDP demo Application for full Thread device.**
@@ -28,28 +77,28 @@ This release includes the PIC32CXBZ2 / WBZ45x device Thread stack with Wireless 
 # PIC32CXBZ/WBZ45 wireless_thread v1.0.0 Release
 ## 2023/10/06
 
-- **PIC32CXBZ2/WBZ45x Wireless Thread v1.0.0 Release**
+**PIC32CXBZ2/WBZ45x Wireless Thread v1.0.0 Release**
 
 - This release includes the PIC32CXBZ2/WBZ45x device Thread Stack component and CLI Component
 - The following features are supported as part of the current revision.
 
   - Thread Spec Version : v.1.3.0
   - Supported Device Roles:
-   - FTD : Leader, Router, FED.
-   - MTD : MED, SED.
-   - RCP : UART Support
+    - FTD : Leader, Router, FED.
+    - MTD : MED, SED.
+    - RCP : UART Support
   - Thread v1.3.0 Pre-Certification
   – Thread SDK MCC component - FTD, MTD, RCP and CLI Application as MCC component.
   - TCP and Bootloader Supported.
 
-[Release of Wireless Thread v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_thread/releases/tag/v1.0.0)
+[Release of Wireless Thread v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.0.0)
 
 [Release of Wireless Thread v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.0.0)
 
 # PIC32CXBZ/WBZ45 Wireless ZigBee stack v5.1.0, BLE v1.1.0, Application v2.0.0 Release
 ## 2023/09/28
 
-### New Application Features
+**New Application Features**
 - **WBZ451 BLE Central Transparent UART based code PHY for Long range BLE Application**
 - **WBZ451 BLE Peripheral HID Profile support BLE Keyboard Application**
 - **WBZ451 BLE Peripheral ANCS(Apple Notification Center Service client) profile for Notification Provider (NP) such as iPhone application**
@@ -93,7 +142,7 @@ This release includes the PIC32CXBZ2 / WBZ45x device Zigbee and BLE SW stacks an
   - This release includes the PIC32CXBZ2/WBZ45x device Standalone IEEE 802.15.4 MAC.
   - The MAC core layer abstracts and implements IEEE 802.15.4 compliant functionalities for Non-Beacon enabled network support.
 
-[Release of Wireless 15.4 MAC v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/releases/tag/v1.0.0)
+[Release of Wireless 15.4 MAC v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/tree/v1.0.0)
 
 [Release of Wireless 15.4 MAC v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/tree/v1.0.0)
 
@@ -111,7 +160,7 @@ This release includes the PIC32CXBZ2 / WBZ45x device Zigbee and BLE SW stacks an
 
   - Fix for checking the BMM buffer availability frequently if there is no buffer
 
-[Release of Wireless 15.4 PHY v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/releases/tag/v1.1.0)
+[Release of Wireless 15.4 PHY v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.1.0)
 
 [Release of Wireless 15.4 PHY v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.1.0)
 
@@ -129,7 +178,7 @@ This release includes the PIC32CXBZ2 / WBZ45x device Zigbee and BLE SW stacks an
  - RNBD Interface file folder is moved under default peripheral section
  - Fixed the MISRA-C errors
 
-[Release of Wireless RNBD v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_rnbd/releases/tag/v2.0.0)
+[Release of Wireless RNBD v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_rnbd/tree/v2.0.0)
 
 [Release of Wireless RNBD v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_rnbd/tree/v2.0.0)
 
@@ -159,9 +208,9 @@ This release includes the PIC32CXBZ2 / WBZ45x device Zigbee and BLE SW stacks an
 
 For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps/blob/master/release_notes.md)
 
-[Release of Reference Apps v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/releases/tag/v1.6.0)
+[Release of Reference Apps v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps/tree/v1.6.0)
 
-[Release of Reference Apps v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/releases/v1.6.0)
+[Release of Reference Apps v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps/tree/v1.6.0)
 
 [Doc Pages](https://microchip-mplab-harmony.github.io/reference_apps/)
 
@@ -207,9 +256,9 @@ Following doc pages are updated
 
 For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)
 
-[Release of Quick Docs v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/releases/tag/v1.6.0)
+[Release of Quick Docs v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/tree/v1.6.0)
 
-[Release of Quick Docs v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/releases/v1.6.0)
+[Release of Quick Docs v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/tree/v1.6.0)
 
 [Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)
 
@@ -223,15 +272,15 @@ This release bring the following support:
  - Added USB Device demos for the SAM9X75-EK Evaluation Board.
  - USB Device Audio v1.0 function driver has been updated to add support for Asynch Isochronous Endpoints.
 
-[Release of USB v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/releases/tag/v3.11.0)
+[Release of USB v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.11.0)
 
-[Release of usb_apps_device v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/releases/tag/v3.5.0)
+[Release of usb_apps_device v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.5.0)
 
-[Release of usb_apps_host v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/releases/tag/v3.5.0)
+[Release of usb_apps_host v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.5.0)
 
-[Release of usb_apps_dual_role v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/releases/tag/v3.4.0)
+[Release of usb_apps_dual_role v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/tree/v3.4.0)
 
-[Release of usb_apps_multi_controller v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/releases/tag/v3.4.0)
+[Release of usb_apps_multi_controller v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/tree/v3.4.0)
 
 # PMCI v3.1.0 update is now available
 ## 2023/09/15
@@ -241,7 +290,7 @@ This release bring the following support:
   - PLDM as a stack
   - SPI peripheral target support for MCTP stack
 
-[Release of PMCI v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/pmci/releases/tag/v3.1.0)
+[Release of PMCI v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/pmci/tree/v3.1.0)
 
 - **Applications** - The application examples are moved to the product family specific repositories:
 [PMCI application examples](https://github.com/Microchip-MPLAB-Harmony/pmci/tree/v3.1.0/apps/readme.md)
@@ -266,11 +315,11 @@ These releases bring support for new parts and many improvements, in addition to
     - Added SPI peripheral target (SPT) PLib support.
     - Updated SMBUS PLib to return the PEC byte to the application.
 
-[Release of CSP v3.18.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/releases/tag/v3.18.0)
+[Release of CSP v3.18.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.18.0)
 
 [Release of CSP v3.18.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.18.0)
 
-[Release of BSP v3.17.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/releases/tag/v3.17.0)
+[Release of BSP v3.17.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/tree/v3.17.0)
 
 [Release of BSP v3.17.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.17.0)
 
@@ -281,7 +330,7 @@ In order to perform complex edge analytics on ATSAME54 device, MPLAB® Harmony S
 * Harmony component to create framework for modeling and deploying statistical and AI/ML models
 * Example project for predictive maintenance of PMSM motors based on phase current signature analysis.
 
-[Release of SA Engine v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/stream_analyze/releases/tag/v1.0.0)
+[Release of SA Engine v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/stream_analyze/tree/v1.0.0)
 
 [Release of SA Engine v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/stream_analyze/tree/v1.0.0)
 
@@ -292,7 +341,7 @@ MPLAB® Harmony X2C package is updated with following changes:
 * Modify the template files for MISRA-C Compliance.
 * Update X2C model template files for Harmony QSpin support
 
-[Release of X2C v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/releases/tag/v1.4.0)
+[Release of X2C v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/tree/v1.4.0)
 
 [Release of X2C v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/tree/v1.4.0)
 
@@ -306,37 +355,37 @@ MPLAB® Harmony Motor Control package has been been updated with following chang
 * Adding ZS/MT Hybrid demo project for SAME54, PIC32MK MCF and PIC32MK MCM
 * Ensuring MISRA-C Compliance for motor control application files
 
-[Release of motor_control v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/releases/tag/v3.10.0)
+[Release of motor_control v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.10.0)
 
 [Release of motor_control v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.10.0)
 
 Motor control demo applications repositories:
 
-[Release of mc_apps_pic32mk v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/releases/tag/v3.4.0)
+[Release of mc_apps_pic32mk v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/tree/v3.4.0)
 
 [Release of mc_apps_pic32mk v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/tree/v3.4.0)
 
-[Release of mc_apps_sam_d5x_e5x v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/releases/tag/v3.4.0)
+[Release of mc_apps_sam_d5x_e5x v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/tree/v3.4.0)
 
 [Release of mc_apps_sam_d5x_e5x v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/tree/v3.4.0)
 
-[Release of mc_apps_sam_e7x_s7x_v7x v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/releases/tag/v3.4.0)
+[Release of mc_apps_sam_e7x_s7x_v7x v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/tree/v3.4.0)
 
 [Release of mc_apps_sam_e7x_s7x_v7x v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/tree/v3.4.0)
 
-[Release of mc_apps_sam_rh707 v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh707/releases/tag/v3.1.0)
+[Release of mc_apps_sam_rh707 v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh707/tree/v3.1.0)
 
 [Release of mc_apps_sam_rh707 v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh707/tree/v3.1.0)
 
-[Release of mc_apps_sam_rh71 v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/releases/tag/v3.3.0)
+[Release of mc_apps_sam_rh71 v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/tree/v3.3.0)
 
 [Release of mc_apps_sam_rh71 v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/tree/v3.3.0)
 
-[Release of mc_apps_sam_c2x v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/releases/tag/v3.3.0)
+[Release of mc_apps_sam_c2x v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/tree/v3.3.0)
 
 [Release of mc_apps_sam_c2x v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/tree/v3.3.0)
 
-[Release of mc_apps_pic32cm_mc v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/releases/tag/v3.3.0)
+[Release of mc_apps_pic32cm_mc v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/tree/v3.3.0)
 
 [Release of mc_apps_pic32cm_mc v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/tree/v3.3.0)
 
@@ -351,7 +400,7 @@ This releases provide EA support for PIC32CK_SG_GC.
 ### Updates
 * Provided support for the PIC32CK_SG_GC family.
 
-[Release of Net Applications for PIC32CK_SG_GC v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/releases/tag/v3.0.0)
+[Release of Net Applications for PIC32CK_SG_GC v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/tree/v3.0.0)
 
 [Release of Net Applications for PIC32CK_SG_GC v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/tree/v3.0.0/)
 
@@ -368,11 +417,11 @@ These releases provide various bug fixes and some additions for G3-PLC support.
 * UDP - Fixed the UDP socket matching to use the correct type of the destination address
 * IPv6 - Added G3 ADP MAC interface and G3-PLC support
 
-[Release of Net v3.10.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.10.1)
+[Release of Net v3.10.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.10.1)
 
 [Release of Net v3.10.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.10.1)
 
-[Release of Net Applications for PIC32CX_SG41 v3.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/releases/tag/v3.0.1)
+[Release of Net Applications for PIC32CX_SG41 v3.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/tree/v3.0.1)
 
 [Release of Net Applications for PIC32CX_SG41 v3.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/tree/v3.0.1/)
 
