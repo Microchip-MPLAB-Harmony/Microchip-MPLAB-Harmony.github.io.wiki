@@ -1,3 +1,17 @@
+# 10BASE-T1S package v1.3.1 Update
+## 2024/01/09
+
+The 10BASE-T1S package is updated with following changes:
+### Bug Fixes
+  - Support last version of net v3.11.0 and add settings for enabling SQI-measurement
+  - Update LAN867x rev.C1 example projects with latest MPLAB® Harmony package
+  - Support last version of net v3.11.0
+  - Update LAN865x rev.B1 example projects with latest MPLAB® Harmony package
+
+[Release of net_10base_t1s v1.3.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.3.1)
+
+[Release of net_10base_t1s v1.3.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_10base_t1s/tree/v1.3.1)
+
 # Net v3.11.0 Package Update
 ## 2024/01/08
 
