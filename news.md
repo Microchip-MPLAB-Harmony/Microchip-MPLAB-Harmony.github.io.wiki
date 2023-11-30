@@ -1,20 +1,34 @@
+# cec173x_soteria_lib v3.3.0 update is now available
+## 2023/12/06
+
+This release bring the following support:
+
+  - Serial Peripheral Target interface
+  - PLDM APFW update
+  - SPDM Validation of Root CA certificate
+  - Bug fixes and improvements
+
+[Release of cec173x_soteria_lib v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/cec173x_soteria_lib/blob/v3.3.0/release_notes.md)
+
+[Release of cec173x_soteria_lib v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/cec173x_soteria_lib/blob/v3.3.0/release_notes.md)
+
 # PIC32CXBZ3/WBZ35 Wireless ZigBee and BLE stack v6.0.0, BLE v1.2.0, Application v1.0.0 Release
 ## 2023/11/09
 
 **New Application Features**
 - **BLE peripheral Legacy Adv
-- **BLE peripheral Legacy Adv 
-- **BLE peripheral Ext Adv 
-- **BLE Peripheral Connection 
+- **BLE peripheral Legacy Adv
+- **BLE peripheral Ext Adv
+- **BLE Peripheral Connection
 - **BLE Deep Sleep Adv
-- **BLE Custom Service 
+- **BLE Custom Service
 - **BLE peripheral transparent UART
 - **BLE Central Legacy Scan
 - **BLE Central Scan Ext Adv
 - **BLE Central Connection
 - **BLE Central transparent UART
-- **BLE Central Multilink 
-- **UART  uart_hello_world 
+- **BLE Central Multilink
+- **UART  uart_hello_world
 - **BLE Sensor touch
 - **BLE Throughput
 - **BLE Multirole
@@ -26,7 +40,7 @@
 - **BLE peripheral Code PHY transparent UART
 - **BLE Peripheral BLE Multiple Advertising Sets
 
-**Zigbee Applications 
+**Zigbee Applications
 - **Zigbee Combined Interface (Coordinator)
 - **Zigbee Extended Lights (Router)
 - **Zigbee End Device (End Device)
