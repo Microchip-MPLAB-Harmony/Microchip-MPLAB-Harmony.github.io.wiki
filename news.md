@@ -1,5 +1,6 @@
 # 10BASE-T1S package v1.3.1 Update
-## 2024/01/09
+## 2023/12/20
+>>>>>>> 6b50d52 (Update news feed for net_10base_t1s release v1.3.1 [MH3-86579])
 
 The 10BASE-T1S package is updated with following changes:
 ### Bug Fixes
