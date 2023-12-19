@@ -1,3 +1,75 @@
+# Net v3.11.0 Package Update
+## 2024/01/08
+
+These releases provide various bug fixes.
+Improvements of the iperf throughput on GMAC SAM devices - GMAC checksum offload support.
+The release adds the serial PPP MAC driver.
+
+- **Applications** - The Net application examples are in the product family specific repository:
+ [SAME70_V71 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_e70_v71#readme)
+
+ [SAMA5D2 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2#readme)
+
+ [PIC32CX_SG41 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41#readme)
+
+ [PIC32CK_SG_GC application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc#readme)
+
+ [SAMA7G5 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a7g5#readme)
+
+ [PIC32CZ_CA application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cz_ca#readme)
+
+ [SAM9X75 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7#readme)
+
+ [SAME54 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_e5x#readme)
+
+ [PIC32MZ application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32mz#readme)
+
+### Bug Fixes and Updates
+* GMAC driver - Added support for MAC RX/TX Checksum offload feature
+* MAC driver - Added the serial link PPP support as a virtual MAC
+* PHY driver -  Updates for 1000 Mbps negotiation support
+
+[Release of Net v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.11.0)
+
+[Release of Net v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.11.0)
+
+ [Release of Net Applications for SAME70_V71 v3.9.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_e70_v71/tree/v3.9.0)
+
+ [Release of Net Applications for SAMA5D2 v3.10.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.10.0)
+
+ [Release of Net Applications for PIC32CX_SG41 v3.1.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/tree/v3.1.0)
+
+ [Release of Net Applications for PIC32CK_SG_GC v3.1.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/tree/v3.1.0)
+
+ [Release of Net Applications for SAMA7G5 v3.1.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a7g5/tree/v3.1.0)
+
+ [Release of Net Applications for PIC32CZ_CA v3.10.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cz_ca/tree/v3.10.0)
+
+ [Release of Net Applications for SAM9X75  v3.1.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/tree/v3.1.0)
+
+ [Release of Net Applications for SAME54 v3.9.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_e5x/tree/v3.9.0)
+
+ [Release of Net Applications for PIC32MZ v3.9.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32mz/tree/v3.9.0)
+
+ [Release of Net Applications for SAME70_V71 v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_e70_v71/tree/v3.9.0)
+
+ [Release of Net Applications for SAMA5D2 v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.10.0)
+
+ [Release of Net Applications for PIC32CX_SG41 v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41/tree/v3.1.0)
+
+ [Release of Net Applications for PIC32CK_SG_GC v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/tree/v3.1.0)
+
+ [Release of Net Applications for SAMA7G5 v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_a7g5/tree/v3.1.0)
+
+ [Release of Net Applications for PIC32CZ_CA v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32cz_ca/tree/v3.10.0)
+
+ [Release of Net Applications for SAM9X75  v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/tree/v3.1.0)
+
+ [Release of Net Applications for SAME54 v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_e5x/tree/v3.9.0)
+
+ [Release of Net Applications for PIC32MZ v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32mz/tree/v3.9.0)
+
+
 # cec173x_soteria_lib v3.3.0 update is now available
 ## 2023/12/06
 
