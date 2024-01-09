@@ -1,3 +1,46 @@
+# Bootloader Release v3.7.0 update
+## 2024/01/12
+
+The Harmony 3 Bootloader package has been updated with the following changes:
+
+### New Features
+
+- This release adds support for
+    - **OTA bootloader with RNBD451 BLE module** for SAM, PIC32C and PIC32M family of 32-bit microcontrollers
+    - **UART, I2C, SPI, CAN, Serial Memory, USB and Ethernet UDP bootloaders** for PIC32CZ CA family of 32-bit microcontrollers
+    - **CAN bootloader** for PIC32M family of 32-bit microcontrollers
+    - **UART, I2C, SPI and Serial Memory bootloaders** for PIC32CX-BZ2 and WBZ45 family of 32-bit microcontrollers
+    - **UART bootloader** for SAMA5D2, SAM9X60, SAM9X7 and SAMA7G5 family of 32-bit microprocessors
+
+- Below are new bootloader application repos added
+    - [bootloader_apps_ota](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+
+[Release of Bootloader v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader/releases/tag/v3.7.0)
+
+[Release of Bootloader v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader/releases/v3.7.0)
+
+* Bootloader demo application are placed in below **GitHub repositories**
+    * [bootloader_apps_uart](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_spi](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_spi)
+    * [bootloader_apps_can](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+    * [bootloader_apps_ota](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+
+* Bootloader demo application are placed in below **Gitee repositories**
+    * [bootloader_apps_uart](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_spi](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_spi)
+    * [bootloader_apps_can](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+    * [bootloader_apps_ota](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+
 # USB v3.12.0 update is now available
 ## 2024/01/12
 
