@@ -1,11 +1,10 @@
 # 10BASE-T1S package v1.3.1 Update
-## 2023/12/20
->>>>>>> 6b50d52 (Update news feed for net_10base_t1s release v1.3.1 [MH3-86579])
+## 2024/01/10
 
 The 10BASE-T1S package is updated with following changes:
 ### New Features
 New features added in this release are as follows:
-- **Added support for LAN867x Rev. C2 and LAN865x. B1** 
+- **Added support for LAN867x Rev. C2 and LAN865x. B1**
 
 ### Bug Fixes
   - Support last version of net v3.11.0 and add settings for enabling SQI-measurement
