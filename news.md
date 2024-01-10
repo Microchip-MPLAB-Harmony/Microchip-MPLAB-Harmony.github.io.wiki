@@ -1,3 +1,23 @@
+# PIC32CXBZ/WBZ45 Wireless Applications v3.1.0 Release
+## 2024/01/12
+
+**New Application Features**
+- WBZ451 Thread CoAP Application service component
+- WBZ451 Thread CoAP FTD client demo application.
+- WBZ451 Thread CoAP FTD server demo application.
+- WBZ451 Thread CoAP MTD/SED client demo application.
+- WBZ451 Thread CoAP MTD/SED server demo application.
+
+This release includes the PIC32CXBZ2 / WBZ45x device Thread CoAP Application Examples and Thread CoAP Application service component.
+
+[Wireless PIC32CXBZ2 Applications v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v3.1.0)
+
+[Wireless PIC32CXBZ2 Applications v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v3.1.0)
+
+[Wireless PIC32CXBZ System Service v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.5.0)
+
+[Wireless PIC32CXBZ System Service v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.5.0)
+
 # 10BASE-T1S package v1.3.1 Update
 ## 2024/01/10
 
