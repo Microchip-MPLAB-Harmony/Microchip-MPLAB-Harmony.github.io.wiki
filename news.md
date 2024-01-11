@@ -1,3 +1,21 @@
+# Wireless services v1.0.0 Update
+## 2024/01/12
+
+The Harmony 3 wireless services package is updated with following changes:
+### New Features
+New features added in this release are as follows:
+-  ** OTA service with RNBDxxx BLE module** for SAM, PIC32C and PIC32M family of 32-bit microcontrollers**
+
+[Release of wireless services v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_services/releases/tag/v1.0.0)
+
+[Release of wireless services v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_services/tree/v1.0.0)
+
+* OTA service demo application is placed in below **GitHub repository**
+	* [bootloader_apps_ota](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+
+* OTA service demo application is placed in below **Gitee repository**
+	* [bootloader_apps_ota](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+
 # Bootloader Release v3.7.0 update
 ## 2024/01/12
 
