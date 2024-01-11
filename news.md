@@ -1,3 +1,23 @@
+# USB v3.12.0 update is now available
+## 2024/01/12
+
+This release brings the following support:
+
+ - MISRA-C 2012 mandatory and required rules compliance for all USB middleware and driver components.
+ - All the demo applications are MISRA-C required rule compliant.
+ - Added Harmony USB support for LAN9255 devices.
+ - Added USB Device and Host demos for the PIC32CX SG41 Curiosity Ultra Evaluation Board.
+
+[Release of USB v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.12.0)
+
+[Release of usb_apps_device v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.6.0)
+
+[Release of usb_apps_host v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.6.0)
+
+[Release of usb_apps_dual_role v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/tree/v3.5.0)
+
+[Release of usb_apps_multi_controller v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/tree/v3.5.0)
+
 # PIC32CXBZ/WBZ45 Wireless Applications v3.1.0 Release
 ## 2024/01/12
 
@@ -22,6 +42,7 @@ This release includes the PIC32CXBZ2 / WBZ45x device Thread CoAP Application Exa
 ## 2024/01/10
 
 The 10BASE-T1S package is updated with following changes:
+
 ### New Features
 New features added in this release are as follows:
 - **Added support for LAN867x Rev. C2 and LAN865x. B1**
