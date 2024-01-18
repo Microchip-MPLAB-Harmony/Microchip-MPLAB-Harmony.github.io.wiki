@@ -1,3 +1,40 @@
+# Wireless Application for RNWF v1.0.0 Update
+## 2024/01/19
+
+The Harmony 3 wireless application for RNWF package is updated with following changes:
+
+### New Features
+
+- This release includes below applications for SAME54 host with RNWF02 device
+    - **Wi-Fi Easy Config**
+    - **TCP client**
+    - **TCP Server**
+    - **OTA demo**
+    - **TLS client**
+    - **Azure cloud demo**
+
+[See release notes for Wireless Application for RNWF v1.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_rnwf/release_notes.html)
+
+[See release notes for Wireless Application for RNWF v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_rnwf/blob/v1.0.0/release_notes.md)
+
+# Wireless System for RNWF v1.0.0 Update
+## 2024/01/19
+
+The Harmony 3 wireless system for RNWF package is updated with following changes:
+
+### New Features
+
+- This release includes below system services implementation for RNWF02 device
+    - **Wi-Fi SystemService**
+    - **Wi-Fi Provisioning System service**
+    - **Net System Service**
+    - **OTA System Service**
+    - **MQTT System service**
+
+[See release notes for Wireless System for RNWF v1.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_rnwf/release_notes.html)
+
+[See release notes for Wireless System for RNWF v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_rnwf/blob/v1.0.0/release_notes.md)
+
 # Wireless services v1.0.0 Update
 ## 2024/01/12
 
