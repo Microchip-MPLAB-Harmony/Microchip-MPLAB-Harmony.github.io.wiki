@@ -1,3 +1,35 @@
+## Wireless_wifi Release v3.10.0
+## 2024/02/09
+
+This release includes improvements to the **PIC32MZW1** device.
+
+### New Features
+- Link Time Optimisation enabled in the PIC32MZW1 WLAN library.
+
+### Bug fixes/Improvements(PIC32MZW1 only)
+- Recertification of PIC32MZW1 device with latest library.
+- Addition of WID to enable/disable roaming.
+- Improvements in the autorate algorithm.
+- Fix behaviour where device is deauthenticated after WPA3 Personal AP performs GTK rekeying.
+- Frame parsing and IE library optimization.
+- Enable short guard interval.
+- Add changes to support EAPOL V3.
+- Allow CoEx to be enabled in AP mode.
+- Fix mandatory MISRA issue in the wireless driver.
+
+# WINC: No functionality changes
+    - Adding Digicert global G2 root certificate.
+
+### Known Issues/Limitations
+- Some known WINC1500 MISRA C-2012 Rule 9.1-Mandatory issues in release.
+    - driver/winc/drv/driver/nmspi.c(405)	Using uninitialized value "rsp"
+    - driver/winc/drv/driver/nmspi.c(327)	Using uninitialized value "tmp[0]"
+    - driver/winc/drv/driver/nmspi.c(673)	Using uninitialized value "rsp"	
+
+[Release of Wireless_wifi v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_wifi/blob/v3.10.0/release_notes.md)
+
+[Release of Wireless_wifi v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_wifi/blob/v3.10.0/release_notes.md)
+
 # Wireless Application for RNWF v1.0.0 Update
 ## 2024/01/19
 
