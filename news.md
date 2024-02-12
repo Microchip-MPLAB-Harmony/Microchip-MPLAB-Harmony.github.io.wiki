@@ -1,4 +1,33 @@
-## Wireless_wifi Release v3.10.0
+# Aerospace Library v3.5.0 and Applications update
+## 2024/02/12
+
+- **Library**
+
+  Aerospace v3.5.0 has been updated with the following changes:
+
+  * Fix MISRA-C violations in aerospace peripheral libraries.
+
+  [Release of Aerospace v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.5.0)
+
+  [Release of Aerospace v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.5.0)
+
+- **Applications Examples Repositories**
+
+  Aerospace Applications Examples Repositories has been updated with the following changes:
+
+  * Fix MISRA-C violations in applications examples.
+
+  * Applications updated and regenerated with modules CSP v3.18.2 and Aerospace v3.5.0.
+
+  [Release of Aerospace Application Examples v3.1.0 for SAMRH71 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.1.0)
+
+  [Release of Aerospace Application Examples v3.1.0 for SAMRH71 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.1.0)
+
+  [Release of Aerospace Application Examples v3.1.0 for SAMRH707 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.1.0)
+
+  [Release of Aerospace Application Examples v3.1.0 for SAMRH707 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.1.0)
+
+# Wireless_wifi Release v3.10.0
 ## 2024/02/09
 
 This release includes improvements to the **PIC32MZW1** device.
