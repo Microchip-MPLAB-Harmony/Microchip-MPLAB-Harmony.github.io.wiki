@@ -1,5 +1,33 @@
+# Touch package v3.15.0 update
+## 2024/02/21
+
+Harmony 3 Touch package has been updated with the following changes:
+* Touch Library support has been added for the PIC32MZ2051W104132.
+
+# UI Enhancements
+* Improved the Matrix View for Mutual Capacitance pin assignment.
+* Added an option to update all parameters of the same category in the sensor parameters table.
+* Improved visibility of the Horizontal Scrollbar.
+* The lump sensor has been added as the (N+1)th sensor instead of the 0th lump sensor.
+
+# Bug Fixes
+* Fixed the bugs related to the Driven Shield configuration for the SAMD21.
+* Fixed the issue with the selection of a 1T surface without gesture option.
+* Fixed the code generation issue with the Boost mode and surface combination.
+* Fixed the PIC32MZDA code compilation issue.
+* Fixed the PIC32CZCA software low power compilation issue.
+* Fixed the Configuration Summary screen for the PIC32CMLE.
+
+# Known Issues
+* Timer based driven shield project may not work for SAM C2x, SAM L22.
+* Compilation error in SAML11 Boost Mode project.
+
+[Release of Touch v3.15.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.15.0)
+
+[Release of Touch v3.15.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.15.0)
+
 # Graphics Package v3.14.0 and Graphics Examples update
-## 2024/02/15
+## 2024/02/21
 
 - **Graphics Package**
 
@@ -13,12 +41,11 @@ MPLAB Harmony Graphics Package has been updated with the follow changes:
 * Added Undo & Redo to Microchip Graphics Composer
 	* There are hotkeys for both, as well as new buttons under the Edit menu
 * Added PIC32CX SG Family SPI display driver and template support
-* Added 4-inch 720x720 Waveshare MIPI round display driver support 
+* Added 4-inch 720x720 Waveshare MIPI round display driver support
 * Added RGB332 color mode support for LCC display driver
 
 * Added Harmony components to support the **Microchip Graphics Suite Web Simulator**
 	* **Note:** The MGS Web Simulator is in closed-beta testing until release v3.15.0. Please contact your local Microchip Sales Office or submit a question with [Microchip Client Support and Services](https://www.microchip.com/en-us/support/design-help/client-support-services) if you wish to particapte in the closed-beta testing.
-
 
 ### Issues Fixed
 
@@ -76,8 +103,6 @@ MPLAB Harmony Graphics Package has been updated with the follow changes:
 
 [Graphics Application Examples for SAM D5x/E5x Family v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/releases/v3.11.0)
 
-
-
 # Vision Package v3.1.0 Release
 ## 2024/02/21
 
@@ -134,8 +159,6 @@ Fixed Known Issues
 
 [Release of Vision v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/vision/tree/v3.1.0)
 
-
-
 # Aerospace Library v3.5.0 and Applications update
 ## 2024/02/12
 
@@ -191,7 +214,7 @@ This release includes improvements to the **PIC32MZW1** device.
 - Some known WINC1500 MISRA C-2012 Rule 9.1-Mandatory issues in release.
     - driver/winc/drv/driver/nmspi.c(405)	Using uninitialized value "rsp"
     - driver/winc/drv/driver/nmspi.c(327)	Using uninitialized value "tmp[0]"
-    - driver/winc/drv/driver/nmspi.c(673)	Using uninitialized value "rsp"	
+    - driver/winc/drv/driver/nmspi.c(673)	Using uninitialized value "rsp"
 
 [Release of Wireless_wifi v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_wifi/blob/v3.10.0/release_notes.md)
 
