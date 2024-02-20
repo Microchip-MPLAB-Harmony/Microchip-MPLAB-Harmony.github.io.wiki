@@ -1,3 +1,141 @@
+# Graphics Package v3.14.0 and Graphics Examples update
+## 2024/02/15
+
+- **Graphics Package**
+
+MPLAB Harmony Graphics Package has been updated with the follow changes:
+
+### New Features
+
+* Added demo applications featuring the [LVGL library](https://lvgl.io) for SAM D5x/E5x, PIC32MZ DA, SAM9x60 and SAM9x75
+* Added Cut, Copy, & Paste to Microchip Graphics Composer
+	* There are hotkeys for each, as well as new buttons under the Edit menu
+* Added Undo & Redo to Microchip Graphics Composer
+	* There are hotkeys for both, as well as new buttons under the Edit menu
+* Added PIC32CX SG Family SPI display driver and template support
+* Added 4-inch 720x720 Waveshare MIPI round display driver support 
+* Added RGB332 color mode support for LCC display driver
+
+* Added Harmony components to support the **Microchip Graphics Suite Web Simulator**
+	* **Note:** The MGS Web Simulator is in closed-beta testing until release v3.15.0. Please contact your local Microchip Sales Office or submit a question with [Microchip Client Support and Services](https://www.microchip.com/en-us/support/design-help/client-support-services) if you wish to particapte in the closed-beta testing.
+
+
+### Issues Fixed
+
+* Fixed a bug where editing Keypad Widget cells would cause a crash.
+* Keypad Widgets are now limited to a maximum of 100x100 cells.
+* Fixed a bug where duplicating a screen would not add it to the Screens window.
+* Improved the feel of how Widgets are selected in the Design Window.
+* Added a User Preference to make the design auto-save when clicking the Generate Code button.
+* StringTable bug fixes:
+	* Fixed a bug where importing a StringTable ‘.csv’ file would make the strings in the design disappear.
+	* Fixed various issues with double-quotes and non-ASCII characters.
+	* Fixed a crash that would happen after importing and then attempting to export a StringTable.
+* Fixed a bug where pressing Enter after editing an integer property would close the Property Window, rather than commit the value.
+* Updating the Display Size now updates the Design Window checkerboard pattern.
+* Pressing the Up/Down arrows in the Screen Tree no longer deselects the selection each time.
+* Input Orientation is now deprecated. Instead, use MCC’s Input System Service to configure touch-input orientation.
+* When selecting multiple images in the Image Manager, the Data Location property is now available for the selected images.
+* Composer will now ensure that there is exactly one assigned Startup Screen at any time.
+* Fixed a bug where deleting a selection of multiple Widgets would cause a crash.
+* The Slider Widget’s ‘Value’ property now uses the same units as its Min & Max properties, rather than a percentage.
+* The “Don’t show this again” checkbox on the Startup Window will now honor the user’s choice.
+* Fixed a code-generation error when using the PNG Scratch Address feature.
+* “Ctrl + S” is now a hotkey to Save the design.
+
+* Microchip Graphics Composer v1.4.1b
+  * Legato Plugin Linux/Windows/Mac Build v2.3.15b
+
+
+[Release of Graphics v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/releases/tag/v3.14.0)
+
+[Release of Graphics v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/releases/v3.14.0)
+
+
+- **New Graphics Examples Repositories Added**
+
+[Graphics Application Examples for PIC32CX SG Family v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cx_sg/releases/tag/v3.0.0)
+
+[Graphics Application Examples for PICK32CX SG Family v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cx_sg/releases/v3.0.0)
+
+- **Graphics Examples Repositories Updated**
+
+[Graphics Application Examples for SAM 9x7 Family v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x7/releases/tag/v3.1.0)
+
+[Graphics Application Examples for SAM 9x7 Family v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x7/releases/v3.1.0)
+
+[Graphics Application Examples for SAM 9x60 Family v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/releases/tag/v3.12.0)
+
+[Graphics Application Examples for SAM 9x60 Family v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x60/releases/v3.12.0)
+
+[Graphics Application Examples for PIC32MZ DA Family v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/releases/tag/v3.11.0)
+
+[Graphics Application Examples for PICK32MZ DA Family v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32mz_da/releases/v3.11.0)
+
+[Graphics Application Examples for SAM D5x/E5x Family v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/releases/tag/v3.11.0)
+
+[Graphics Application Examples for SAM D5x/E5x Family v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_d5x_e5x/releases/v3.11.0)
+
+
+
+# Vision Package v3.1.0 Release
+## 2024/02/21
+
+- **Vision Package**
+
+MPLAB Harmony Vision Package has been updated with the follow changes:
+
+New Features
+
+* Add SAMA5D2 MPU support
+* Add SAMA7G54 MPU support
+* Add an application demo to support SOM1EK board
+* Add an application demo to support WL SOM1EK board
+* Add ov2640 and ov5640 Image sensor
+* Add 1080p support in IMX219 Image sensor
+
+Fixed Known Issues
+
+* dynamically configure CSI N lanes & Bit rate
+* Add Applications demo for sama7G5-ek board
+* Replace Width and Height Image sensor MCC configuration with Resolution configuration
+* Add an vision application demo to support SOM1EK board
+* set register values using same macro defined in all MPU headers.
+* source code indent & formatting.
+* fix configuring Image sensor's
+* Sony IMX219 reset not working
+* indent & format source code.
+* regenerate libcamera_display vision application code.
+* SAMA7G5: saving frames to MSD is very slow.
+* add new api to start and stop ISC capture
+* add a api to get FPS info.
+* Fix IMX219 to output 30fps for vga resolution
+* add bin file to git attributes.
+* fix build error's observed due to changes in ISC.h header file
+* use printf to print debug messages on console.
+* add WVGA resolution support
+* add image sensor i2c mode support
+* update ISC default values based on the MPU type in MCC configurations.
+* configure ISC Hsync and Vsync polorities values
+* configure ISC white balance values
+* Hue and Saturation is not supported for sama5d2
+* Fix image sensor detect
+* configure camera pwd gpio pin.
+* configure ISC Gamma values
+* fix build errors for SAMA5D2 som1 ek1 board
+* fix compilation error's based on ISC interface type.
+* code cleanup
+* reduce DMA_MAX_BUFFERS size.
+* Add an vision application demo to support WL SOM1EK board
+* generate offline docs for vision 3.1.0 release
+* Configure Gamma correction only if input format type is Bayer Pattern
+
+[Release of Vision v3.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/vision/releases/tag/v3.1.0)
+
+[Release of Vision v3.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/vision/tree/v3.1.0)
+
+
+
 # Aerospace Library v3.5.0 and Applications update
 ## 2024/02/12
 
