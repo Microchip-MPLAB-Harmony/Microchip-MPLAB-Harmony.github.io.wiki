@@ -1,3 +1,12 @@
+# MPLAB® Event Recorder v1.1.0 released
+## 2024/02/21
+
+The MPLAB® Event Recorder provides a convenient way of tracing and visualizing events in MPLABX. It uses the microcontroller's memory to store events and employs the debugger to collect them. The recorder can present events in human-readable data, including various graphical plots within MPLABX. Furthermore, it provides function hooks for FreeRTOS to trace tasks, memory, etc. Additionally, it is possible to customize the events in the SCVD file.
+
+  [Release of MPLAB® Event Recorder v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mplab_event_recorder/releases/tag/v1.1.0)
+
+  [Release of MPLAB® Event Recorder v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mplab_event_recorder/releases/tag/v1.1.0)
+
 # Touch package v3.15.0 update
 ## 2024/02/21
 
