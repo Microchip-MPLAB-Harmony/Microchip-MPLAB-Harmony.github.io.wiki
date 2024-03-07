@@ -1,3 +1,42 @@
+# Harmony Smart Energy G3 v1.0.0 Released
+## 2024/03/08
+
+## Introduction
+
+The Harmony Smart Energy G3 release provides a full implementation of the G3 Hybrid (PLC & RF) communications stack.
+
+Smart Energy repositories contains the code that implements the G3 Stack as defined in the Standard Specification from the [G3-Alliance](https://g3-alliance.com/). Provided Modules are:
+
+- G3 libraries for the different G3 Stack layers:
+  - ADP library
+  - LOADng library
+  - PLC MAC library
+  - RF MAC library
+- MAC-G3-ADP Net interface. Interface between the TCP/IP stack and the G3 Stack.
+- APIs and Wrappers to G3 libraries.
+- G3 Bootstrap Protocol (LBP) implementation.
+- Serialization layers to access both ADP and MAC layers from an external Host.
+- PAL (Physical Abstraction Layer) for:
+  - PLC. Provides abstraction between G3 PLC MAC and Microchip implementation of G3 PLC Driver.
+  - RF. Provides abstraction between G3 RF MAC and Microchip implementation of G3 RF Driver.
+
+## Known issues
+
+This release relies on some Engineering Releases, and thus example projects require some customization after regeneration.
+See smartenergy_g3_apps Release Notes for more information
+
+  [Release of Harmony smartenergy v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.2.0)
+
+  [Release of Harmony smartenergy v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.2.0)
+
+  [Release of Harmony smartenergy_g3 v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.0.0)
+
+  [Release of Harmony smartenergy_g3 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.0.0)
+
+  [Release of Harmony smartenergy_g3_apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.1.0)
+
+  [Release of Harmony smartenergy_g3_apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.1.0)
+
 # MPLAB® Event Recorder v1.1.0 released
 ## 2024/02/21
 
