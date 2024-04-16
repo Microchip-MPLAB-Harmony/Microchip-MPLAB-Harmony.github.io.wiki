@@ -1,3 +1,44 @@
+# Net v3.11.1 Package Update
+## 2024/04/17
+
+These releases provide various bug fixes and updated applications for PIC32MX, SAM9x60 and SAMA5D2.
+
+- **Applications** - The Net application examples are in the product family specific repository:
+
+ [PIC32MX application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32mx#readme)
+
+ [SAMA5D2 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2#readme)
+
+ [SAM9X60 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60#readme)
+
+### Bug Fixes and Updates
+* GMAC driver
+    * Fixed the unstable behaviour after a link loss
+    * Fixed the GMAC Descriptor start Address for devices with smaller internal RAM
+* ENCX24J600 driver - Fix for ENC transmit of TCP buffers
+* ETHMAC driver - MCC bug fix for the ETHMAC
+* PHY driver - Support the PHY dummy driver
+* TCP - Fixed the MCC issue when 'Disabling crypto TCP dependency'
+* DHCP - Extended DHCP event for offer with improved event info
+* ARP - Fixed the command for insertion of permanent entries in the ARP cache
+
+[Release of Net v3.11.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.11.1)
+
+[Release of Net v3.11.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.11.1)
+
+ [Release of Net Applications for PIC32MX v3.9.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32mx/tree/v3.9.0)
+
+ [Release of Net Applications for SAMA5D2 v3.11.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.0)
+
+ [Release of Net Applications for SAM9X60 v3.10.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60/tree/v3.10.0)
+
+ [Release of Net Applications for PIC32MX v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32mx/tree/v3.9.0)
+
+ [Release of Net Applications for SAMA5D2 v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.0)
+
+ [Release of Net Applications for SAM9X60 v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60/tree/v3.10.0)
+
+
 # Harmony Smart Energy G3 v1.0.0 Released
 ## 2024/03/08
 
