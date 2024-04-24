@@ -1,3 +1,33 @@
+# Wireless Application for PIC32MZW1/WFI32 v3.9.0 Update
+## 2024/04/25
+
+These releases provide various bug fixes and updated applications for PIC32MZW1 and WFI32.
+
+**New Features**
+
+- Device support added for PIC32MZ2051W104132/WFI32E03.
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_pic32mzw1_wfi32e01/release_notes.html)
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/blob/v3.9.0/release_notes.md)
+
+# Wireless System for PIC32MZW1/WFI32 v3.9.0 Update
+## 2024/04/25
+
+These releases provide various bug fixes and updated services for PIC32MZW1 and WFI32.
+
+Wireless System for PIC32MZW1/WFI32 v3.9.0 Update
+
+**New Features**
+
+- Device support added for PIC32MZ2051W104132/WFI32E03.
+
+- [OTA] Added MCC configuration to Enable/disable the Digest and Signature Verification.
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_pic32mzw1_wfi32e01/release_notes.html)
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/blob/v3.9.0/release_notes.md)
+
 # Net v3.11.1 Package Update
 ## 2024/04/17
 
