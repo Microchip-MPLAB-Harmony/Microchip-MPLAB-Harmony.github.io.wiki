@@ -1,3 +1,18 @@
+# net_apps_sam_a5d2 v3.11.1 Package Update
+## 2024/04/25
+
+This release provides the updated applications for SAMA5D2.
+
+- **Applications** - The Net application examples are in the product family specific repository:
+ [SAMA5D2 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2#readme)
+
+### Bug Fixes and Updates
+* Updated the applications (FreeRTOS projects) for SAMA5D27-XULT which had problem loading the configurations while working with MCC.
+
+[Release of Net Applications for SAMA5D2 v3.11.1 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.1)
+
+[Release of Net Applications for SAMA5D2 v3.11.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.1)
+
 # Wireless Application for PIC32MZW1/WFI32 v3.9.0 Update
 ## 2024/04/25
 
