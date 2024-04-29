@@ -1,3 +1,41 @@
+# Microchip Graphics Suite (MGS) Harmony Package v3.14.1 and Examples update
+## 2024/04/30
+
+- **Microchip Graphics Suite (MGS) Harmony Package**
+
+Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
+
+### Issues Fixed
+
+* Fixed incorrect clipping of label widget damage area
+* GLCD: Make sure layer settings are configurable
+* Graphics Canvas: fixed segfault using Simulator on x64 platforms
+* Fixes MCC lock-up during shutdown
+* Fixes new MGS Harmony project generation with MPLABX 6.20+
+
+### MGS Harmony Composer
+
+* Microchip Graphics Composer v1.4.1b
+  * Legato Plugin Linux/Windows/Mac Build v2.3.15b
+
+### MGS Simulator Beta Release
+
+* Updated Harmony components to support the Native mode for **MGS Simulator**
+    * For information on how to download and use the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
+
+
+[Release of MGS Harmony v3.14.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.14.1)
+
+[Release of MGS Harmony v3.13.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/tree/v3.14.1)
+
+
+- **MGS Harmony Examples Repositories Updated**
+
+[MGS Harmony Graphics Application Examples for PIC32CZ CA80/90 Family v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/tree/v3.0.0)
+
+[MGS Harmony Graphics Application Examples for PIC32CZ CA80/90 Family v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca/tree/v3.0.0)
+
+
 # net_apps_sam_a5d2 v3.11.1 Package Update
 ## 2024/04/25
 
