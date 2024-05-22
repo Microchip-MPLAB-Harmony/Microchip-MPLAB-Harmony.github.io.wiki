@@ -1,3 +1,30 @@
+# Touch package v3.16.0 update
+## 2024/05/23
+
+Harmony 3 Touch package has been updated with the following changes:
+
+* Added Touch Library support for PIC32CK SG/GC devices.
+* Updated acquisition library files for SAMC2x and PIC32CMJH device families.
+
+**UI Enhancements**
+
+* Improved Matrix View for Mutual Capacitance pin assignment.
+
+**Bug Fixes**
+
+* Fixed the software low power sensor's node mask re-generation issue.
+* Resolved dependency issues in Timer-based driven shield project generation for SAM C2x, SAM L22.
+
+**Known Issues**
+
+* For Arm® Cortex-M TrustZone® devices, RTC configured by Touch didn't work. Workaround: Call touch_init after RTC_Initialize in the SYS_Initialize function.
+* For Arm® Cortex-M TrustZone® devices, certain Touch lines are inoperative due to the default configuration bits set during initialization. Workaround: Manually modify the configuration bits.
+* For Arm® Cortex-M TrustZone® devices, there is a code compilation error when the boost mode feature is selected. Workaround: Library files have to be manually pasted in the specified path.
+
+[Release of Touch v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.16.0)
+
+[Release of Touch v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/tree/v3.16.0/)
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.14.1 and Examples update
 ## 2024/04/30
 
