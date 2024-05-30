@@ -1,3 +1,56 @@
+# Microchip Graphics Suite (MGS) Harmony Package v3.15.0 and Examples update
+## 2024/05/31
+
+- **Microchip Graphics Suite (MGS) Harmony Package**
+
+Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
+
+* MGS Harmony Graphics Composer
+  * Updated with modernized user interface
+  * Updated new project creation wizard
+  * Added screen tree filter and search capability
+
+* MGS Simulator
+  * Web Mode - Generates Simulated GUI in html 
+  * Native Mode - Generates CMake for Simulated GUI debugging on desktop with Visual Studio Code
+
+* Added support of the HSMC peripheral to LCC Driver for SAMRHx Family
+* Added PIC32CZ CA70 Curiosity driver and template support
+* Added SAM A5D29 Curiosity driver and template support
+* Added SAM A7D65 Curiosity driver and template support
+
+
+### MGS Harmony Composer
+
+* MGS Harmony Composer v3.0.0 (Windows/Linux)
+
+* For more information about how to user the MGS Harmony Graphics Composer, visit the [MGS Harmony Composer User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/) at Microchip Develop Help.
+
+### MGS Simulator
+
+* MGS Simulator v1.0.0
+
+* For information on how to download and use the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
+
+[Release of MGS Harmony v3.15.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.15.0)
+
+[Release of MGS Harmony v3.15.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/tree/v3.15.0)
+
+
+- **MGS Harmony Examples Repositories Added**
+
+[MGS Harmony Graphics Application Examples for SAM A7D65 Family v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a7d65/tree/v3.0.0)
+
+[MGS Harmony Graphics Application Examples for PIC32CZ CA80/90 Family v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a7d65/tree/v3.0.0)
+
+
+- **MGS Harmony Examples Repositories Updated**
+
+[MGS Harmony Graphics Application Examples for SAM A5D2 Family v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/tree/v3.12.0)
+
+[MGS Harmony Graphics Application Examples for SAM A5D2 Family v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a5d2/tree/v3.12.0)
+
+
 # Touch package v3.16.0 update
 ## 2024/05/23
 
