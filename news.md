@@ -1,3 +1,41 @@
+# wireless_thread v1.1.0 Release
+## 2024/06/06
+
+**PIC32CXBZ2/WBZ45x Wireless Thread v1.1.0 Release**
+
+- This release includes the PIC32CXBZ2/WBZ45x device Thread Stack component and CLI Component
+- General bug fixes and code enhancements of Thread SDK.
+- Thread v1.3.0 Certified library for FTD and MTD with [openthread](https://github.com/Microchip-MPLAB-Harmony/openthread/releases/tag/thread-reference-20230706).
+
+|    Role  |       Library       |    CID   |Thread Version | Platform |
+|----------|---------------------|----------|---------------|----------|
+|    FTD   | lib-OpenThread_FTD.a|  13A194  |     v1.3.0    |  WBZ451  |
+|    MTD   | lib-OpenThread_MTD.a|  13A231  |     v1.3.0    |  WBZ451  |
+
+[Release of Wireless Thread v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.1.0)
+
+[Release of Wireless Thread v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.1.0)
+
+# wireless_15_4_phy v1.2.0 Release
+## 2024/06/06
+
+- **PIC32CXBZ2/WBZ45x Wireless Standalone IEEE 802.15.4 PHY Library v1.2.0 Release**
+
+- **New Features and Enhancements**
+
+  - Adding Support for Software CSMA and basic transceiver modes operations.
+  - Enhancements to Tx power handling algorithm.
+
+- **Bug Fixes**
+
+  - Fix for BLE is failing to initialize if PHY_TrxSleep is called before.
+  - Fix for load Calibration value for wireless_15_4_phy.
+
+[Release of Wireless 15.4 PHY v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.2.0)
+
+[Release of Wireless 15.4 PHY v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.2.0)
+
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.15.0 and Examples update
 ## 2024/05/31
 
