@@ -1,3 +1,15 @@
+# NET Applications for SAMRH71 v3.9.0 Update
+## 2024/06/11
+
+TCP-IP application examples for SAMRH71 device has been updated with the following changes:
+
+* Update examples with NET library v3.11.1.
+* Add an application examples for SAMRH71-TFBGA-EK evaluation kit with VSC8540 PHY.
+
+[Release of NET Applications for SAMRH71 v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_rh71/tree/v3.9.0)
+
+[Release of NET Applications for SAMRH71 v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_rh71/tree/v3.9.0/)
+
 # wireless_thread v1.1.0 Release
 ## 2024/06/06
 
