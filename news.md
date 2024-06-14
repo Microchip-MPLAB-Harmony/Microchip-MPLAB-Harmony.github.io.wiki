@@ -1,3 +1,22 @@
+# Wireless_wifi Release v3.11.0
+## 2024/06/14
+
+This release introduces Harmony driver support for the **WINCS02** device. For WINCS02 device release packages, visit https://www.microchip.com.
+
+**New Features**
+
+- **New part support** - **WINCS02** Wifi Network Controller.
+- Exposes the functionality of WINCS02 device firmware v2.0.
+
+**Known Issues/Limitations**
+
+- WINCS02: Wi-Fi Hotspot limited to channels 1-11, regardless of selected regulatory domain.
+
+**Development Tools**
+
+- [MPLAB® X IDE v6.20](https://www.microchip.com/mplab/mplab-x-ide)
+- [MPLAB® XC32 C/C++ Compiler v4.35](https://www.microchip.com/mplab/compilers)
+
 # Net v3.12.0 Package Update
 ## 2024/06/14
 
@@ -8,25 +27,177 @@ These releases provides supports applications for SAMA7D6 and various bug fixes.
  [SAMA7D6 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sama7d6#readme)
 
 
-### Bug Fixes and Updates
+**Bug Fixes and Updates**
+
 * The release provides the following new features:
-	- GMAC driver support for SAMA7D6.
-	- PHY driver support for LAN8840.
-	
+  - GMAC driver support for SAMA7D6.
+  - PHY driver support for LAN8840.
+
 * The following table provides the list of fixes in the 3.12.0 release:
-	- DHCPS - Lowered the Minimum DHCP Discovery valid packet size
-	- TCPIP Commands - Fixed MISRA C violations
+  - DHCPS - Lowered the Minimum DHCP Discovery valid packet size
+  - TCPIP Commands - Fixed MISRA C violations
 
 [Release of Net v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.12.0)
 
 [Release of Net v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.12.0)
 
+[Release of Net Applications for SAMA7D6 v1.0.0-E1 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0-E1)
 
- [Release of Net Applications for SAMA7D6 v1.0.0-E1 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0-E1)
+[Release of Net Applications for SAMA7D6 v1.0.0-E1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0-E1)
 
- [Release of Net Applications for SAMA7D6 v1.0.0-E1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0-E1)
+# Microchip Graphics Suite (MGS) Harmony Package v3.15.1 and Examples update
+## 2024/06/13
+
+- **Microchip Graphics Suite (MGS) Harmony Package**
+
+Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
+
+* MGS Harmony Graphics Composer
+  * Updated with modernized user interface
+  * Updated new project creation wizard
+  * Added screen tree filter and search capability
+
+* MGS Simulator
+  * Web Mode - Generates Simulated GUI in html
+  * Native Mode - Generates CMake for Simulated GUI debugging on desktop with Visual Studio Code
+
+* Added support of the HSMC peripheral to LCC Driver for SAMRHx Family
+* Added PIC32CZ CA70 Curiosity driver and template support
+* Added SAM A5D29 Curiosity driver and template support
+* Added SAM A7D65 Curiosity driver and template support
+
+**Issues Fixed**
+
+* Composer: Created a new layer at an offset and fixed size but the design view shows the layer at 0,0
+
+**MGS Harmony Composer**
+
+* MGS Harmony Composer v3.0.1 (Windows/Linux)
+
+* For more information about how to user the MGS Harmony Graphics Composer, visit the [MGS Harmony Composer User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/) at Microchip Develop Help.
+
+  **NOTE 1:** MGS Harmony Composer UI/UX modernized for Windows and Linux builds only
+  * MacOS Build version remains at:
+     * Microchip Graphics Composer v1.4.1b
+        * Legato Plugin v2.3.15b
+
+  **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll.
+
+  To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+**MGS Simulator**
+
+* MGS Simulator v1.0.0
+* For information on how to download and use the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
+
+[Release of MGS Harmony v3.15.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.15.1)
+
+[Release of MGS Harmony v3.15.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/tree/v3.15.1)
 
 
+- **MGS Harmony Examples Repositories Added**
+
+[MGS Harmony Graphics Application Examples for SAM A7D65 Family v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a7d65/tree/v1.0.0)
+
+[MGS Harmony Graphics Application Examples for SAM A7D65 Family v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a7d65/tree/v1.0.0)
+
+[MGS Harmony Graphics Application Examples for PIC32CZ CA70 MC70 Family v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca70_mc70/tree/v1.0.0)
+
+[MGS Harmony Graphics Application Examples for PIC32CZ CA70 MC70 Family v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_pic32cz_ca70_mc70/tree/v1.0.0)
+
+# USB v3.13.0 update is now available
+## 2024/06/13
+
+This release brings the following support:
+
+ - USB support for PIC32MZ2051-W1 devices.
+ - USB demos for SAMA5D29 Curiosity Development Board.
+ - USB demos for SAM9X75 Curiosity Development Board
+ - USB Multi-Controller demos for PIC32CK GC01 Curiosity Ultra board
+
+[Release of USB v3.13.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.13.0)
+
+[Release of usb_apps_device v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.7.0)
+
+[Release of usb_apps_host v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.7.0)
+
+[Release of usb_apps_dual_role v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/tree/v3.6.0)
+
+[Release of usb_apps_multi_controller v3.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/tree/v3.6.0)
+
+# CSP v3.19.0 and BSP v3.20.0 update now available
+## 2024/06/13
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+  - SAMA7D65
+  - WBZ451H
+- Enhancements to ADC and PWM PLIBs for Harmony QSpin support
+- Updated TCC PLIB to connect with Time System Service
+- Fixed baudrate issue in DBGU PLIB
+
+[Release of CSP v3.19.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.19.0)
+
+[Release of CSP v3.19.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.19.0)
+
+[Release of BSP v3.20.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/tree/v3.20.0)
+
+[Release of BSP v3.20.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.20.0)
+
+* SAMA7D65 csp and core demo applications are placed in below **GitHub repositories**
+    * [csp_apps_sama7d65](https://github.com/Microchip-MPLAB-Harmony/csp_apps_sama7d65)
+    * [core_apps_sama7d65](https://github.com/Microchip-MPLAB-Harmony/core_apps_sama7d65)
+
+* SAMA7D65 csp and core demo applications are placed in below **Gitee repositories**
+    * [csp_apps_sama7d65](https://gitee.com/Microchip-MPLAB-Harmony/csp_apps_sama7d65)
+    * [core_apps_sama7d65](https://gitee.com/Microchip-MPLAB-Harmony/core_apps_sama7d65)
+
+# MPLAB® Harmony Services Release v1.4.0
+## 2024/06/13
+
+**Features**
+
+* Introduced new set of JSON based Async APIs for reading, writing Symbols and Observing it's events
+* Additionaly added support for Long and Hex Symbols.
+* Added API to reset(clear) user value of symbol(s)
+
+# Wireless Application for RNWF v2.0.0 Update
+## 2024/06/13
+
+The Harmony 3 wireless application for RNWF package is updated with following changes:
+
+**New Features**
+
+- Updated RNWF02 applications with lastest RNWF02 system v2.0.0 features
+- This release includes below applications for SAME54 host with WINCS02 device
+  - Wi-Fi Easy Config
+  - TCP client
+  - TCP Server
+  - Basic cloud demo
+
+[See release notes for Wireless Application for RNWF v2.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_rnwf/release_notes.html)
+
+[See release notes for Wireless Application for RNWF v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_rnwf/blob/v2.0.0/release_notes.md)
+
+# Wireless System for RNWF v2.0.0 Update
+## 2024/06/13
+
+The Harmony 3 wireless system for RNWF package is updated with following changes:
+
+**New Features**
+
+- Updated RNWF02 system services with IPV6, Regulatory domain, low power and Wi-Fi-BT coexistence features
+- This release includes below system services implementation for WINCS02 device
+  - Wi-Fi SystemService
+  - Wi-Fi Provisioning System service
+  - Net System Service
+  - MQTT System service
+
+
+[See release notes for Wireless System for RNWF v2.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_rnwf/release_notes.html)
+
+[See release notes for Wireless System for RNWF v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_rnwf/blob/v2.0.0/release_notes.md)
 
 # NET Applications for SAMRH71 v3.9.0 Update
 ## 2024/06/11
@@ -91,7 +262,7 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
   * Added screen tree filter and search capability
 
 * MGS Simulator
-  * Web Mode - Generates Simulated GUI in html 
+  * Web Mode - Generates Simulated GUI in html
   * Native Mode - Generates CMake for Simulated GUI debugging on desktop with Visual Studio Code
 
 * Added support of the HSMC peripheral to LCC Driver for SAMRHx Family
@@ -100,13 +271,13 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
 * Added SAM A7D65 Curiosity driver and template support
 
 
-### MGS Harmony Composer
+**MGS Harmony Composer**
 
 * MGS Harmony Composer v3.0.0 (Windows/Linux)
 
 * For more information about how to user the MGS Harmony Graphics Composer, visit the [MGS Harmony Composer User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/) at Microchip Develop Help.
 
-### MGS Simulator
+**MGS Simulator**
 
 * MGS Simulator v1.0.0
 
@@ -165,7 +336,7 @@ Harmony 3 Touch package has been updated with the following changes:
 
 Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
 
-### Issues Fixed
+**Issues Fixed**
 
 * Fixed incorrect clipping of label widget damage area
 * GLCD: Make sure layer settings are configurable
@@ -173,12 +344,12 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
 * Fixes MCC lock-up during shutdown
 * Fixes new MGS Harmony project generation with MPLABX 6.20+
 
-### MGS Harmony Composer
+**MGS Harmony Composer**
 
 * Microchip Graphics Composer v1.4.1b
   * Legato Plugin Linux/Windows/Mac Build v2.3.15b
 
-### MGS Simulator Beta Release
+**MGS Simulator Beta Release**
 
 * Updated Harmony components to support the Native mode for **MGS Simulator**
     * For information on how to download and use the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
@@ -204,7 +375,7 @@ This release provides the updated applications for SAMA5D2.
 - **Applications** - The Net application examples are in the product family specific repository:
  [SAMA5D2 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2#readme)
 
-### Bug Fixes and Updates
+**Bug Fixes and Updates**
 * Updated the applications (FreeRTOS projects) for SAMA5D27-XULT which had problem loading the configurations while working with MCC.
 
 [Release of Net Applications for SAMA5D2 v3.11.1 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.1)
@@ -254,7 +425,7 @@ These releases provide various bug fixes and updated applications for PIC32MX, S
 
  [SAM9X60 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60#readme)
 
-### Bug Fixes and Updates
+**Bug Fixes and Updates**
 * GMAC driver
     * Fixed the unstable behaviour after a link loss
     * Fixed the GMAC Descriptor start Address for devices with smaller internal RAM
@@ -269,23 +440,23 @@ These releases provide various bug fixes and updated applications for PIC32MX, S
 
 [Release of Net v3.11.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.11.1)
 
- [Release of Net Applications for PIC32MX v3.9.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32mx/tree/v3.9.0)
+[Release of Net Applications for PIC32MX v3.9.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32mx/tree/v3.9.0)
 
- [Release of Net Applications for SAMA5D2 v3.11.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.0)
+[Release of Net Applications for SAMA5D2 v3.11.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.0)
 
- [Release of Net Applications for SAM9X60 v3.10.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60/tree/v3.10.0)
+[Release of Net Applications for SAM9X60 v3.10.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60/tree/v3.10.0)
 
- [Release of Net Applications for PIC32MX v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32mx/tree/v3.9.0)
+[Release of Net Applications for PIC32MX v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32mx/tree/v3.9.0)
 
- [Release of Net Applications for SAMA5D2 v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.0)
+[Release of Net Applications for SAMA5D2 v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_a5d2/tree/v3.11.0)
 
- [Release of Net Applications for SAM9X60 v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60/tree/v3.10.0)
+[Release of Net Applications for SAM9X60 v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_9x60/tree/v3.10.0)
 
 
 # Harmony Smart Energy G3 v1.0.0 Released
 ## 2024/03/08
 
-## Introduction
+**Introduction**
 
 The Harmony Smart Energy G3 release provides a full implementation of the G3 Hybrid (PLC & RF) communications stack.
 
@@ -304,22 +475,22 @@ Smart Energy repositories contains the code that implements the G3 Stack as defi
   - PLC. Provides abstraction between G3 PLC MAC and Microchip implementation of G3 PLC Driver.
   - RF. Provides abstraction between G3 RF MAC and Microchip implementation of G3 RF Driver.
 
-## Known issues
+**Known issues**
 
 This release relies on some Engineering Releases, and thus example projects require some customization after regeneration.
 See smartenergy_g3_apps Release Notes for more information
 
-  [Release of Harmony smartenergy v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.2.0)
+[Release of Harmony smartenergy v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.2.0)
 
-  [Release of Harmony smartenergy v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.2.0)
+[Release of Harmony smartenergy v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.2.0)
 
-  [Release of Harmony smartenergy_g3 v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.0.0)
+[Release of Harmony smartenergy_g3 v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.0.0)
 
-  [Release of Harmony smartenergy_g3 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.0.0)
+[Release of Harmony smartenergy_g3 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.0.0)
 
-  [Release of Harmony smartenergy_g3_apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.1.0)
+[Release of Harmony smartenergy_g3_apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.1.0)
 
-  [Release of Harmony smartenergy_g3_apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.1.0)
+[Release of Harmony smartenergy_g3_apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.1.0)
 
 # MPLAB® Event Recorder v1.1.0 released
 ## 2024/02/21
@@ -336,13 +507,13 @@ The MPLAB® Event Recorder provides a convenient way of tracing and visualizing 
 Harmony 3 Touch package has been updated with the following changes:
 * Touch Library support has been added for the PIC32MZ2051W104132.
 
-# UI Enhancements
+**UI Enhancements**
 * Improved the Matrix View for Mutual Capacitance pin assignment.
 * Added an option to update all parameters of the same category in the sensor parameters table.
 * Improved visibility of the Horizontal Scrollbar.
 * The lump sensor has been added as the (N+1)th sensor instead of the 0th lump sensor.
 
-# Bug Fixes
+**Bug Fixes**
 * Fixed the bugs related to the Driven Shield configuration for the SAMD21.
 * Fixed the issue with the selection of a 1T surface without gesture option.
 * Fixed the code generation issue with the Boost mode and surface combination.
@@ -350,7 +521,7 @@ Harmony 3 Touch package has been updated with the following changes:
 * Fixed the PIC32CZCA software low power compilation issue.
 * Fixed the Configuration Summary screen for the PIC32CMLE.
 
-# Known Issues
+**Known Issues**
 * Timer based driven shield project may not work for SAM C2x, SAM L22.
 * Compilation error in SAML11 Boost Mode project.
 
@@ -365,21 +536,21 @@ Harmony 3 Touch package has been updated with the following changes:
 
 MPLAB Harmony Graphics Package has been updated with the follow changes:
 
-### New Features
+**New Features**
 
 * Added demo applications featuring the [LVGL library](https://lvgl.io) for SAM D5x/E5x, PIC32MZ DA, SAM9x60 and SAM9x75
 * Added Cut, Copy, & Paste to Microchip Graphics Composer
-	* There are hotkeys for each, as well as new buttons under the Edit menu
+  * There are hotkeys for each, as well as new buttons under the Edit menu
 * Added Undo & Redo to Microchip Graphics Composer
-	* There are hotkeys for both, as well as new buttons under the Edit menu
+  * There are hotkeys for both, as well as new buttons under the Edit menu
 * Added PIC32CX SG Family SPI display driver and template support
 * Added 4-inch 720x720 Waveshare MIPI round display driver support
 * Added RGB332 color mode support for LCC display driver
 
 * Added Harmony components to support the **Microchip Graphics Suite Web Simulator**
-	* **Note:** The MGS Web Simulator is in closed-beta testing until release v3.15.0. Please contact your local Microchip Sales Office or submit a question with [Microchip Client Support and Services](https://www.microchip.com/en-us/support/design-help/client-support-services) if you wish to particapte in the closed-beta testing.
+  * **Note:** The MGS Web Simulator is in closed-beta testing until release v3.15.0. Please contact your local Microchip Sales Office or submit a question with [Microchip Client Support and Services](https://www.microchip.com/en-us/support/design-help/client-support-services) if you wish to particapte in the closed-beta testing.
 
-### Issues Fixed
+**Issues Fixed**
 
 * Fixed a bug where editing Keypad Widget cells would cause a crash.
 * Keypad Widgets are now limited to a maximum of 100x100 cells.
@@ -387,9 +558,9 @@ MPLAB Harmony Graphics Package has been updated with the follow changes:
 * Improved the feel of how Widgets are selected in the Design Window.
 * Added a User Preference to make the design auto-save when clicking the Generate Code button.
 * StringTable bug fixes:
-	* Fixed a bug where importing a StringTable ‘.csv’ file would make the strings in the design disappear.
-	* Fixed various issues with double-quotes and non-ASCII characters.
-	* Fixed a crash that would happen after importing and then attempting to export a StringTable.
+  * Fixed a bug where importing a StringTable ‘.csv’ file would make the strings in the design disappear.
+  * Fixed various issues with double-quotes and non-ASCII characters.
+  * Fixed a crash that would happen after importing and then attempting to export a StringTable.
 * Fixed a bug where pressing Enter after editing an integer property would close the Property Window, rather than commit the value.
 * Updating the Display Size now updates the Design Window checkerboard pattern.
 * Pressing the Up/Down arrows in the Screen Tree no longer deselects the selection each time.
@@ -525,10 +696,10 @@ Fixed Known Issues
 
 This release includes improvements to the **PIC32MZW1** device.
 
-### New Features
+**New Features**
 - Link Time Optimisation enabled in the PIC32MZW1 WLAN library.
 
-### Bug fixes/Improvements(PIC32MZW1 only)
+**Bug fixes/Improvements(PIC32MZW1 only)**
 - Recertification of PIC32MZW1 device with latest library.
 - Addition of WID to enable/disable roaming.
 - Improvements in the autorate algorithm.
@@ -539,10 +710,10 @@ This release includes improvements to the **PIC32MZW1** device.
 - Allow CoEx to be enabled in AP mode.
 - Fix mandatory MISRA issue in the wireless driver.
 
-# WINC: No functionality changes
+**WINC: No functionality changes**
     - Adding Digicert global G2 root certificate.
 
-### Known Issues/Limitations
+**Known Issues/Limitations**
 - Some known WINC1500 MISRA C-2012 Rule 9.1-Mandatory issues in release.
     - driver/winc/drv/driver/nmspi.c(405)	Using uninitialized value "rsp"
     - driver/winc/drv/driver/nmspi.c(327)	Using uninitialized value "tmp[0]"
@@ -557,7 +728,7 @@ This release includes improvements to the **PIC32MZW1** device.
 
 The Harmony 3 wireless application for RNWF package is updated with following changes:
 
-### New Features
+**New Features**
 
 - This release includes below applications for SAME54 host with RNWF02 device
     - **Wi-Fi Easy Config**
@@ -576,7 +747,7 @@ The Harmony 3 wireless application for RNWF package is updated with following ch
 
 The Harmony 3 wireless system for RNWF package is updated with following changes:
 
-### New Features
+**New Features**
 
 - This release includes below system services implementation for RNWF02 device
     - **Wi-Fi SystemService**
@@ -602,17 +773,17 @@ New features added in this release are as follows:
 [Release of wireless services v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_services/tree/v1.0.0)
 
 * OTA service demo application is placed in below **GitHub repository**
-	* [bootloader_apps_ota](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+  * [bootloader_apps_ota](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
 
 * OTA service demo application is placed in below **Gitee repository**
-	* [bootloader_apps_ota](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+  * [bootloader_apps_ota](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
 
 # Bootloader Release v3.7.0 update
 ## 2024/01/12
 
 The Harmony 3 Bootloader package has been updated with the following changes:
 
-### New Features
+**New Features**
 
 - This release adds support for
     - **OTA bootloader with RNBD451 BLE module** for SAM, PIC32C and PIC32M family of 32-bit microcontrollers
@@ -695,11 +866,11 @@ This release includes the PIC32CXBZ2 / WBZ45x device Thread CoAP Application Exa
 
 The 10BASE-T1S package is updated with following changes:
 
-### New Features
+**New Features**
 New features added in this release are as follows:
 - **Added support for LAN867x Rev. C2 and LAN865x. B1**
 
-### Bug Fixes
+**Bug Fixes**
   - Support last version of net v3.11.0 and add settings for enabling SQI-measurement
   - Update LAN867x rev.C1 example projects with latest MPLAB® Harmony package
   - Support last version of net v3.11.0
@@ -735,7 +906,7 @@ The release adds the serial PPP MAC driver.
 
  [PIC32MZ application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32mz#readme)
 
-### Bug Fixes and Updates
+**Bug Fixes and Updates**
 * GMAC driver - Added support for MAC RX/TX Checksum offload feature
 * MAC driver - Added the serial link PPP support as a virtual MAC
 * PHY driver -  Updates for 1000 Mbps negotiation support
