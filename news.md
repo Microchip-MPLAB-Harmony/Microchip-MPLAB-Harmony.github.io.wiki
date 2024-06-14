@@ -1,3 +1,33 @@
+# Net v3.12.0 Package Update
+## 2024/06/14
+
+These releases provides supports applications for SAMA7D6 and various bug fixes.
+
+- **Applications** - The Net application examples are in the product family specific repository:
+
+ [SAMA7D6 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_sama7d6#readme)
+
+
+### Bug Fixes and Updates
+* The release provides the following new features:
+	- GMAC driver support for SAMA7D6.
+	- PHY driver support for LAN8840.
+	
+* The following table provides the list of fixes in the 3.12.0 release:
+	- DHCPS - Lowered the Minimum DHCP Discovery valid packet size
+	- TCPIP Commands - Fixed MISRA C violations
+
+[Release of Net v3.12.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.12.0)
+
+[Release of Net v3.12.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.12.0)
+
+
+ [Release of Net Applications for SAMA7D6 v1.0.0-E1 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0-E1)
+
+ [Release of Net Applications for SAMA7D6 v1.0.0-E1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0-E1)
+
+
+
 # NET Applications for SAMRH71 v3.9.0 Update
 ## 2024/06/11
 
