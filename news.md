@@ -1,3 +1,23 @@
+# MPLAB_DVRT v1.0.0 update now available
+## 2024/06/26
+
+This release introduces DVRT support for Harmony 3 in MPLAB® X. Highlights of this release are:
+
+- DVRT support for following products 
+  - Cortex-M and MIPS based MCUs
+  - ARM926, Cortex-A5 and Cortex-A7 based MPUs
+- Example applications for PIC32MK-MCJ CPRO and SAMD21 XPRO boards
+  - Three applications in total - Two for SAMD21 XPRO board and one for PIC32MK-MCJ CPRO board
+
+[Release of MPLAB_DVRT v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mplab_dvrt/tree/v1.0.0)
+
+[Release of MPLAB_DVRT v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mplab_dvrt/tree/v1.0.0)
+
+* MPLAB_DVRT demo applications are placed in below **GitHub repositories**
+    * [mplab_dvrt apps](https://github.com/Microchip-MPLAB-Harmony/mplab_dvrt)
+
+*NOTE: mplab_dvrt package v1.0.0 is dependent on csp package version v3.19.1*
+
 # Wireless_wifi Release v3.11.0
 ## 2024/06/14
 
