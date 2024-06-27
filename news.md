@@ -1,3 +1,74 @@
+# MPLAB Harmony v3 Quick Docs Package v1.7.0 update
+## 2024/06/28
+
+Following new doc pages are added
+
+- Create a first application on PIC32CM JH01 Microcontrollers using MPLAB Harmony v3 with MCC
+- Create a first application on PIC32CM LSx Microcontrollers using MPLAB Harmony v3 with MCC
+- Create a first application on PIC32CX SG Microcontrollers using MPLAB Harmony v3 with MCC
+- Create a first application on PIC32CZ CAx Microcontrollers using MPLAB Harmony v3 with MCC
+- Arm TrustZone Getting Started Application on PIC32CK SG01 (Cortex-M33) MCUs
+- Low Power Application on PIC32CM LE00 (Cortex M23) MCUs Using MPLAB Harmony v3 Peripheral Libraries
+
+Following doc pages are updated
+
+- Migrated from MHC to MCC and updated links
+  - Getting Started with Middleware on PIC32MZ EF MCUs
+  - Rapid prototyping with Curiosity Nano Evaluation Kit using MPLAB Harmony v3
+  - Getting Started with USB on SAM MCUs Using MPLAB Harmony v3
+  - MPLAB® Harmony v3 SD Card Audio Player/Reader Tutorial
+  - Migrating ASF SAM C21 Application to MPLAB Harmony v3 PIC32CM MC
+  - Migrating a MPLAB Harmony 3 Application from the SAM9X60 EK to SAM9X60 Curiosity
+  - Getting Started with PLIBs on SAM9X60 MPUs
+  - Getting Started with Drivers on SAM C2x MCUs Using FreeRTOS
+  - Getting Started with Drivers on SAM C2x MCUs
+  - Getting Started with Drivers on SAM D21 MCUs Using FreeRTOS
+  - Low Power with PLIBs on SAM D21 MCUs
+  - Getting Started with Drivers on SAM E70/S70/V70/V71 MCUs
+
+- Updated new links and steps
+  - MPLAB Code Configurator Overview with MPLAB Harmony Content
+  - MPLAB Code Configurator (MCC) for Harmony 3 Projects
+  - Create a new MPLAB Harmony v3 project using MCC
+  - Update and Configure an Existing MHC-based MPLAB Harmony v3 Project to MCC-based Project
+  - Create First MPLAB Harmony 3 Project
+  - Create "Hello World" application on PIC MCUs
+  - Create IAR or Keil project using MCC
+  - Create new TrustZone Project
+  - Configure at91bootstrap Second Stage Bootloader to enable QSPI XIP on MPUs
+  - SAM9X60 Configure First Stage Bootloader
+  - Configure the second stage bootloader for SAM9X60 based MPUs
+  - SAMA7G54 Configure First Stage Bootloader
+  - Create first Audio Application
+  - Create first Audio Decoder Application
+  - MPLAB Harmony 3 Audio Overview
+  - Secure Boot on PIC32CM LS60 Curiosity Pro Evaluation Kit using MPLAB Harmony v3
+  - Digit Recognition AI/ML Application on SAM E51 IGAT CURIOSITY EVALUATION KIT Using MPLAB Harmony v3
+  - Getting Started with MPLAB Harmony v3 to Create a Web-Enabled Digital Photo Frame
+  - Application migration from 8-bit AVR to 32-bit SAM D21 MCU
+  - Build MPLAB Harmony v3 project with ARM GCC toolchain in MPLAB X IDE
+  - Migration from MC
+  - MPLAB Harmony v3 Project Migration
+  - Application migration from 8-bit PIC18F to 32-bit SAM D21 MCU
+  - Arm TrustZone Getting Started Application on SAM L11 MCUs
+  - Getting Started with Drivers on SAM E5x MCUs Using FreeRTOS
+  - Getting Started with PLIBs on SAMC2x MCUs
+  - Low Power Application on SAMC2x (Cortex M0+) MCUs Using MPLAB Harmony v3 Peripheral Libraries
+  - Low Power Application on SAM E54 (Cortex M4) MCUs Using MPLAB Harmony v3 Peripheral Libraries
+  - Low Power Application on SAM L10 (Cortex M23) MCUs Using MPLAB Harmony v3 Peripheral Libraries
+  - Low Power Application on SAM L21 (Cortex M0+) MCUs Using MPLAB Harmony v3 Peripheral Libraries
+  - Getting Started with PLIBs on SAM9X60 MPUs
+  - Getting Started with PLIBs on SAMA5D29 MPUs
+  - Getting Started with PLIBs on SAMA7G54 MPUs
+
+For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/quick_docs/blob/master/release_notes.md)
+
+[Release of Quick Docs v1.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/quick_docs/tree/v1.7.0)
+
+[Release of Quick Docs v1.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/quick_docs/tree/v1.7.0)
+
+[Doc Page](https://microchip-mplab-harmony.github.io/quick_docs/)
+
 # MPLAB_DVRT v1.0.0 update now available
 ## 2024/06/26
 
