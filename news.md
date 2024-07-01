@@ -1,17 +1,31 @@
+# Harmony 3 PIC32MK MC Class B package v1.0.0
+## 2024/07/04
+
+This is the initial release to support PIC32MK MCA, MCJ and MCM devices.
+
+[Release of PIC32MK MC Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32mk_mc/tree/v1.0.0)
+
+[Release of PIC32MK MC Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32mk_mc/tree/v1.0.0)
+
 # USB v3.14.0 update is now available
-## 2024/07/02
+## 2024/07/03
 
 This release brings the following support:
 
  - USB support for SAMA7D65 devices.
  - USB demos for SAMA7D65 Early Access Curiosity Board.
- 
+
 [Release of USB v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.14.0)
+
+[Release of USB v3.14.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/tree/v3.14.0)
 
 [Release of usb_apps_device v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.8.0)
 
+[Release of usb_apps_device v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.8.0)
+
 [Release of usb_apps_host v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.8.0)
 
+[Release of usb_apps_host v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.8.0)
 
 # MPLAB Harmony v3 Quick Docs Package v1.7.0 update
 ## 2024/06/28
@@ -89,7 +103,7 @@ For details Refer [Release Notes](https://github.com/Microchip-MPLAB-Harmony/qui
 
 This release introduces DVRT support for Harmony 3 in MPLAB® X. Highlights of this release are:
 
-- DVRT support for following products 
+- DVRT support for following products
   - Cortex-M and MIPS based MCUs
   - ARM926, Cortex-A5 and Cortex-A7 based MPUs
 - Example applications for PIC32MK-MCJ CPRO and SAMD21 XPRO boards
