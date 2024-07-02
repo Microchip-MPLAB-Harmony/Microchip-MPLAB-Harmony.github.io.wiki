@@ -1,3 +1,18 @@
+# USB v3.14.0 update is now available
+## 2024/07/02
+
+This release brings the following support:
+
+ - USB support for SAMA7D65 devices.
+ - USB demos for SAMA7D65 Early Access Curiosity Board.
+ 
+[Release of USB v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.14.0)
+
+[Release of usb_apps_device v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.8.0)
+
+[Release of usb_apps_host v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.8.0)
+
+
 # MPLAB Harmony v3 Quick Docs Package v1.7.0 update
 ## 2024/06/28
 
