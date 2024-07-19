@@ -1,3 +1,19 @@
+# Net v3.12.1 Package Update
+## 2024/07/19
+
+This release provides various **Bug Fixes and Improvements**:
+
+- Fixed the GMAC reference clock selection not working on SAM9X75 
+- Fixed the Missing GMAC interrupts in TCP/IP Configurator->Configuration Summary for SAMA7D6 
+- Fixed the SAM9X7 and SAMA7D6 MAC priority Queue support
+- SNMPv3 USM command updated 
+- Referencing to components' online help from MCC is implemented 
+- Updated the documentation and added the missing sections 
+
+[Release of Net v3.12.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.12.1)
+
+[Release of Net v3.12.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.12.1)
+
 # Harmony 3 PIC32MK MC Class B package v1.0.0
 ## 2024/07/04
 
