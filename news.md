@@ -1,3 +1,98 @@
+# PIC32CXBZ/WBZ45/WBZ451H/PIC32BZ3/WBZ35 Wireless Applications v3.2.0 Release
+## 2024/07/26
+
+**For PIC32CXBZ/WBZ45/WBZ451 High Power Module BLE Application Features**
+- **Added WBZ451 BLE Provisioning service component.
+- **BLE Alert Notification Profile Client
+- **BLE Alert Notification Profile Server
+- **BLE Proximity Monitor
+- **BLE Proximity Reporter
+
+**For PIC32CXBZ/WBZ45/WBZ451 High Power Module Zigbee Application Features**
+- **WBZ451 Zigbee Custom Device type Application**
+- **WBZ451 Zigbee Custom Cluster Server Application**
+- **WBZ451 Zigbee Custom Cluster Client Application**
+- **WBZ451 Zigbee Custom Occupancy Light Clinet Application**
+- **WBZ451 Zigbee Multisensor DeepSleep Application**
+
+**For PIC32CXBZ/WBZ45/WBZ451 High Power Module Thread Application Features**
+- **Added WBZ451 BLE Thread Combo FTD Provisioning and Light application.
+- **Added WBZ451 BLE Thread Combo MTD/MED Provisioning and Light application.
+- **Added WBZ451 BLE Thread Combo MTD/SED Provisioning and Sensor application.
+
+- **Added WBZ451 BLE Thread Combo MTD/MED Provisioning and Light application.
+- **Added WBZ451 BLE 15.4 MAC Combo MTD/SED Provisioning and Sensor application.
+
+- **Regenerated all Thread applications to incorporate Wireless Thread v1.2.0 changes.
+- **Adding Support for WBZ451H high power module.
+- **Thread v1.3.0 Certified library for FTD and MTD with [openthread](https://github.com/Microchip-MPLAB-Harmony/openthread/releases/tag/thread-reference-20230706).
+- **Files generation enhancement of Thread MCC component.
+
+|    Role  |       Library       |    CID   |Thread Specification Version | Platform  |                                                        Openthread Tag                                                     |
+|----------|---------------------|----------|-----------------------------|-----------|---------------------------------------------------------------------------------------------------------------------------|
+|    FTD   | lib-OpenThread_FTD.a|  13A247  |           v1.3.0            |  WBZ451H  | [thread-reference-20230706](https://github.com/Microchip-MPLAB-Harmony/openthread/releases/tag/thread-reference-20230706) |
+|    MTD   | lib-OpenThread_MTD.a|  13A248  |           v1.3.0            |  WBZ451H  | [thread-reference-20230706](https://github.com/Microchip-MPLAB-Harmony/openthread/releases/tag/thread-reference-20230706) |
+
+**For Wireless 15.4 MAC Application Features**
+- **This release includes the PIC32CXBZ2/WBZ45x devices Standalone IEEE 802.15.4 MAC source component.
+- **Adding Support for WBZ451H high power module.
+- **Added WBZ451 BLE MAC Combo FFD Provisioning and Sensor application.
+- **Added WBZ451 BLE MAC Combo RFD Provisioning.
+- **Regenerated all MAC Push Pull applications to incorporate Wireless 15.4 MAC  v1.1.0 changes.
+
+**For Wireless 15.4 PHY Application Features**
+- **This release includes the PIC32CXBZ2/WBZ45x devices Standalone IEEE 802.15.4 PHY Library component.
+- **Adding Support for WBZ451H high power module
+
+**For PIC32CXBZ3/WBZ35 BLE Application Features**
+- **BLE Alert Notification Profile Client
+- **BLE Alert Notification Profile Server
+- **BLE Proximity Monitor
+- **BLE Proximity Reporter
+- **HCI Interface Applications
+
+
+[Wireless PIC32CXBZ2 Applications v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v3.3.0)
+
+[Wireless PIC32CXBZ2 Applications v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz2_wbz45/tree/v3.3.0)
+
+[Wireless PIC32CXBZ3 Applications v1.1.0 in GitHub](https://GitHub.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz3_wbz35/tree/v1.1.0)
+
+[Wireless PIC32CXBZ3 Applications v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz3_wbz35/tree/v1.1.0)
+
+[Wireless PIC32CXBZ System Service v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.6.0)
+
+[Wireless PIC32CXBZ System Service v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.6.0)
+
+[Wireless BLE v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.3.0)
+
+[Wireless BLE v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.3.0)
+
+[Wireless Zigbee v6.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v6.1.0)
+
+[Wireless ZigBee v6.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v6.1.0)
+
+[Wireless PIC32CXBZ Device Support v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.4.0)
+
+[Wireless PIC32CXBZ Device Support v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.4.0)
+
+[Wireless PIC32CXBZ System Service v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.6.0)
+
+[Wireless PIC32CXBZ System Service v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.6.0)
+
+[Release of Wireless Thread v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.2.0)
+
+[Release of Wireless Thread v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.2.0)
+
+[Release of Wireless 15.4 MAC v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/tree/v1.1.0)
+
+[Release of Wireless 15.4 MAC v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/tree/v1.1.0)
+
+[Release of Wireless 15.4 PHY v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.3.0)
+
+[Release of Wireless 15.4 PHY v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.3.0)
+
+
 # Net v3.12.1 Package Update
 ## 2024/07/19
 
