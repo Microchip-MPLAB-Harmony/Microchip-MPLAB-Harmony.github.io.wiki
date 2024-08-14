@@ -1,3 +1,27 @@
+# NET v3.12.2 and net_apps_sam_9x7 v3.2.0 package updates
+## 2024/08/16
+
+The NET v3.12.2 release provides various **Bug Fixes and Improvements**:
+- Board-specific skew settings implementation for LAN8840 PHY driver
+- Updated the UDP socket Rx and Tx limits
+- Increased GMAC DMA burst size for SAM9X7 GMAC driver to Max
+- Documentation: Updated the 'Network Metrics' page
+
+The net_apps_sam_9x7 v3.2.0 release provides **New Features** and various **Bug Fixes/Improvements**:
+- Added demo applications for SAM9X75 Curiosity Board.
+- Fixed the wolfSSL+FreeRTOS demos to work with secure port 443.
+- IPERF throughput improvement.
+- Updated demo documentation and included SAM9X75 Curiosity.
+
+[Release of NET v3.12.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.12.2)
+
+[Release of NET v3.12.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.12.2)
+
+[Release of net_apps_sam_9x7 v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/tree/v3.2.0)
+
+[Release of net_apps_sam_9x7 v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/tree/v3.2.0)
+
+
 # PIC32CXBZ/WBZ45/WBZ451H/PIC32BZ3/WBZ35 Wireless Applications v3.2.0 Release
 ## 2024/07/26
 
