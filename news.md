@@ -1,3 +1,62 @@
+# Microchip Graphics Suite (MGS) Harmony Package v3.15.2 and Examples update
+## 2024/09/10
+
+- **Microchip Graphics Suite (MGS) Harmony Package**
+
+Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
+
+**Issues Fixed**
+* MGS Harmony Graphics Composer
+ * Pan/Zoom issues in Screen Designer
+ * Updated splash screen logo to have trademark ®
+ * Fixed widget Crash
+ * Fixed crash where selecting a widget from the toolbox and then selecting it again in the Screen Tree, before placing it, would cause a crash
+ * String manager theme-color issues
+ * Docks in Composer look wrong during 1st initialization
+ * Various cosmetic fixes
+
+* MGS Simulator
+ * Fixes layer parity check
+ * Fixes an error to notify users about layer count inequality
+
+* XLCDC Peripheral for SAM9x75 and SAMA7D65 devices
+ * Fixes Canvas integration issues
+ * HEO Layer scaling issues
+ * RGB565 color issues
+ * YrBrCr display issues
+
+**MGS Harmony Composer**
+
+* MGS Harmony Composer v3.0.8 (Windows/Linux)
+
+* For more information about how to user the MGS Harmony Graphics Composer, visit the [MGS Harmony Composer User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/) at Microchip Develop Help.
+
+  **NOTE 1:** MGS Harmony Composer UI/UX modernized for Windows and Linux builds only
+  * MacOS Build version remains at:
+     * Microchip Graphics Composer v1.4.1b
+        * Legato Plugin v2.3.15b
+
+  **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll.
+
+  To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+**MGS Simulator**
+
+* MGS Simulator v1.1.0
+* For information on how to download and use the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
+
+[Release of MGS Harmony v3.15.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.15.2)
+
+[Release of MGS Harmony v3.15.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/tree/v3.15.2)
+
+
+- **MGS Harmony Examples Repositories Added**
+
+[MGS Harmony Graphics Application Examples for SAM9x75 Family v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x7/tree/v3.2.0)
+
+[MGS Harmony Graphics Application Examples for SAM9x75 Family v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_9x7/tree/v3.2.0)
+
+
 # NET v3.12.2 and net_apps_sam_9x7 v3.2.0 package updates
 ## 2024/08/16
 
