@@ -1,3 +1,26 @@
+# Harmony Smart Energy G3 v1.0.1 Released
+## 2024/09/19
+
+The Smart Energy G3 v1.0.1 release provides various **Fixes and updates**:
+- Added missing parameter on Embedded RF Sniffer function.
+- Added missing parenthesis on Embedded PLC Sniffer function.
+- Restored FreeRTOS folder on RTOS-based projects.
+- Applications updated to use the code from new releases of dependent Harmony 3 modules.
+- Documentation updated to fix image corruption issues.
+
+[Release of Smart Energy v1.2.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.2.1)
+
+[Release of Smart Energy G3 v1.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.0.1)
+
+[Release of Smart Energy G3 Apps v1.1.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.1.1)
+
+[Release of Smart Energy v1.2.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/tree/v1.2.1)
+
+[Release of Smart Energy G3 v1.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3/tree/v1.0.1)
+
+[Release of Smart Energy G3 Apps v1.1.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/tree/v1.1.1)
+
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.15.3 and Examples update
 ## 2024/09/13
 
