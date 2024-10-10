@@ -1,3 +1,27 @@
+# NET v3.12.3 and net_apps_sama7d6 v1.0.0 package updates
+## 2024/10/10
+
+The NET v3.12.3 release provides various **Bug Fixes and Improvements**:
+- Improved the board-specific skew settings implementation for LAN8840 PHY driver
+- Fixed the IPv6 fragmentation assembly issue
+- Fixed the transmit failure issue when GMAC Priority Queue is enabled
+- Fixed the exception when Priority Queues are enabled
+- Fix for socket remote bind last used address
+- React version of Net Manager(TCP/IP Configurator) has been implemented
+
+The net_apps_sama7d6 v1.0.0 release provides **New Features** and **Bug Fixes/Improvements**:
+- Added demo applications for SAMA7D65 Curiosity Board
+- Documentation updates
+
+[Release of NET v3.12.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.12.3)
+
+[Release of NET v3.12.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.12.3)
+
+[Release of net_apps_sama7d6 v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0)
+
+[Release of net_apps_sama7d6 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0)
+
+
 # Harmony Smart Energy G3 v1.0.1 Released
 ## 2024/09/19
 
