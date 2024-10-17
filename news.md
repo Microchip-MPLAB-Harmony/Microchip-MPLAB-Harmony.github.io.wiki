@@ -1,3 +1,58 @@
+# Wireless Application for PIC32MZW1/WFI32 v3.9.1 Update
+## 2024/10/18
+
+These releases provide various bug fixes and updated applications for PIC32MZW1 and WFI32.
+
+**New Features**
+
+- Migrated all the applications with latest "wireless_wifi" driver v3.11.1
+
+**Bug Fixes and Improvements**
+
+- Weather Client Application : Updated the format of city name and increased the receive buffer size as per the new updates in server API end.
+
+- OTA Bootloader : Updated the bootloader files for updating the boot address into boot control region.
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.1 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_pic32mzw1_wfi32e01/release_notes.html)
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32mzw1_wfi32e01/blob/v3.9.1/release_notes.md)
+
+# Wireless System for PIC32MZW1/WFI32 v3.9.1 Update
+## 2024/10/17
+
+These releases provide various bug fixes and updated services for PIC32MZW1 and WFI32.
+
+Wireless System for PIC32MZW1/WFI32 v3.9.1 Update
+
+**Bug Fixes and Improvements**
+
+- [Wi-Fi] Added support to retrive the IP address after "Forget Network"
+
+- [WebSocket] Removed the dependency of "string.h" for using compiler XC32 v4.45
+
+- [OTA] Removed the dependency of Wi-Fi Service
+
+- [Wi-Fi] Updated the system service to resolve the mismatch in security type
+
+- [MQTT] Updated the system service to resolve the issue with the generation of application code.
+
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.1 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_pic32mzw1_wfi32e01/release_notes.html)
+
+[See release notes for Wireless System for PIC32MZW1/WFI32 v3.9.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32mzw1_wfi32e01/blob/v3.9.1/release_notes.md)
+
+# Wireless Application for WINC3400 v3.7.0 Update
+## 2024/10/17
+
+**New Features**
+
+- Migrated all the host applications with latest "wireless_wifi" driver v3.11.1
+
+
+[Release of Wireless Application WINC3400 v3.7.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.1)
+
+[Release of Wireless Application WINC3400 v3.7.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.1)
+
 # NET v3.12.3 and net_apps_sama7d6 v1.0.0 package updates
 ## 2024/10/16
 
@@ -20,7 +75,6 @@ The net_apps_sama7d6 v1.0.0 release provides **New Features** and **Bug Fixes/Im
 [Release of net_apps_sama7d6 v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0)
 
 [Release of net_apps_sama7d6 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sama7d6/tree/v1.0.0)
-
 
 # Harmony Smart Energy G3 v1.0.1 Released
 ## 2024/09/19
@@ -264,12 +318,12 @@ The net_apps_sam_9x7 v3.2.0 release provides **New Features** and various **Bug 
 
 This release provides various **Bug Fixes and Improvements**:
 
-- Fixed the GMAC reference clock selection not working on SAM9X75 
-- Fixed the Missing GMAC interrupts in TCP/IP Configurator->Configuration Summary for SAMA7D6 
+- Fixed the GMAC reference clock selection not working on SAM9X75
+- Fixed the Missing GMAC interrupts in TCP/IP Configurator->Configuration Summary for SAMA7D6
 - Fixed the SAM9X7 and SAMA7D6 MAC priority Queue support
-- SNMPv3 USM command updated 
-- Referencing to components' online help from MCC is implemented 
-- Updated the documentation and added the missing sections 
+- SNMPv3 USM command updated
+- Referencing to components' online help from MCC is implemented
+- Updated the documentation and added the missing sections
 
 [Release of Net v3.12.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.12.1)
 
