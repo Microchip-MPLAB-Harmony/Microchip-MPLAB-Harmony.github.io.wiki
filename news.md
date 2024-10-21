@@ -1,5 +1,27 @@
+# Touch Host Driver Apps v1.0.0 Release
+## 2024/11/22
+
+The touch_host_driver_apps v1.0.0 release provides **New Features**:
+- Applications for MTCH2120 are included
+- AT42QT1110 and AT42QT2120 applications are rebuilt with MISRA C compliant Touch Host Driver repository v1.1.0
+
+[Release of touch_host_driver_apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_host_driver_apps/tree/v1.0.0)
+
+[Release of touch_host_driver_apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_host_driver_apps/tree/v1.0.0)
+
+# Touch Host Driver v1.1.0 Release
+## 2024/11/22
+
+The touch_host_driver v1.1.0 release provides **New Features**:
+- Host Driver support for MTCH2120 is included
+- MPLAB Touch Plugin for MTCH2120 is included
+
+[Release of touch_host_driver v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_host_driver/tree/v1.1.0)
+
+[Release of touch_host_driver v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_host_driver/tree/v1.1.0)
+
 # X2C package v1.5.0 update
-## 2023/09/01
+## 2024/11/08
 
 MPLAB® Harmony X2C package is updated with following changes:
 * Revised naming conventions: "X2CScope" is now "X2Cscope" and "X2C Model" is now "X2Cmodel"
@@ -21,7 +43,7 @@ MPLAB® Harmony Motor Control package has been been updated with following chang
 * Position control is now available for SAME5x, SAME7x, SAMRH707, and PIC32MK MCM/MCA devices
 * Added a new example project using PIC32MK MCM for Field Oriented Control (FOC) with single shunt current reconstruction.
 * New example project using PIC32CM MC for sensorless block commutation (BC).
-* Added MCLV-48V-300W based example projects 
+* Added MCLV-48V-300W based example projects
 
 [Release of motor_control v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.11.0)
 
