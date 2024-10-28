@@ -1,3 +1,14 @@
+# Net Apps SAM9X7 v3.3.0 Package Update
+## 2024/10/28
+
+This release provides **New Features** and **Improvements/Bug Fixes**:
+- Added demo applications for SAM9X75 Curiosity Board
+- Updated demo documentation
+
+[Release of net_apps_sam_9x7 v3.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/tree/v3.3.0)
+
+[Release of net_apps_sam_9x7 v3.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_9x7/tree/v3.3.0)
+
 # Wireless Application for PIC32MZW1/WFI32 v3.9.1 Update
 ## 2024/10/18
 
