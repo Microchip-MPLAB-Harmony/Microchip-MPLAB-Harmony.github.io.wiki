@@ -1226,7 +1226,7 @@ The Harmony 3 wireless system for RNWF package is updated with following changes
 ## 2024/01/12
 
 The Harmony 3 wireless services package is updated with following changes:
-### New Features
+**New Features**
 New features added in this release are as follows:
 -  ** OTA service with RNBDxxx BLE module** for SAM, PIC32C and PIC32M family of 32-bit microcontrollers**
 
@@ -1658,12 +1658,12 @@ This release includes the PIC32CXBZ2 / WBZ45x device Zigbee and BLE SW stacks an
 # Wireless RNBD v2.0.0 update
 ## 2023/09/27
 
-### New Features
+**New Features**
  - Added the wireless capability for RNBD to support HOST OTA DFU
  - Added the event handlers support for OTA_REQ
  - Added the Payload buffer size selection under the RNBD Dependency
 
-### Bug Fixes
+**Bug Fixes**
  - Added the new api to send command and receive response from rnbd
  - Updated other existing api's with newly added send command receive response api
  - RNBD Interface file folder is moved under default peripheral section
@@ -1888,7 +1888,7 @@ This releases provide EA support for PIC32CK_SG_GC.
 - **Applications** - The Net application examples are in the product family specific repository:
  [PIC32CK_SG_GC application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc#readme)
 
-### Updates
+** Updates **
 * Provided support for the PIC32CK_SG_GC family.
 
 [Release of Net Applications for PIC32CK_SG_GC v3.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32ck_sg_gc/tree/v3.0.0)
@@ -1903,7 +1903,7 @@ These releases provide various bug fixes and some additions for G3-PLC support.
 - **Applications** - The Net application examples are in the product family specific repository:
  [PIC32CX_SG41 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41#readme)
 
-### Bug Fixes and Updates
+** Bug Fixes and Updates **
 * GMAC driver - iperf throughput improvement
 * UDP - Fixed the UDP socket matching to use the correct type of the destination address
 * IPv6 - Added G3 ADP MAC interface and G3-PLC support
@@ -1921,7 +1921,7 @@ These releases provide various bug fixes and some additions for G3-PLC support.
 
 This release includes additions and improvements to the **PIC32MZW1 and WINC** devices.
 
-### New Features
+** New Features **
 
 - PIC32MZW1:
     - Enterprise - support EAP-TTLSv0/MSCHAPv2 method.
@@ -1930,7 +1930,7 @@ This release includes additions and improvements to the **PIC32MZW1 and WINC** d
     - Support for WiFI/BT Co-existence.
     - STA/AP mode code optimisations for reduced code size.
 
-### Bug fixes
+**Bug fixes**
 
 - WINC: Fix for GPIO interrupts using incorrect callback function.
 - WINC: Fix corrupted variable when calling WDRV_WINC_SSLRetrieveCert().
@@ -2054,7 +2054,7 @@ These releases bring support for new parts and improvements, in addition to bug 
 - **Applications** - The Net application examples are in the product family specific repository:
  [PIC32CX_SG41 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cx_sg41#readme)
 
-### New Features
+** New Features **
 * PHY driver support for LAN9354, LAN8770
 * MCC net plugin support for the PIC32CX_SG41 configuration
 * GMAC driver support for PIC32CX_SG41
@@ -2072,10 +2072,10 @@ These releases bring support for new parts and improvements, in addition to bug 
 ## 2023/07/13
 
 The 10BASE-T1S package is updated with following changes:
-### New Features
+** New Features **
   - Added support for LAN867x Rev. C1
 
-### Bug Fixes
+** Bug Fixes **
   - Added mask to indirect read registers for LAN865x Rev. B0
 
 [Release of net_10base_t1s v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.3.0)
@@ -2123,7 +2123,7 @@ These releases bring support for new parts and many improvements, in addition to
 
 Graphics Application Examples for PIC32 CM LE LS Family has been added with the following changes:
 
-### New Features
+** New Features **
 
 New features added in this release are as follows:
 
@@ -2150,7 +2150,7 @@ The 10BASE-T1S package is updated with following changes:
 
 This Harmony Net release updates the Net package documentation
 
-### New Features
+** New Features **
 * Documentation update and addition of the 'Create your first TCP/IP Application'
 
 [Release of Net v3.9.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/releases/tag/v3.9.2)
@@ -2204,11 +2204,11 @@ Please refer to the Microchip LAN865x product websites for more information:
 - [LAN8650](https://www.microchip.com/en-us/product/lan8650)
 - [LAN8651](https://www.microchip.com/en-us/product/lan8651)
 
-### New Features
+**New Features**
 * Support for the LAN865x 10BASE-T1S Ethernet MAC-PHY product family
 * Bare-metal and FreeRTOS example applications supporting LAN865x
 
-### Bug Fixes
+**Bug Fixes**
 * Fix code generation fails with net v3.9.0
 
 [Release of net_10base_t1s v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_10base_t1s/releases/tag/v1.2.0)
@@ -2240,7 +2240,7 @@ New TCP/IP application examples are available for SAM9X75 device in this release
 
 This Harmony Net release added support for the LAN865x 10BASE-T1S and client certificates API.
 
-### New Features
+**New Features**
 * Support for the LAN865x 10BASE-T1S
 * Added support for the VSC8540 Ethernet PHY
 * Added Support for "More Client Certificates" in the NetPres MCC component
@@ -2280,7 +2280,7 @@ MPLAB Harmony wireless_system_pic32cxbz_wbz package has been updated with the fo
 ## 2023/03/10
 This release includes support for the SAMA5D27 device support.
 
-### New Features
+**New Features**
 
 - WINC1500: Enhance socket mode application for SAMA5D27 device.
 
@@ -2292,7 +2292,7 @@ This release includes support for the SAMA5D27 device support.
 ## 2023/03/10
 This release includes support for the SAMA5D27 device support.
 
-### New Features
+**New Features**
 
 - WINC3400: Enhance socket mode application for SAMA5D27 device.
 
@@ -2305,19 +2305,19 @@ This release includes support for the SAMA5D27 device support.
 
 This release includes improvements to the WINC serial bridge application to support SAMA5D27 host.
 
-### New Features
+**New Features**
 
 - WINC: Enhance serial bridge application to support SAMA5D27.
 
-### Note: WINC FW version is same as previous major release v3.7.0.
-###    - WINC1500(v19.7.7) & WINC3400(v1.4.4)
+Note: WINC FW version is same as previous major release v3.7.0.
+  - WINC1500(v19.7.7) & WINC3400(v1.4.4)
 
-### Bug fixes
+**Bug fixes**
 - WINC: WINC Harmony driver leaves WINC device enabled on de-initialisation .
 - WINC: WINC Harmony driver does not close DRV_SPI on de-initialisation.
 - WINC: Serial bridge fails on SAMA5D27 if firmware is 19.5.4.
 
-### Known Issues/Limitations
+**Known Issues/Limitations**
 
 - WINC MISRA warnings/false positives(same as previous releases):
     - driver/winc/drv/driver/m2m_wifi.c(1039) 	644 	9.1 	Variable 'strNetworkId' (line 1030) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
@@ -2325,14 +2325,14 @@ This release includes improvements to the WINC serial bridge application to supp
     - driver/winc/drv/driver/nmspi.c(928) 	644 	9.1 	Variable 'tmpBuf' (line 905) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
     - driver/winc/drv/socket/socket.c(574) 	644 	9.1 	Variable 'pstrSock' (line 535) may not have been initialized [MISRA 2012 Rule 9.1, mandatory]
 
-### Development Tools(applicable for WINC only)
+**Development Tools(applicable for WINC only)**
 
 - [MPLAB® X IDE v6.05](https://www.microchip.com/mplab/mplab-x-ide)
 - MPLAB® X IDE plug-ins:
   - [MPLAB® Code Configurator (MCC) v5.1.17](https://www.microchip.com/en-us/tools-resources/configure/mplab-code-configurator)
 - [MPLAB® XC32 C/C++ Compiler v4.20](https://www.microchip.com/mplab/compilers)
 
-### Development Tools(applicable for PIC32MZW1 only)
+**Development Tools(applicable for PIC32MZW1 only)**
 
 - [MPLAB® X IDE v6.00](https://www.microchip.com/mplab/mplab-x-ide)
 - MPLAB® X IDE plug-ins:
@@ -2484,7 +2484,7 @@ Harmony 3 Touch package has been updated with the following changes:
 
 This Harmony Net release added Beta support for the PIC32CZ_CA platform.
 
-### New Features
+**New Features**
 * Beta support for PIC32CZ_CA platform
 * New demo applications for SAM9X60 and SAMA5D2 platforms
 * All released applications have been migrated to MCC and to the Net Plugin (beta)
@@ -2605,7 +2605,7 @@ Harmony 3 Touch Apps package has been updated following changes:
 
 The Harmony 3 Bootloader package has been updated with the following changes:
 
-### New Features
+**New Features**
 
 - This release adds support for
     - **I2C bootloader** for PIC32M family of 32-bit microcontrollers.
@@ -2792,7 +2792,7 @@ This release includes the PIC32CXBZ2 / WBZ45x device Zigbee stack and PIC32CXBZ 
 
 This release includes additions and improvements to the **PIC32MZW1 and WINC** devices.
 
-### New Features
+**New Features**
 
 - WINC: Consider Subject Alternative Names when verifying TLS server name.
 - WINC: Adds support for WINC1500 FW v19.7.7.
@@ -2804,7 +2804,7 @@ This release includes additions and improvements to the **PIC32MZW1 and WINC** d
 - PIC32MZW1: (WPA3) Add support for Hash-to-element and Transition Disable.
 - PIC32MZW1: 3.7.0 version of the release is WFA certified.
 
-### Bug fixes
+**Bug fixes**
 - WINC1500: Fix AP mode connection instability.
 - WINC1500: Fixed handling of source address when forwarding ARP packets out from the host.
 - WINC1500: Fix to ignore unknown OUI in message 3 of 4-way handshake.
@@ -2817,7 +2817,7 @@ This release includes additions and improvements to the **PIC32MZW1 and WINC** d
 - PIC32MZW1: WiFi driver open/close resets state and loses sync with firmware.
 - PIC32MZW1: RegDomain name used as part of WDRV_PIC32MZW_RegDomainSet() supports limited customization.
 
-### Known Issues/Limitations
+**Known Issues/Limitations**
 - PIC32MZW1: Occasional non-fragmented frames treated as fragments.
 - WINC1500: The WINC15x0 cannot handle two simultaneous TLS handshakes, due to memory constraints.
 - WINC3400: The AP initiated group rekey process sometimes fails when the WINC is processing a high volume of receive traffic.
@@ -2900,7 +2900,7 @@ This release includes the PIC32CXBZ2 / WBZ45x device BLE stack and PIC32CXBZ Sys
 
 Audio Demo Applications have been updated with a new application.
 
-### New Features
+**New Features**
 
 This release adds support for SAM G55 Audio Curiosity Development Board.
 * A simple audio tone generator application is added
@@ -2914,7 +2914,7 @@ This release adds support for SAM G55 Audio Curiosity Development Board.
 
 Graphics Application Examples for SAM A5D2 Family has been updated with the following changes:
 
-### New Features
+**New Features**
 
 New features added in this release are as follows:
 
@@ -3032,7 +3032,7 @@ MPLAB® Harmony USB package have been updated to include the following features:
 
 This Harmony Net release migrated all demos to configuration using MCC.
 
-### New Features
+**New Features**
 * Migration of select applications to the Net Plugin (**beta**)
 * Added configuration help for all modules and drivers
 * DHCP Server V2 (**beta**):
@@ -3241,7 +3241,7 @@ These releases bring support for a new part and some bug fixes:
 
 Graphics Application Examples for SAM 9x60 Family has been updated with the following changes:
 
-### New Features
+**New Features**
 
 New features added in this release are as follows:
 
@@ -3661,7 +3661,7 @@ As with the Release v3.7.3 this release uses updated MAC drivers to work with th
 **Regular Harmony networking demos should use the previous v3.7.2 release!**
 Complete testing with the new allocation scheme will be part of the net v3.8.0 release.
 
-### New Features
+**New Features**
 * IPv4 routing:
     - Added dynamic routing API.
     - Allowed internal routing of broadcast packets with source IP address == 0.
