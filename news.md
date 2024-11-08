@@ -1,3 +1,15 @@
+# X2C package v1.5.0 update
+## 2023/09/01
+
+MPLAB® Harmony X2C package is updated with following changes:
+* Revised naming conventions: "X2CScope" is now "X2Cscope" and "X2C Model" is now "X2Cmodel"
+* Updated X2Cscope libraries for enhanced performance and stability
+* Streamlined X2Cmodel development process for improved efficiency
+
+[Release of X2C v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/x2c/tree/v1.5.0)
+
+[Release of X2C v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/x2c/tree/v1.5.0)
+
 # Motor Control package v3.11.0 update
 ## 2024/11/08
 
