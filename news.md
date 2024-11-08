@@ -1,3 +1,50 @@
+# Motor Control package v3.11.0 update
+## 2024/11/08
+
+MPLAB® Harmony Motor Control package has been been updated with following changes:
+* Motor Module GUI Update in QSpin
+* Enhanced graphical interface for improved usability and efficiency.
+* Revised and extended module documentation for better clarity
+* Added support for SAMC2x, PIC32CM MC, and SAMRH707 devices in QSpin
+* Position control is now available for SAME5x, SAME7x, SAMRH707, and PIC32MK MCM/MCA devices
+* Added a new example project using PIC32MK MCM for Field Oriented Control (FOC) with single shunt current reconstruction.
+* New example project using PIC32CM MC for sensorless block commutation (BC).
+* Added MCLV-48V-300W based example projects 
+
+[Release of motor_control v3.11.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.11.0)
+
+[Release of motor_control v3.11.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/motor_control/tree/v3.11.0)
+
+Motor control demo applications repositories:
+
+[Release of mc_apps_pic32mk v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/tree/v3.5.0)
+
+[Release of mc_apps_pic32mk v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32mk/tree/v3.5.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/tree/v3.5.0)
+
+[Release of mc_apps_sam_d5x_e5x v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_d5x_e5x/tree/v3.5.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/tree/v3.5.0)
+
+[Release of mc_apps_sam_e7x_s7x_v7x v3.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_e7x_s7x_v7x/tree/v3.5.0)
+
+[Release of mc_apps_sam_rh707 v3.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh707/tree/v3.4.0)
+
+[Release of mc_apps_sam_rh707 v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh707/tree/v3.4.0)
+
+[Release of mc_apps_sam_rh71 v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/tree/v3.4.0)
+
+[Release of mc_apps_sam_rh71 v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_rh71/tree/v3.4.0)
+
+[Release of mc_apps_sam_c2x v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/tree/v3.4.0)
+
+[Release of mc_apps_sam_c2x v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/tree/v3.4.0)
+
+[Release of mc_apps_pic32cm_mc v3.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/tree/v3.4.0)
+
+[Release of mc_apps_pic32cm_mc v3.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/mc_apps_pic32cm_mc/tree/v3.4.0)
+
 # Net Apps SAM9X7 v3.3.0 Package Update
 ## 2024/10/28
 
