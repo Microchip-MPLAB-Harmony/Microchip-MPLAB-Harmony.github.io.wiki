@@ -1,3 +1,38 @@
+# CSP v3.20.0, Core v3.14.0 and BSP v3.21.1 update now available
+## 2024/12/03
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+  - PIC32CM-GC/SG family of devices
+  - PIC32CX-BZ6 and WBZ653 family of devices
+  - PIC32CZ-CA70 family of devices
+- **New features, enhancements and bug fixes**
+    - Added MCC help for all the CSP modules. Right click on MCC configuration option of CSP component will open the relevant online datasheet page.
+    - SMBUS mode support in I2C Plib for PIC32M devices
+    - TSENS Plib support for SAMC21 and PIC32CM-MC devices
+    - Added LIN mode support in UART Plib for SAM SAM E7X/S7X/V7X devices
+    - ISO7816 Smart Card mode support in SERCOM Plib
+    - Updated SMC PLIB and NAND FLASH driver to support the SAMA5D2, SAMA7G54 and SAMA7D65 devices
+    - FreeRTOS support updated to the latest V11.1.0 with FreeRTOS-Kernel repository
+    - Updated LittleFS support to the latest version v2.9.3
+    - Added SDIO protocol support in SDMMC driver
+    - Added MPU mode support in FreeRTOS for Cortex-M4 devices, It allows application tasks to create restricted tasks
+    - Added support for creation of application tasks using static memory in FreeRTOS
+    - Other Bug fixes and enhancements
+
+[Release of CSP v3.20.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.20.0)
+
+[Release of CSP v3.20.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.20.0)
+
+[Release of Core v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.14.0)
+
+[Release of Core v3.14.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/tree/v3.14.0)
+
+[Release of BSP v3.21.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/tree/v3.21.1)
+
+[Release of BSP v3.21.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.21.1)
+
 # Touch Host Driver Apps v1.0.0 Release
 ## 2024/11/22
 
