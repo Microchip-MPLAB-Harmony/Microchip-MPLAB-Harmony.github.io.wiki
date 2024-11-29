@@ -33,6 +33,46 @@ These releases bring support for new parts and many improvements, in addition to
 
 [Release of BSP v3.21.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.21.1)
 
+# Wireless Application for RNWF v3.0.0 Update
+## 2024/12/03
+
+The Harmony 3 wireless application for RNWF package is updated with following changes:
+
+**New Features**
+
+- Updated RNWF02 and WINCS02 applications with lastest wireless system rnwf v3.0.0 features
+- Updated WINCS02 applications with latest wireless wifi v3.12.0 wifi driver
+- This release includes below applications for SAME54 host with WINCS02 device
+  - TLS Client
+  - Azure cloud demo
+- This release includes below applications for SAM 9x75 host with WINCS02 device
+  - Wi-Fi Soft AP
+  - Wi-Fi Iperf
+
+
+[See release notes for Wireless Application for RNWF v3.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_rnwf/release_notes.html)
+
+[See release notes for Wireless Application for RNWF v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_rnwf/blob/v3.0.0/release_notes.md)
+
+# Wireless System for RNWF v3.0.0 Update
+## 2024/12/03
+
+The Harmony 3 wireless system for RNWF package is updated with following changes:
+
+**New Features**
+
+- Updated RNWF02 and WINCS02 system services with MQTT v5.0 features
+- This release includes below system services implementation for WINCS02 device with SAM 9x75 Host
+  - Wi-Fi System Service
+  - Wi-Fi Provisioning System service
+  - Net System Service
+  - MQTT System service
+
+
+[See release notes for Wireless System for RNWF v3.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_rnwf/release_notes.html)
+
+[See release notes for Wireless System for RNWF v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_rnwf/blob/v3.0.0/release_notes.md)
+
 # Touch Host Driver Apps v1.0.0 Release
 ## 2024/11/22
 
