@@ -1,3 +1,74 @@
+# Wireless_wifi Release v3.12.0
+## 2024/12/03
+
+This release includes improvements for the WINCS02 device. For WINCS02 device release packages, visit https://www.microchip.com.
+New Features
+
+    WINCS02: Support for FreeRTOS.
+    WINCS02: Option for Sockets to be used in a non-Berkeley style.
+    WINCS02: Expose new v3.0 functionality of WINCS02 device firmware, including:
+        Over-The-Air upgrade.
+        Storage and retrieval of device configuration.
+        TLS Server mode.
+        Layer 2 Bypass mode.
+
+Bug fixes/Improvements
+
+    WINCS02: Fixed Wi-Fi Hotspot channel map so that it is determined by selected regulatory domain.
+    WINCS02: Fixed reporting of association RSSI information.
+    WINCS02: Fixed stall on writing to Sockets in low memory conditions.
+    WINCS02: Added support for MQTT properties.
+    WINCS02: Added control to enable/disable Roaming.
+    WINCS02: Added control to modify Management Frame Protection setting.
+
+Known Issues/Limitations
+
+    WINCS02: Unable to receive on sockets configured to be part of a multicast group.
+
+Development Tools
+
+    MPLAB® X IDE v6.20
+    MPLAB® XC32 C/C++ Compiler v4.45
+
+# Wireless Application for RNWF v3.0.0 Update
+## 2024/12/03
+
+The Harmony 3 wireless application for RNWF package is updated with following changes:
+
+**New Features**
+
+- Updated RNWF02 and WINCS02 applications with lastest wireless system rnwf v3.0.0 features
+- Updated WINCS02 applications with latest wireless wifi v3.12.0 wifi driver
+- This release includes below applications for SAME54 host with WINCS02 device
+  - TLS Client
+  - Azure cloud demo
+- This release includes below applications for SAM 9x75 host with WINCS02 device
+  - Wi-Fi Soft AP
+  - Wi-Fi Iperf
+
+[See release notes for Wireless Application for RNWF v3.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_rnwf/release_notes.html)
+
+[See release notes for Wireless Application for RNWF v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_rnwf/blob/v3.0.0/release_notes.md)
+
+# Wireless System for RNWF v3.0.0 Update
+## 2024/12/03
+
+The Harmony 3 wireless system for RNWF package is updated with following changes:
+
+**New Features**
+
+- Updated RNWF02 and WINCS02 system services with MQTT v5.0 features
+- This release includes below system services implementation for WINCS02 device with SAM 9x75 Host
+  - Wi-Fi System Service
+  - Wi-Fi Provisioning System service
+  - Net System Service
+  - MQTT System service
+
+
+[See release notes for Wireless System for RNWF v3.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_rnwf/release_notes.html)
+
+[See release notes for Wireless System for RNWF v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_rnwf/blob/v3.0.0/release_notes.md)
+
 # CSP v3.20.0, Core v3.14.0 and BSP v3.21.1 update now available
 ## 2024/12/03
 
@@ -32,46 +103,6 @@ These releases bring support for new parts and many improvements, in addition to
 [Release of BSP v3.21.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/tree/v3.21.1)
 
 [Release of BSP v3.21.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.21.1)
-
-# Wireless Application for RNWF v3.0.0 Update
-## 2024/12/03
-
-The Harmony 3 wireless application for RNWF package is updated with following changes:
-
-**New Features**
-
-- Updated RNWF02 and WINCS02 applications with lastest wireless system rnwf v3.0.0 features
-- Updated WINCS02 applications with latest wireless wifi v3.12.0 wifi driver
-- This release includes below applications for SAME54 host with WINCS02 device
-  - TLS Client
-  - Azure cloud demo
-- This release includes below applications for SAM 9x75 host with WINCS02 device
-  - Wi-Fi Soft AP
-  - Wi-Fi Iperf
-
-
-[See release notes for Wireless Application for RNWF v3.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_rnwf/release_notes.html)
-
-[See release notes for Wireless Application for RNWF v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_rnwf/blob/v3.0.0/release_notes.md)
-
-# Wireless System for RNWF v3.0.0 Update
-## 2024/12/03
-
-The Harmony 3 wireless system for RNWF package is updated with following changes:
-
-**New Features**
-
-- Updated RNWF02 and WINCS02 system services with MQTT v5.0 features
-- This release includes below system services implementation for WINCS02 device with SAM 9x75 Host
-  - Wi-Fi System Service
-  - Wi-Fi Provisioning System service
-  - Net System Service
-  - MQTT System service
-
-
-[See release notes for Wireless System for RNWF v3.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_rnwf/release_notes.html)
-
-[See release notes for Wireless System for RNWF v3.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_rnwf/blob/v3.0.0/release_notes.md)
 
 # Touch Host Driver Apps v1.0.0 Release
 ## 2024/11/22
