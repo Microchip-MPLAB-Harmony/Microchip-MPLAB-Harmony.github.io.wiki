@@ -1,3 +1,25 @@
+# NET v3.13.0 and net_apps_pic32cz_ca70 v1.0.0 package updates
+## 2024/12/16
+
+The NET v3.13.0 release provides various **New Features, Bug Fixes and Improvements**:
+- Addition of net support for PIC32CZ CA7 family of devices
+- PIC32CX-BZ6 and WBZ653 family of devices net support
+- Added Random Interface Identifier generation for IPv6
+- Fixed the PHY interface mode selection on PIC32CZ CA8 & CA9 devices
+- Fixed the syntax error in the SMTP message sender address
+
+The net_apps_pic32cz_ca70 v1.0.0 release provides **New Features**:
+- Added demo applications for PIC32CZ CA70 Curiosity Ultra Board
+- Documentation addition
+
+[Release of NET v3.13.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.13.0)
+
+[Release of NET v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.13.0)
+
+[Release of net_apps_pic32cz_ca70 v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32cz_ca70/tree/v1.0.0)
+
+[Release of net_apps_pic32cz_ca70 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32cz_ca70/tree/v1.0.0)
+
 # Wireless_wifi Release v3.12.0
 ## 2024/12/03
 
