@@ -1,3 +1,13 @@
+# Class B package for PIC32MZW1 v2.0.0 Update
+## 2024/12/18
+
+Class B package for PIC32MZW1 v2.0.1 Update
+
+[Release of PIC32MZW1 Class B v2.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32mzw1_wfi32e01/releases/tag/v2.0.1)
+
+[Release of PIC32MZW1 Class B v2.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32mzw1_wfi32e01/releases/v2.0.1)
+
+
 # NET v3.13.0 and net_apps_pic32cz_ca70 v1.0.0 package updates
 ## 2024/12/16
 
