@@ -1,3 +1,32 @@
+# USB v3.15.0 package update 
+## 2024/12/23
+
+This release brings the following support:
+ - Harmony USB support for:
+     - PIC32CM-GC/SG family of devices
+     - PIC32CX-BZ6 and WBZ653 family of devices (previously released as an engineering version)
+     - PIC32CZ-CA70 family of devices
+ - The help documentation for each USB component can now be accessed directly from MCC.
+ - Implemented USB Device Test Mode support for the UDPHS Driver.
+ - Added a new USB Host layer event, USB_HOST_EVENT_DEVICE_DETACHED, which occurs when an unsupported device that was attached is now detached.
+ - USB device and host demos for:
+     - PIC32CM-GC Curiosity Pro Board.
+     - WBZ653 Curiosity Board.
+     - PIC32CZ CA70 Curiosity Ultra Board.
+     - SAM9X75 Curiosity board.(Additional demos)
+     - Added USB printer device demo for SAMA7D65 Early Access Curiosity Board.
+
+[Release of USB v3.15.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.15.0)
+
+[Release of usb_apps_device v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.9.0)
+
+[Release of usb_apps_host v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.9.0)
+
+[Release of usb_apps_dual_role v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/tree/v3.7.0)
+
+[Release of usb_apps_multi_controller v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_multi_controller/tree/v3.7.0)
+
+
 # Class B package for PIC32MZW1 v2.0.0 Update
 ## 2024/12/18
 
