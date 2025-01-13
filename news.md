@@ -1,4 +1,18 @@
-# USB v3.15.0 package update 
+# Reopening of Harmony Audio solutions
+## 2025/01/14
+
+We are bringing back the following Harmony repositories/packages:
+- audio
+- audio_apps
+- helix_mp3
+- xiph_flac
+
+**Disclaimer**
+The content is same as before and the last release was done 3 years ago. The applications are not matching the recent MPLAB tools (MPLAB X and MCC).
+We are planning to refresh the audio example applications in the coming weeks and provide an update for the audio_apps repository.
+
+
+# USB v3.15.0 package update
 ## 2024/12/23
 
 This release brings the following support:
