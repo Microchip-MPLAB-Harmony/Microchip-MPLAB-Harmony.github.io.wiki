@@ -1,3 +1,33 @@
+# Harmony Smart Energy Meters And More v1.0.0 Released
+## 2025/01/14
+
+**Introduction**
+
+The Harmony Smart Energy Meters And More release provides a full implementation of the Meters And More PLC communications stack.
+
+Smart Energy repositories contain the code that implements the Meters And More Stack as defined in the Standard Specification from the [Meters And More Association](https://metersandmore.com/). Provided Modules are:
+
+- Meters And More library including MAC and LLC layers:
+- Optional AL layer including Encryption/Authentication and Network Management capabilities.
+- Serialization layer to comply with communication from an external Host requirements for Certification.
+- PAL (Physical Abstraction Layer) for PLC, which provides abstraction between Meters And More MAC and Microchip implementation of PLC Driver.
+
+**Known issues**
+
+None identified.
+
+[Release of Harmony smartenergy v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.3.0)
+
+[Release of Harmony smartenergy v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.3.0)
+
+[Release of Harmony smartenergy_metersandmore v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore/releases/tag/v1.0.0)
+
+[Release of Harmony smartenergy_metersandmore v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore/releases/tag/v1.0.0)
+
+[Release of Harmony smartenergy_metersandmore_apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore_apps/releases/tag/v1.1.0)
+
+[Release of Harmony smartenergy_metersandmore_apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore_apps/releases/tag/v1.1.0)
+
 # Reopening of Harmony Audio solutions
 ## 2025/01/14
 
