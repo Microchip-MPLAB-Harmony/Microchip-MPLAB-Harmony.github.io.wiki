@@ -1,3 +1,34 @@
+# Touch package v3.17.0 update
+## 2025/01/28
+
+Harmony 3 Touch package has been updated with the following changes:
+**New Features**
+- Added Touch Library support for PIC32CM-GC/SG devices.
+- Added Touch Library support for PIC32WM_BZ6 devices.
+
+**UI Enhancements**
+- Improved Mutual Capacitance pin assignment UI. 
+
+**Bug Fixes**
+- Resolved issue related to the lump feature support in Touch configurator UI.
+- Resolved compilation issues in Timer-based driven shield project generation for SAM D10, SAM D11. 
+
+**Known Issues**
+-Projects created for the PIC32WM_BZ6 device are currently experiencing compilation issues with the existing compiler (v4.45). Please await the next compiler release (v4.60), which will include a resolution for this problem.
+
+[Release of Touch v3.17.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/tree/v3.17.0)
+[Release of Touch v3.17.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/tree/v3.17.0)
+
+# Touch package v3.7.0 update
+## 2025/01/28
+
+Harmony 3 Touch Apps package has been updated with the following changes:
+- Self-Capacitance example project is added for [QT7 Xplained Pro](https://www.microchip.com/en-us/development-tool/atqt7-xpro) with [PIC32CM GC Curiosity Pro](https://www.microchip.com/en-us/development-tool/EV17V75A)
+- Mutual Capacitance example project is added for [T10 Xplained Pro](https://www.microchip.com/en-us/development-tool/ac47h23a) with [PIC32CM GC Curiosity Pro](https://www.microchip.com/en-us/development-tool/EV17V75A)
+
+[Release of Touch Apps v3.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.7.0)
+[Release of Touch Apps v3.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.7.0)
+
 # Harmony Smart Energy Meters And More v1.0.0 Released
 ## 2025/01/14
 
