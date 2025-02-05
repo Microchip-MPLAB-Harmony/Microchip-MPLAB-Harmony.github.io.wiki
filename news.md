@@ -1,3 +1,63 @@
+# Microchip Graphics Suite (MGS) Harmony Package v3.16.0 and Examples update
+## 2025/02/07
+
+- **Microchip Graphics Suite (MGS) Harmony Package**
+
+Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
+
+* MGS Harmony Graphics Composer
+  * Added capability to import designs from Figma
+      * This feature requires installation of [MGS Exporter on Figma](https://www.figma.com/community/plugin/1436449232324855213/mgs-composer-exporter)
+      * For more information, refer to [Working with UI Designs in Figma](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/figma/) on Microchip DeveloperHelp
+
+* MGS Simulator
+  * Web Mode - Generates Simulated GUI in html
+  * Native Mode - Generates CMake for Simulated GUI debugging on desktop with Visual Studio Code
+
+* Added fixed-point vectorized arc draw 
+* Added fixed-point vectorized line draw 
+* Added fixed-point vectorized rectangular draw 
+* Added fixed-point vectorized anti-aliasing 
+* Added SAMA7D65 support for [AC40T08A MIPI HD Display](https://www.microchip.com/en-us/development-tool/AC40T08A?allDevTools=true)
+* Added driver for 2D GPU for SAMA7D65
+* Added LCC driver support for PIC32WM BZ6204
+* Added more user controls for canvas
+
+
+**MGS Harmony Composer**
+
+* MGS Harmony Composer v3.0.23 (Windows/Linux)
+
+* For more information about how to user the MGS Harmony Graphics Composer, visit the [MGS Harmony Composer User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/) at Microchip Develop Help.
+
+  **NOTE 1:** MGS Harmony Composer UI/UX modernized for Windows and Linux builds only
+  * MacOS Build version remains at:
+     * Microchip Graphics Composer v1.4.1b
+        * Legato Plugin v2.3.15b
+
+  **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll.
+  
+  To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+
+**MGS Simulator**
+
+* MGS Simulator v1.1.0
+
+* For information on how to download and install the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
+
+[Release of MGS Harmony v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.16.0)
+
+[Release of MGS Harmony v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/tree/v3.16.0)
+
+
+- **MGS Harmony Examples Repositories Updated**
+
+[MGS Harmony Graphics Application Examples for SAM A7D65 Family v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a7d65/tree/v1.1.0)
+
+[MGS Harmony Graphics Application Examples for SAM A7D65 Family v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a7d65/tree/v1.1.0)
+
+
 # Touch package v3.17.0 update
 ## 2025/01/28
 
