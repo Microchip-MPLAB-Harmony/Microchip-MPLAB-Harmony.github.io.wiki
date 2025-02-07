@@ -1,3 +1,33 @@
+# CSP v3.21.0, Core v3.14.2 and BSP v3.22.0 update now available
+## 2025/02/07
+
+These releases bring support for new parts and many improvements, in addition to bug fixes:
+
+- **New part support** - This release introduces support for
+  - Added support for new parts in PIC32CM JH family of microcontrollers
+  - Added support for PIC32CM-GV family of microcontrollers
+  - Added support for PIC32WM_BZ6204 part in PIC32CX-BZ6 family of microcontrollers
+- **New features, enhancements and bug fixes**
+    - Fixed MISRA-C violation in FLEXCOM peripheral
+    - Fixed clock related issue in PIC32CZCA-80/90, PIC32CXMTSH and PIC32CM-GC/SG family of microcontrollers
+    - Updates to the Pin Manager
+    - Fixed SYS TIME service bug for SAM9X60 family of microcontrollers
+    - Added support for WBZ350 Curiosity Board
+    - Added support for PIC32WM BZ36 Curiosity Board
+    - Added support for PIC32WM BZ6 Curiosity Board
+
+[Release of CSP v3.21.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.21.0)
+
+[Release of CSP v3.21.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.21.0)
+
+[Release of Core v3.14.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.14.2)
+
+[Release of Core v3.14.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/tree/v3.14.2)
+
+[Release of BSP v3.22.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/tree/v3.22.0)
+
+[Release of BSP v3.22.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.22.0)
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.16.0 and Examples update
 ## 2025/02/07
 
@@ -14,10 +44,10 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
   * Web Mode - Generates Simulated GUI in html
   * Native Mode - Generates CMake for Simulated GUI debugging on desktop with Visual Studio Code
 
-* Added fixed-point vectorized arc draw 
-* Added fixed-point vectorized line draw 
-* Added fixed-point vectorized rectangular draw 
-* Added fixed-point vectorized anti-aliasing 
+* Added fixed-point vectorized arc draw
+* Added fixed-point vectorized line draw
+* Added fixed-point vectorized rectangular draw
+* Added fixed-point vectorized anti-aliasing
 * Added SAMA7D65 support for [AC40T08A MIPI HD Display](https://www.microchip.com/en-us/development-tool/AC40T08A?allDevTools=true)
 * Added driver for 2D GPU for SAMA7D65
 * Added LCC driver support for PIC32WM BZ6204
@@ -36,7 +66,7 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
         * Legato Plugin v2.3.15b
 
   **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll.
-  
+
   To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 
@@ -57,7 +87,6 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
 
 [MGS Harmony Graphics Application Examples for SAM A7D65 Family v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx_apps_sam_a7d65/tree/v1.1.0)
 
-
 # Touch package v3.17.0 update
 ## 2025/01/28
 
@@ -67,11 +96,11 @@ Harmony 3 Touch package has been updated with the following changes:
 - Added Touch Library support for PIC32WM_BZ6 devices.
 
 **UI Enhancements**
-- Improved Mutual Capacitance pin assignment UI. 
+- Improved Mutual Capacitance pin assignment UI.
 
 **Bug Fixes**
 - Resolved issue related to the lump feature support in Touch configurator UI.
-- Resolved compilation issues in Timer-based driven shield project generation for SAM D10, SAM D11. 
+- Resolved compilation issues in Timer-based driven shield project generation for SAM D10, SAM D11.
 
 **Known Issues**
 -Projects created for the PIC32WM_BZ6 device are currently experiencing compilation issues with the existing compiler (v4.45). Please await the next compiler release (v4.60), which will include a resolution for this problem.
