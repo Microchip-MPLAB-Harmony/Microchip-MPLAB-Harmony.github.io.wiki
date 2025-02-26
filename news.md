@@ -1,3 +1,30 @@
+# Aerospace Library v3.5.1 and Applications update
+## 2025/02/27
+
+- **Library**
+
+  Aerospace v3.5.1 has been updated with the following changes:
+
+  * Update documentation links to online documentation.
+
+  [Release of Aerospace v3.5.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.5.1)
+
+  [Release of Aerospace v3.5.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.5.1)
+
+- **Applications Examples Repositories**
+
+  Aerospace Applications Examples Repositories has been updated with the following changes:
+
+  * Applications updated and regenerated with modules CSP v3.21.0 and Aerospace v3.5.1.
+
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH71 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.2.0)
+
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH71 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.2.0)
+
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH707 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.2.0)
+
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH707 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.2.0)
+
 # System Hardware Definitions (SHD) first release (v1.0.0)
 ## 2025/02/20
 
