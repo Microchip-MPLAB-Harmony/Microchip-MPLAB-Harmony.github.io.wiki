@@ -1,3 +1,22 @@
+# CSP v3.22.0, Core v3.15.0 update now available
+## 2025/02/26
+
+These releases bring support for new parts:
+
+- **New part support** - This release introduces support for
+  - Added support for PIC32AK GC family of microcontrollers
+  - Added support for SAMA7D65, SAMA7G54 and SAM9X7 SOM devices
+- **New features, enhancements and bug fixes**
+  - Fix UI issues in SAM9X75 and SAM9X60 clock configurators
+
+[Release of CSP v3.22.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.22.0)
+
+[Release of CSP v3.22.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.22.0)
+
+[Release of Core v3.15.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.15.0)
+
+[Release of Core v3.15.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/tree/v3.15.0)
+
 # Aerospace Library v3.5.1 and Applications update
 ## 2025/02/27
 
