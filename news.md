@@ -1,16 +1,35 @@
+# SHD v1.1.0 update now available
+## 2025/03/14
+
+These releases bring support for the following new host boards:
+
+- **New host boards support**
+  - Added support for PIC32CM GC Curiosity Pro Development Board
+  - Added support for PIC32CM SG Curiosity Pro Development Board
+  - Added support for PIC32MK MCJ Curiosity Pro Development Board
+
+- **New features, enhancements and bug fixes**
+  - Improve configurations for NC (non-configurable) pins and interrupt sense values from extension boards.
+  - Fixed configuration values for Wincs02 add-on board.
+  - Fixed file generation for Trustzone devices
+
+[Release of SHD v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/shd/tree/v1.1.0)
+
+[Release of SHD v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/shd/tree/v1.1.0)
+
 # New Harmony package - Eclipse ThreadX v1.0.0
-## 2025/03/13
+## 2025/03/14
 
 - Eclipse ThreadX support in harmony for cortex-M0+, cortex-M4, cortex-M7, cortex-M23, cortex-M33 and MIPS based MCUs
 - Eclipse ThreadX support in harmony for ARM9, cortex-A5 and cortex-A7 based MPUs
 
-[Release of eclipse_threadx v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/eclipse_threadx/releases/tag/v1.0.0)
+[Release of eclipse_threadx v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/eclipse_threadx/tree/v1.0.0)
 
-[Release of eclipse_threadx v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/eclipse_threadx/releases/v1.0.0)
+[Release of eclipse_threadx v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/eclipse_threadx/tree/v1.0.0)
 
-[Release of eclipse_threadx_apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/eclipse_threadx_apps/releases/tag/v1.0.0)
+[Release of eclipse_threadx_apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/eclipse_threadx_apps/tree/v1.0.0)
 
-[Release of eclipse_threadx_apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/eclipse_threadx_apps/releases/v1.0.0)
+[Release of eclipse_threadx_apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/eclipse_threadx_apps/tree/v1.0.0)
 
 # CSP v3.22.0, Core v3.15.0 update now available
 ## 2025/02/26
@@ -40,7 +59,7 @@ These releases bring support for new parts:
 
   * Update documentation links to online documentation.
 
-  [Release of Aerospace v3.5.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tag/v3.5.1)
+  [Release of Aerospace v3.5.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace/releases/tree/v3.5.1)
 
   [Release of Aerospace v3.5.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace/releases/v3.5.1)
 
@@ -50,13 +69,13 @@ These releases bring support for new parts:
 
   * Applications updated and regenerated with modules CSP v3.21.0 and Aerospace v3.5.1.
 
-  [Release of Aerospace Application Examples v3.2.0 for SAMRH71 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.2.0)
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH71 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/tree/v3.2.0)
 
-  [Release of Aerospace Application Examples v3.2.0 for SAMRH71 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/releases/tag/v3.2.0)
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH71 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh71/tree/v3.2.0)
 
-  [Release of Aerospace Application Examples v3.2.0 for SAMRH707 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.2.0)
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH707 Family in GitHub](https://github.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/tree/v3.2.0)
 
-  [Release of Aerospace Application Examples v3.2.0 for SAMRH707 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/releases/tag/v3.2.0)
+  [Release of Aerospace Application Examples v3.2.0 for SAMRH707 Family in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aerospace_apps_sam_rh707/tree/v3.2.0)
 
 # System Hardware Definitions (SHD) first release (v1.0.0)
 ## 2025/02/20
