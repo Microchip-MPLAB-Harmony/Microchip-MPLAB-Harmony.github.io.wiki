@@ -1,3 +1,17 @@
+# New Harmony package - Eclipse ThreadX v1.0.0
+## 2025/03/13
+
+- Eclipse ThreadX support in harmony for cortex-M0+, cortex-M4, cortex-M7, cortex-M23, cortex-M33 and MIPS based MCUs
+- Eclipse ThreadX support in harmony for ARM9, cortex-A5 and cortex-A7 based MPUs
+
+[Release of eclipse_threadx v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/eclipse_threadx/releases/tag/v1.0.0)
+
+[Release of eclipse_threadx v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/eclipse_threadx/releases/v1.0.0)
+
+[Release of eclipse_threadx_apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/eclipse_threadx_apps/releases/tag/v1.0.0)
+
+[Release of eclipse_threadx_apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/eclipse_threadx_apps/releases/v1.0.0)
+
 # CSP v3.22.0, Core v3.15.0 update now available
 ## 2025/02/26
 
