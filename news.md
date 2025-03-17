@@ -1,3 +1,60 @@
+# Reference Apps for PIC32CK MCUs package v1.0.0  
+## 2025/03/13  
+- New demo applications on the following development boards are added.
+	- PIC32CK GC Curiosity Ultra Development Board  
+	- PIC32CK SG Curiosity Ultra Development Board  
+- For details Refer  
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/blob/master/release_notes.md)  
+	- [Release of Reference Apps for PIC32CK MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/tree/v1.0.0)  
+	- [Release of Reference Apps for PIC32CK MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/tree/v1.0.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-871C1A59-576B-4870-A6F2-F3B8DA604BD6-en-US-1/GUID-25B3425F-F22D-4ED9-9898-88B637EF23B8.html)
+
+# Reference Apps for PIC32CM MCUs package v1.0.0  
+## 2025/03/13  
+- New demo applications on the following development boards are added.
+	-   PIC32CM JH01 Curiosity Nano+ Touch Evaluation Kit  
+	-	PIC32CM LE00 Curiosity Pro Evaluation Kit  
+	-	PIC32CM LS00 Curiosity Nano+ Touch Evaluation Kit
+- 10 demo applications are moved in from the 'reference_apps' repo.  
+- For details Refer  
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/blob/master/release_notes.md)  
+	- [Release of Reference Apps for PIC32CM MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.0.0)  
+	- [Release of Reference Apps for PIC32CM MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.0.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-92B89873-2CDA-4404-B3B9-9496F37EA604-en-US-1/GUID-D17A4AA8-E397-453D-97C1-045FBB184975.html)
+
+# Reference Apps for PIC32CX MCUs package v1.0.0  
+## 2025/03/13  
+- New demo applications on the following development boards are added.
+	- PIC32CX SG61 Curiosity Ultra Evaluation Board
+- 2 demo applications are moved in from the 'reference_apps' repo.  
+- For details Refer 
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/blob/master/release_notes.md)  
+	- [Release of Reference Apps for PIC32CX MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/tree/v1.0.0)  
+	- [Release of Reference Apps for PIC32CX MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/tree/v1.0.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-EB61C1CF-4E59-4370-9C01-253CFB9D29C5-en-US-1/GUID-E32895E3-0E25-4211-8798-B154526D1974.html)
+
+# Reference Apps for PIC32CZ MCUs package v1.0.0  
+## 2025/03/13  
+- New demo applications on the following development boards are added.
+	-   PIC32CZ CA90 Curiosity Ultra Development Board
+- 2 demo applications are moved in from the 'reference_apps' repo.  
+- For details Refer 
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/blob/master/release_notes.md)  
+	- [Release of Reference Apps for PIC32CZ MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.0.0)  
+	- [Release of Reference Apps for PIC32CZ MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.0.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-B537FC45-9F42-4E7B-9BA8-949F5243B698-en-US-1/GUID-5E07BBB6-E013-4692-BAF7-9AFBF5610B83.html)
+
+# Reference Apps for SAM MPU package v1.0.0  
+## 2025/03/13  
+- New demo applications on the following development boards are added.
+	-   SAMA5D29 Curiosity Development Board
+- 6 demo applications are moved in from the 'reference_apps' repo.  
+- For details Refer 
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/blob/master/release_notes.md)  
+	- [Release of Reference Apps for SAM MPU v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/tree/v1.0.0)  
+	- [Release of Reference Apps for SAM MPU MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/tree/v1.0.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-DFBAF837-9C25-4BC4-9941-0FD4C883B12C-en-US-1/GUID-7B2622CC-BDFB-4653-A576-23CD55C485B4.html)
+
 # SHD v1.1.0 update now available
 ## 2025/03/14
 
