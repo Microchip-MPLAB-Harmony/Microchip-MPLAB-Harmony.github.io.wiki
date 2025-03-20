@@ -1,11 +1,11 @@
 # Reference Apps for PIC32M MCUs package v1.0.0  
 ## 2025/03/26  
 - New demo applications on the following development boards are added.
-	- Curiosity PIC32MZ EF 2.0 Development Board  
+	- Curiosity PIC32MZ EF Development Board  
 	- PIC32MZ DA Curiosity Development Kit	
 	- PIC32MK MCM Curiosity Pro Development Board	
 - 10 demo applications are moved in from the 'reference_apps' repo.  	
-- For details Refer  
+- For details Refer to  
 	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/blob/master/release_notes.md)  
 	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)  
 	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)  
@@ -20,7 +20,7 @@
 	-	SAM E51 Integrated Graphics and Touch (IGAT) Curiosity Evaluation Kit  
 	-	ATSAME54 Motor Control Plug In Module  
 - 69 demo applications are moved in from the 'reference_apps' repo.  
-- For details Refer 
+- For details Refer to  
 	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/blob/master/release_notes.md)  
 	- [Release of Reference Apps for SAM MCU v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)  
 	- [Release of Reference Apps for SAM MCU v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)  
