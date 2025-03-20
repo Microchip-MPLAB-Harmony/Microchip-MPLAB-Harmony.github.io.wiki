@@ -1,3 +1,36 @@
+# Reference Apps for PIC32M MCUs package v1.0.0  
+## 2025/03/26  
+- New demo applications on the following development boards are added.
+	- Curiosity PIC32MZ EF 2.0 Development Board  
+	- PIC32MZ DA Curiosity Development Kit	
+	- PIC32MK MCM Curiosity Pro Development Board	
+- 10 demo applications are moved in from the 'reference_apps' repo.  	
+- For details Refer  
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/blob/master/release_notes.md)  
+	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)  
+	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-370F882E-0FF7-40A0-92E4-07483A0ABC80-en-US-1/GUID-8A63BA10-E39D-4BED-B99E-3A300D2B2037.html)
+
+# Reference Apps for SAM MCU package v1.0.0  
+## 2025/03/26  
+- New demo applications on the following development boards are added.
+	-   SAM D21 Curiosity Nano Evaluation Kit  
+	-	SAM E70 Xplained Ultra Evaluation Kit  
+	-	SAM E51 Curiosity Nano Evaluation Kit  
+	-	SAM E51 Integrated Graphics and Touch (IGAT) Curiosity Evaluation Kit  
+	-	ATSAME54 Motor Control Plug In Module  
+- 69 demo applications are moved in from the 'reference_apps' repo.  
+- For details Refer 
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/blob/master/release_notes.md)  
+	- [Release of Reference Apps for SAM MCU v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)  
+	- [Release of Reference Apps for SAM MCU v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-CE82555C-559F-4226-A6DD-961D6B9737DE-en-US-1/GUID-07133C0C-CA66-4E5B-9900-EB881798AB39.html)
+
+# Reference Apps package v1.6.1  
+## 2025/03/26 
+- Moved the applications to product specific packages and provides redirection to the same.
+
+
 # Reference Apps for PIC32CK MCUs package v1.0.0  
 ## 2025/03/13  
 - New demo applications on the following development boards are added.
