@@ -1,3 +1,28 @@
+# Touch package v3.18.0 update
+## 2025/03/26
+
+Harmony 3 Touch package has been updated with the following changes:
+**New Features**
+- Added Touch Library support for PIC32CM[3204|6408]JH000[32|48|64] devices.
+- Added Touch Library support for PIC32CM-GV Family of Microcontrollers.
+
+**Bug Fixes**
+- Resolved issue related to sync busy code missing for TC/TCC when Timer-based Drivenshield devices.
+- Resolved touch library path issues for TrustZone® devices.
+
+[Release of Touch v3.18.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/tree/v3.18.0)
+[Release of Touch v3.18.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/tree/v3.18.0)
+
+# Touch apps package v3.8.0 update
+## 2025/03/26
+
+Harmony 3 Touch Apps package has been updated with the following changes:
+- Low power based Touch example project is added for [QT7 Xplained Pro](https://www.microchip.com/en-us/development-tool/atqt7-xpro) with [SAML10 xPLAINED Pro](https://www.microchip.com/en-us/development-tool/dm320204)
+- Self Capacitance example project is added for [QT7 Xplained Pro](https://www.microchip.com/en-us/development-tool/atqt7-xpro) with [PIC32CK GC Curiosity Pro](https://www.microchip.com/en-us/development-tool/ev44p93a)
+
+[Release of Touch Apps v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.8.0)
+[Release of Touch Apps v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.8.0)
+
 # Reference Apps for PIC32M MCUs package v1.0.0  
 ## 2025/03/26  
 - New demo applications on the following development boards are added.
@@ -29,7 +54,6 @@
 # Reference Apps package v1.6.1  
 ## 2025/03/26 
 - Moved the applications to product specific packages and provides redirection to the same.
-
 
 # Reference Apps for PIC32CK MCUs package v1.0.0  
 ## 2025/03/13  
