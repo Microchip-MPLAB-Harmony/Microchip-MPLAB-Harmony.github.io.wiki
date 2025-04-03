@@ -1,3 +1,25 @@
+# Vision package v3.2.0 update
+# 2025/04/03
+
+Harmony 3 vision package has been updated with the following changes:
+**New Features**
+- Introduce support for the SAM9x75 Curiosity Board.
+- Implement a demonstration application for the SAM9x75 Curiosity Board utilizing the IMX219 and NewVision LVDS Display.
+- Implement a demonstration application for the SAM9x75 Curiosity Board utilizing the IMX219 and NewVision AC69T88A Display.
+- Integrate the OV5647 MIPI CSI Image Sensor with support for VGA, 720p, and 1080p resolutions.
+- Enable 720p and 1080p resolution support in the IMX219 Image Sensor.
+- Add image scaling support in the ISC.
+
+**Enhancements and bug fixes**
+- Provide options in the MCC to enable or disable log messages.
+- Manage the FPS count based on the VSync detect interrupt.
+- Fix duplicate MCK clock divider entries in the MCC.
+- Configure CAMERA_RESET and CAMERA_PWD peripheral I/O pin settings within the MCC instead of managing them through libcamera.
+- Merge the CSI and CS2DC driver MCC menus, as well as the CSI and CSI2DC PLIBs MCC menus, into a single MCC menu under CSI.
+- Combine the ISC driver menu and ISC PLIB menu into one consolidated MCC menu under ISC.
+- Relocate all PLIB source and header files to their respective modules under drivers.
+- Perform code cleanup and remove any unused code.
+
 # Harmony Smart Energy Metrology v1.0.0 Released
 ## 2025/04/14
 
