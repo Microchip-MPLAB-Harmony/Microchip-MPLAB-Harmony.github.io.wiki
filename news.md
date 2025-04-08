@@ -1,3 +1,12 @@
+# Touch package v3.18.1 update
+## 2025/04/09
+
+Harmony 3 Touch package has been updated with the following changes:
+* Resolved issue related to touch configurator not loading for PIC32WM_BZ6204
+
+[Release of Touch v3.18.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/releases/tag/v3.18.1)
+[Release of Touch v3.18.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/releases/v3.18.1)
+
 # Touch package v3.18.0 update
 ## 2025/03/26
 
