@@ -1,3 +1,48 @@
+# Harmony Smart Energy Metrology v1.0.0 Released
+## 2025/04/14
+
+**Introduction**
+
+The Harmony Smart Energy Metrology release provides solutions to evaluate the features and to test the high accuracy that can be achieved with the Microchip Smart Metering library based on PIC32CX-MTSH and PIC32CX-MTC devices.
+
+**Known issues**
+
+Refer to Release Notes.
+
+[Release of Harmony smartenergy_metrology v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metrology/releases/tag/v1.0.0)
+
+[Release of Harmony smartenergy_metrology v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metrology/releases/tag/v1.0.0)
+
+# Harmony Smart Energy Meters And More v1.1.0 Released
+## 2025/04/14
+
+**Introduction**
+
+The Harmony Smart Energy Meters And More release provides a full implementation of the Meters And More PLC communications stack.
+
+Smart Energy repositories contain the code that implements the Meters And More Stack as defined in the Standard Specification from the [Meters And More Association](https://metersandmore.com/). Provided Modules are:
+
+New Features:
+- A Serialization Layer on top of Meters And More Stack, which communicates with USI (Unified Serial Interface) to connect to an external Host, creating a Meters And More Modem Solution.
+- This Release provides support and adds libraries for Cortex M0+ devices.
+- This Release adds support to FreeRTOS based projects.
+
+**Known issues**
+
+None identified.
+
+[Release of Harmony smartenergy v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.4.0)
+
+[Release of Harmony smartenergy v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.4.0)
+
+[Release of Harmony smartenergy_metersandmore v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore/releases/tag/v1.1.0)
+
+[Release of Harmony smartenergy_metersandmore v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore/releases/tag/v1.1.0)
+
+[Release of Harmony smartenergy_metersandmore_apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore_apps/releases/tag/v1.1.0)
+
+[Release of Harmony smartenergy_metersandmore_apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore_apps/releases/tag/v1.1.0)
+
 # Touch package v3.18.1 update
 ## 2025/04/09
 
