@@ -1,3 +1,27 @@
+# Net v3.14.0 Package Update
+## 2025/04/28
+
+These releases provide various bug fixes and updated applications for PIC32CX-BZ6 and PIC32WM-BZ6 Family.
+
+- **Applications** - The Net application examples are in the product family specific repository:
+
+ [PIC32CX-BZ6 and PIC32WM-BZ6 application examples](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32_bz6#readme)
+
+
+### Bug Fixes and Updates
+* Addition of net support for PIC32CX-BZ6 and PIC32WM-BZ6 family of devices
+* Addition of WebSocket Client module
+* TCP, UDP IPv4 and IPv6 priority queue support
+* Fix of MISRA C required violations in the TCP/IP stack modules
+
+
+[Release of Net v3.14.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.14.0)
+
+[Release of Net v3.14.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.14.0)
+
+ [Release of Net Applications for PIC32CX-BZ6 and PIC32WM-BZ6 v1.0.0 in Github](https://github.com/Microchip-MPLAB-Harmony/net_apps_pic32_bz6/tree/v1.0.0)
+ [Release of Net Applications for PIC32CX-BZ6 and PIC32WM-BZ6 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_pic32_bz6/tree/v1.0.0)
+
 # Harmony Smart Energy PRIME v1.0.0 Released
 ## 2025/04/30
 
