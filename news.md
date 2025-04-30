@@ -1,3 +1,46 @@
+# Harmony Smart Energy PRIME v1.0.0 Released
+## 2025/04/30
+
+**Introduction**
+
+The Harmony Smart Energy PRIME release provides a full implementation of the PRIME (PLC and RF) communications stack.
+
+Smart Energy repositories contain the code that implements the PRIME Stack as defined in the Standard Specification from the [PRIME Alliance](https://www.prime-alliance.org/).
+
+**New Features**
+
+- PRIME libraries for the different versions and nodes in PRIME:
+  - PRIME Base node 1.3
+  - PRIME Base node 1.4
+  - PRIME Service node 1.3
+  - PRIME Service node 1.4
+
+  All these libraries include MAC layer and convergence layers NULL and IEC-61334-4-32.
+- Specific PHY driver for PRIME (PHY Serial).
+- Specific services for PRIME Stack.
+- PRIME PAL (Physical Abstraction Layers) for
+  - PLC. Provides abstraction between MAC and Microchip implementation of PRIME PLC Driver.
+  - RF. Provides abstraction between MAC and Microchip implementation of PRIME RF Driver.
+  - Serial. Provides abstraction between MAC and the Microchip implementation of the PRIME PHY Serial Driver.
+
+**Known issues**
+
+Crypto_v4 Repository v4.0.0-E3 is not fully validated for PIC32CX MT platfrom. So ECDSA and SHA, used by the Firmware Upgrade service, are executed by Software instead of Hardware.
+
+**Links**
+
+[Release of Harmony smartenergy v1.4.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.4.1)
+
+[Release of Harmony smartenergy v1.4.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/tree/v1.4.1)
+
+[Release of Harmony smartenergy_prime v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_prime/releases/tag/v1.0.0)
+
+[Release of Harmony smartenergy_prime v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_prime/tree/v1.0.0)
+
+[Release of Harmony smartenergy_prime_apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/releases/tag/v1.1.0)
+
+[Release of Harmony smartenergy_prime_apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/tree/v1.1.0)
+
 # Vision package v3.2.0 update
 # 2025/04/03
 
