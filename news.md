@@ -1,3 +1,28 @@
+# USB Package v3.16.0 Update  
+## 2025/03/26  
+
+The Harmony 3 USB package has been updated with the following changes:  
+
+**New Part Support**
+- USB support for **PIC32WM_BZ6204** part  
+- USB demo configurations for the **PIC32WM BZ6 Curiosity Board**  
+
+**New Features**
+- Additional USB device, host, and dual-role demos for:  
+  - **PIC32CM-GC Curiosity Pro Board**  
+  - **PIC32CZ-CA80 Curiosity Ultra Board**  
+  - **PIC32CK-GC01 Curiosity Ultra Board**
+
+[Release of USB v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.16.0)
+
+[Release of usb_apps_device v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_device/tree/v3.10.0)
+
+[Release of usb_apps_host v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_host/tree/v3.10.0)
+
+[Release of usb_apps_dual_role v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb_apps_dual_role/tree/v3.8.0)
+
+[Release of USB v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/usb/tree/v3.16.0)
+
 # Net v3.14.0 Package Update
 ## 2025/04/28
 
