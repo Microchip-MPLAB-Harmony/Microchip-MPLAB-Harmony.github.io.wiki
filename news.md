@@ -1,3 +1,57 @@
+# PIC32WM_BZ6204 Wireless BLE stack v1.4.0, Application v1.0.0 Release
+## 2025/06/19
+
+**New Application Features**
+- **BLE peripheral Legacy Adv
+- **BLE peripheral Ext Adv
+- **BLE Peripheral Connection
+- **BLE Deep Sleep Adv
+- **BLE Custom Service
+- **BLE peripheral transparent UART
+- **BLE Central Legacy Scan
+- **BLE Central Scan Ext Adv
+- **BLE Central Connection
+- **BLE Central transparent UART
+- **BLE Central Multilink
+- **BLE Sensor
+- **BLE Throughput
+- **BLE Multirole
+- **BLE Central Code PHY transparent UART
+- **BLE Peripheral ANCS
+- **BLE Peripheral HOGPS or HID Profile
+- **BLE Peripheral PATH Loss Advertisement
+- **BLE peripheral Code PHY transparent UART
+- **BLE Peripheral BLE Multiple Advertising Sets
+- **BLE Alert Notification Profile Client
+- **BLE Alert Notification Profile Server
+- **BLE Proximity Monitor
+- **BLE Proximity Reporter
+- **BLE HCI Interface App
+- **BLE Peripheral CAN TRP UART
+- **BLE Central LCC TRP UART
+- **BLE Peripheral QEI TRP UART
+- **BLE TCPIP TCP Server TRP UART
+- **BLE Peripheral Touch TRP UART
+- **BLE Peripheral USB CDC TRP UART
+
+This release includes the PIC32WM_BZ6204 device and BLE SW stacks and PIC32CXBZ System Services libraries with Wireless BLE Applications. Also as part of the release few system service components were provided for developing advanced applications.
+
+[Wireless BLE v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.4.0)
+
+[Wireless BLE v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.4.0)
+
+[Wireless PIC32CXBZ Device Support v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.5.0)
+
+[Wireless PIC32CXBZ Device Support v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.5.0)
+
+[Wireless BLE Apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32_bz6/tree/v1.0.0)
+
+[Wireless BLE Apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32_bz6/tree/v1.0.0)
+
+[Wireless PIC32CXBZ System Service v1.7.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.7.0)
+
+[Wireless PIC32CXBZ System Service v1.7.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.7.0)
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.16.1 update
 ## 2025/06/16
 
