@@ -1,3 +1,22 @@
+# NET v3.14.1 Package Updates
+## 2025/06/25
+
+The NET v3.14.1 release provides various **New Features, Bug Fixes and Improvements**:
+- GMAC: Fix GMAC lockup under heavy traffic
+- GMAC:  Fix for SingleListTailAdd wrong cast
+- TFTPc: Fix for the TFTPIsPutReady function
+- ENCx24J600: Fix for the DRV\_SPI\_TRANSFER\_SETUP call
+- FTPc: Fix for usage of ctrlTxBuff size
+- PHY drivers: Updated RMII configuration for PIC32M platforms
+- WSC: Basic authentication support has been updated
+- All modules: MISRA C violations fixes
+- All modules: Fixes for xc32 v5.0 reported issues
+
+[Release of NET v3.14.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.14.1)
+
+[Release of NET v3.14.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.14.1)
+
+
 # PIC32WM_BZ6204 Wireless BLE stack v1.4.0, Application v1.0.0 Release
 ## 2025/06/19
 
