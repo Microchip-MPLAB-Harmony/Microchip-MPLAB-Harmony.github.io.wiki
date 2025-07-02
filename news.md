@@ -1,3 +1,67 @@
+# SHD v1.2.0 update now available
+## 2025/07/02
+
+These releases bring support for the following new host boards:
+
+- **New Host boards support**
+  - **PIC32CM JH/JH01**
+    - PIC32CM JH-Value Line Curiosity Nano + Touch - Nano Base
+    - PIC32CM JH-Value Line Curiosity Nano + Touch - Nano Explorer
+    - PIC32CM JH01 Curiosity Nano+ Touch - Nano Base
+    - PIC32CM JH01 Curiosity Nano+ Touch - Nano Explorer
+  - **PIC32CM GV**
+    - PIC32CM GV Curiosity Nano + Touch - Nano Base
+    - PIC32CM GV Curiosity Nano + Touch - Nano Explorer
+  - **PIC32CM LS00**
+    - PIC32CM LS00 Curiosity Nano + Touch - Nano Base
+    - PIC32CM LS00 Curiosity Nano + Touch - Nano Explorer
+  - **PIC32CM MC00**
+    - PIC32CM MC00 Curiosity Nano + Touch - Nano Base
+    - PIC32CM MC00 Curiosity Nano + Touch - Nano Explorer
+  - **WBZ451H**
+    - WBZ451HPE EVB Board
+  - **PIC32WM_BZ6204**
+    - WBZ653 Curiosity Board
+- **New Click/Add-on boards support**
+  - **Click boards**
+    - Weather click
+    - Heart Rate 9 click
+    - USB I2C click
+    - USB SPI click
+    - USB UART click
+    - GSM GPS click
+    - IR Thermo 2 click
+    - LED Driver 3 click
+    - Thumbstick click
+    - Fan click
+    - PIR click
+    - OLED C Click
+    - WIFI 7 click
+    - RFID click
+    - BLE 2 click
+    - GRID EYE click
+    - LR click
+    - Elink E-Paper display click
+    - 13DOF click
+    - microSD click
+    - DRAM click
+    - Flash 2 click
+
+- **New Features and Enhancements**
+  - Added multi-processor capability in board configuration files:
+    - pic32-wfi32-20-curiosity: WFI32E03, PIC32MZ2051W104132
+    - pic32-wfi32e-curiosity: WFI32E01, PIC32MZ1025W104132
+    - wfi32e02-hpc-curiosity: WFI32E02, PIC32MZ1025W104132
+    - wfi32e04-hpc-20-curiosity: WFI32E04, PIC32MZ2051W104132
+    - wfi32e-iot-20-db: WFI32E03, PIC32MZ2051W104132
+    - wfi32e-iot-db: WFI32E01, PIC32MZ1025W104132
+
+  - Enhanced analysis of configured I2C/SPI signals to allow communication buses.
+
+[Release of SHD v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/shd/tree/v1.2.0)
+
+[Release of SHD v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/shd/tree/v1.2.0)
+
 # NET v3.14.1 Package Updates
 ## 2025/06/25
 
