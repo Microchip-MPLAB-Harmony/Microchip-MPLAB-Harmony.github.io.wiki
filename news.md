@@ -1,3 +1,53 @@
+# Bootloader Release v3.8.0 update
+## 2025/07/02
+
+The Harmony 3 Bootloader package has been updated with the following changes:
+
+**New Features**
+
+- This release adds support for
+    - **UART, I2C, SPI, CAN, Serial Memory, OTA, USB and Ethernet UDP bootloaders** for PIC32CK GC/SG family of 32-bit microcontrollers
+    - **UART, I2C, SPI, CAN, Serial Memory, OTA and USB bootloaders** for PIC32CM GC/SG family of 32-bit microcontrollers
+    - **UART, I2C, SPI and Serial Memory bootloaders** for PIC32CX-BZ3 and WBZ35 family of 32-bit microcontrollers
+    - **UART, I2C, SPI, CAN, Serial Memory and USB bootloaders** for PIC32WM-BZ6 family of 32-bit microcontrollers
+    - **UART, I2C, SPI, CAN, Serial Memory, OTA, USB and Ethernet UDP bootloaders** for PIC32CZ-CA70 family of 32-bit microcontrollers
+    - **UART, I2C, SPI, Serial Memory and OTA bootloaders** for PIC32CX-MT family of 32-bit microcontrollers
+    - **UART bootloader** for PIC32CX-SG41 family of 32-bit microcontrollers
+
+[Release of Bootloader v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader/releases/tag/v3.8.0)
+
+[Release of Bootloader v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader/releases/v3.8.0)
+
+* Bootloader demo application are placed in below **GitHub repositories**
+    * [bootloader_apps_uart](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_spi](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_spi)
+    * [bootloader_apps_can](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+    * [bootloader_apps_ota](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+    * [bootloader_apps_pic32cm_le_ls](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_le_ls)
+    * [bootloader_apps_pic32cm_jh00_jh01](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_jh00_jh01)
+    * [bootloader_apps_pic32cm_sg_gc](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_sg_gc)
+    * [bootloader_apps_pic32cz_ca70](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cz_ca70)
+
+* Bootloader demo application are placed in below **Gitee repositories**
+    * [bootloader_apps_uart](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_i2c](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_i2c)
+    * [bootloader_apps_spi](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_spi)
+    * [bootloader_apps_can](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_sdcard](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_sdcard)
+    * [bootloader_apps_serial_memory](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_serial_memory)
+    * [bootloader_apps_ota](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+    * [bootloader_apps_pic32cm_le_ls](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_le_ls)
+    * [bootloader_apps_pic32cm_jh00_jh01](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_jh00_jh01)
+    * [bootloader_apps_pic32cm_sg_gc](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cm_sg_gc)
+    * [bootloader_apps_pic32cz_ca70](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cz_ca70)
+
 # SHD v1.2.0 update now available
 ## 2025/07/02
 
