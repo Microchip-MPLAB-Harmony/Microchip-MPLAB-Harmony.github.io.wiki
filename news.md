@@ -1,3 +1,23 @@
+# Harmony Smart Energy Metrology v1.1.0 Released
+## 2025/07/09
+
+**Introduction**
+
+The Harmony Smart Energy Metrology release provides solutions to evaluate the features and to test the high accuracy that can be achieved with the Microchip Smart Metering library based on PIC32CX-MTSH and PIC32CX-MTC devices.
+
+**New Features**
+  - Added Metrology related peripheral implementation.
+    - Integrity Check Monitor (ICM). Calculates Hash and monitors the integrity of a user defined memory region.
+    - Energy Metering Analog Front End (EMAFE). High resolution ADCs for Voltage and Current sensing, including Voltage reference and Temperature sensor.
+  - Added Power Offset compensation to Energy and total Power calculations.
+  - Enhanced Event capturing features.
+
+[Release of Harmony smartenergy_metrology v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metrology/releases/tag/v1.1.0)
+[Release of Harmony smartenergy_metrology v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metrology/tree/v1.1.0)
+
+[Release of Harmony smartenergy_metrology_apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metrology_apps/releases/tag/v1.0.0)
+[Release of Harmony smartenergy_metrology_apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metrology_apps/tree/v1.0.0)
+
 # Bootloader Release v3.8.0 update
 ## 2025/07/02
 
