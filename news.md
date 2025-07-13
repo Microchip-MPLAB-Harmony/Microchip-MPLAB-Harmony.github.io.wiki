@@ -1,3 +1,27 @@
+# Touch package v3.19.0 update
+## 2025/07/14
+
+Harmony 3 Touch package has been updated with the following changes:
+**New Features**
+- Added Touch Library support for new devices in the PIC32CX SG family of microcontrollers.
+- Extended Touch Library support to additional WSG device variants, including PIC32CXBZ36 and PIC32WM_BZ36.
+- Updated the acquisition library for SAMC21, SAMD21, SAMDA1, SAMHA1, and PIC32CMJH device families.
+
+[Release of Touch v3.19.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/tree/v3.19.0)
+[Release of Touch v3.19.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/tree/v3.19.0)
+
+# Touch apps package v3.9.0 update
+## 2025/07/14
+
+Harmony 3 Touch Apps package has been updated with the following changes:
+- Touch example project is added for [T10 Xplained Pro](https://www.microchip.com/en-us/development-tool/ac47h23a) with [SAML10 xPLAINED Pro](https://www.microchip.com/en-us/development-tool/dm320204) for showcasing Boost mode feature.
+- Self-Capacitance example project is added for [QT7 Xplained Pro](https://www.microchip.com/en-us/development-tool/atqt7-xpro) with [PIC32CX SG Curiosity Ultra](https://www.microchip.com/en-us/development-tool/ev09h35a)
+- Trustzone based Touch example project is added for [QT7 Xplained Pro](https://www.microchip.com/en-us/development-tool/atqt7-xpro) with [SAML11 xPLAINED Pro](https://www.microchip.com/en-us/development-tool/dm320205)
+- All existing examples are re-generated.
+
+[Release of Touch Apps v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.9.0)
+[Release of Touch Apps v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.9.0)
+
 # Harmony Smart Energy Metrology v1.1.0 Released
 ## 2025/07/09
 
