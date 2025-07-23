@@ -1,3 +1,29 @@
+# Wireless Application for ATA851X v1.0.0 Update
+## 2025/07/23
+
+The Harmony 3 wireless application for ATA851X package is updated with following changes:
+
+**New Features**
+
+- This release includes below applications for ATA851x devices
+    - **RF Transmitter and Receiver (with SAMC21,PIC32MZ-W1,PIC32CX-BZ3 and PIC32CX-BZ host)**
+    - **Host EEPROM Program**
+
+[See release notes for Wireless Application for RNWF v1.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_ata851x/release_notes.html)
+[See release notes for Wireless Application for RNWF v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_ata851x/blob/v1.0.0/release_notes.md)
+
+# Wireless System for ATA851X v1.0.0 Update
+## 2025/07/23
+
+The Harmony 3 wireless system for ATA851X package is updated with following changes:
+
+**New Features**
+
+- This release includes support of **ATA851X System Service**.
+
+[See release notes for Wireless System for RNWF v1.0.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_ata851x/release_notes.html)
+[See release notes for Wireless System for RNWF v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_ata851x/blob/v1.0.0/release_notes.md)
+
 # Touch package v3.19.0 update
 ## 2025/07/14
 
