@@ -13,6 +13,7 @@
 - Corrected the LED behavior in the Proximity Reporter Application.
 
 [Release of Wireless Application WINC3400 v3.7.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.2)
+
 [Release of Wireless Application WINC3400 v3.7.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.2)
 
 
