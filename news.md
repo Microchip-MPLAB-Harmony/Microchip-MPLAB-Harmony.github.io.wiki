@@ -1,3 +1,21 @@
+
+# Wireless Application for WINC3400 v3.7.2 Update
+## 2025/08/13
+
+**New Features**
+
+- Migrated all the host applications with latest "wireless_wifi" driver v3.12.1
+
+**Bug Fixes and Improvements**
+
+- Updated the "wifi_socket_demos" utilities with latest version of BLEDK3 apk.
+- Resolved the SSL connection negotiation failure in the "wifi_bypass_demo" application.
+- Corrected the LED behavior in the Proximity Reporter Application.
+
+[Release of Wireless Application WINC3400 v3.7.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.2)
+[Release of Wireless Application WINC3400 v3.7.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_winc3400/tree/v3.7.2)
+
+
 # Wireless Application for ATA851X v1.0.0 Update
 ## 2025/07/23
 
