@@ -1,3 +1,19 @@
+# Net v3.14.3 Package Update
+## 2025/08/27
+
+These releases provide various bug fixes and initial VLAN support.
+
+### Bug Fixes and Updates
+* GMAC driver - Fix for the PIC32CZ GMAC driver name
+* GMAC driver - PHY configuration fix for PIC32CK\_SG/GC
+* EMAC driver - Fix for the EMAC driver descriptor pool clear
+* WS Client   - Fix for minimum payload length for medium frames
+* TCP/IP stack - Provided initial/beta VLAN support
+
+[Release of Net v3.14.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.14.3)
+
+[Release of Net v3.14.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.14.3)
+
 
 # Wireless Application for WINC3400 v3.7.2 Update
 ## 2025/08/13
