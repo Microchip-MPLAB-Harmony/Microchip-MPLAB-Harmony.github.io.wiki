@@ -1,3 +1,44 @@
+# Microchip Graphics Suite (MGS) Harmony Package v3.16.2 update
+## 2025/09/04
+
+- **Microchip Graphics Suite (MGS) Harmony Package**
+
+Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
+
+**Issues Fixed**
+
+* Fixed XLCDC ARGB8888 support
+* Fixed function `leStringUtils_ToCStr`, setting `strSize` to `0` will cause the function to do nothing and return `LE_ERROR`. When `strSize == 0`, output a single null-terminator and return success
+* Dead comms with maXTouch: Added watch dog recover timer 
+* MISRA Mandatory errors
+* Composer: Fixed load design issue if path has spaces (Windows)
+* Composer: Update MacOS build (MacOS)
+
+**MGS Harmony Composer**
+
+* MGS Harmony Composer v3.2.5 (Windows)
+* MGS Harmony Composer v3.2.0 (Linux)
+* MGS Harmony Composer v3.1.0 (MacOS)
+
+* For more information about how to user the MGS Harmony Graphics Composer, visit the [MGS Harmony Composer User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/) at Microchip Develop Help.
+
+  **NOTE 1:** As of v3.16.2, MGS Harmony Composer UI/UX has been modernized for Windows, Linux and MacOS
+
+  **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll
+  
+  To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+**MGS Simulator**
+
+* MGS Simulator v1.1.0
+
+* For information on how to download and install the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
+
+[Release of MGS Harmony v3.16.2 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.16.2)
+
+[Release of MGS Harmony v3.16.2 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/tree/v3.16.2)
+
+
 # CSP v3.23.0, BSP v3.23.0 update now available
 ## 2025/09/04
 
