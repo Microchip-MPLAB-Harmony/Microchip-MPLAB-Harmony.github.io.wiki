@@ -1,3 +1,20 @@
+# CSP v3.23.0, BSP v3.23.0 update now available
+## 2025/09/04
+
+These releases bring support for new parts:
+
+- **New part support** - This release introduces support for
+  - Added support for PIC32WM-BW1 family of devices
+  - Added support for PIC32CK-SG 128KB RAM parts
+
+[Release of CSP v3.23.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.23.0)
+
+[Release of CSP v3.23.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.23.0)
+
+[Release of BSP v3.23.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bsp/tree/v3.23.0)
+
+[Release of BSP v3.23.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bsp/tree/v3.23.0)
+
 # Net v3.14.3 Package Update
 ## 2025/08/27
 
