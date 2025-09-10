@@ -1,3 +1,17 @@
+# SHD v1.2.1 Package Update
+## 2025/09/15
+
+These releases provide various bug fixes.
+
+### Bug Fixes and Updates
+* Fixed configuration issues in GPIO settings when reopening MCC.
+* Fixed pins in MCP25625 click board.
+* Update License file.
+
+[Release of SHD v1.2.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/shd/tree/v1.2.1)
+
+[Release of SHD v1.2.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/shd/tree/v1.2.1)
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.16.2 update
 ## 2025/09/04
 
