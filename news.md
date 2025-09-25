@@ -1,4 +1,4 @@
-# PIC32WM_BZ6204 Wireless BLE stack v1.5.0, Application v1.1.0 Release, Wireless Thread stack v1.3.0, Wireless MAC stack v1.2.0, and Wireless PHY stack v1.2.0
+# PIC32WM_BZ6204 Wireless BLE Stack v1.5.0, Wireless BLE Application v1.1.0, Wireless Thread Stack v1.3.0, Wireless 15.4 MAC Stack v1.2.0 and Wireless 15.4 PHY Stack v1.4.0
 ## 2025/09/25
 
 **New Application Features**
