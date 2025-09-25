@@ -1,3 +1,52 @@
+# PIC32WM_BZ6204 Wireless BLE stack v1.5.0, Application v1.1.0 Release, Wireless Thread stack v1.3.0, Wireless MAC stack v1.2.0, and Wireless PHY stack v1.2.0
+## 2025/09/25
+
+**New Application Features**
+- BLE Peripheral Parallel8080 TRP UART
+- Thread CoAP FTD client demo application.
+- Thread CoAP FTD server demo application.
+- Thread CoAP MTD/SED client demo application.
+- Thread CoAP MTD/SED server demo application.
+- Thread CLI Application for full Thread device.
+- Thread CLI Application for minimal Thread device.
+- Thread UDP demo Application for full Thread device.
+- Thread UDP demo application for minimal Thread device.
+- Thread Radio Co-Processor Application(UART to communicate with the host).
+- IEEE 802.15.4 P2P Phy Application.
+- IEEE 802.15.4 MAC FFD Application.
+- IEEE 802.15.4 MAC RFD Application.
+
+This release includes the PIC32WM_BZ6204 device and BLE SW stacks, Thread CoAP Application Examples and Thread CoAP Application service component, Standalone IEEE 802.15.4 MAC source component, Standalone IEEE 802.15.4 PHY Library component and PIC32CXBZ System Services libraries with Wireless BLE Applications. Also as part of the release few system service components were provided for developing advanced applications.
+
+[Wireless BLE v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.5.0)
+
+[Wireless BLE v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.5.0)
+
+[Wireless PIC32CXBZ Device Support v1.6.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.6.0)
+
+[Wireless PIC32CXBZ Device Support v1.6.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_pic32cxbz_wbz/tree/v1.6.0)
+
+[Wireless BLE Apps v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32_bz6/tree/v1.1.0)
+
+[Wireless BLE Apps v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32_bz6/tree/v1.1.0)
+
+[Wireless PIC32CXBZ System Service v1.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.8.0)
+
+[Wireless PIC32CXBZ System Service v1.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.8.0)
+
+[Wireless Thread v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.3.0)
+
+[Wireless Thread v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_thread/tree/v1.3.0)
+
+[Wireless 15.4 MAC v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/tree/v1.2.0)
+
+[Wireless 15.4 MAC v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_mac/tree/v1.2.0)
+
+[Wireless 15.4 PHY v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.4.0)
+
+[Wireless 15.4 PHY v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_15_4_phy/tree/v1.4.0)
+
+
 # SHD v1.2.1 Package Update
 ## 2025/09/15
 
