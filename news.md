@@ -16,7 +16,7 @@
 - IEEE 802.15.4 MAC FFD Application.
 - IEEE 802.15.4 MAC RFD Application.
 
-This release includes the PIC32WM_BZ6204 device and BLE SW stacks, Thread CoAP Application Examples and Thread CoAP Application service component, Standalone IEEE 802.15.4 MAC source component, Standalone IEEE 802.15.4 PHY Library component and PIC32CXBZ System Services libraries with Wireless BLE Applications. Also as part of the release few system service components were provided for developing advanced applications.
+This release includes the PIC32WM_BZ6204 device and BLE SW stacks,Standalone IEEE 802.15.4 MAC source component, Standalone IEEE 802.15.4 PHY Library component, Thread SDK component and PIC32CXBZ System Services libraries with Wireless BLE Applications. Also as part of the release few system service components were provided for developing advanced applications.
 
 [Wireless BLE v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_ble/tree/v1.5.0)
 
