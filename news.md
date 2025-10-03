@@ -1,3 +1,18 @@
+# Net v3.14.4 Package Update
+## 2025/10/06
+
+These releases provide various bug fixes.
+
+### Bug Fixes and Updates
+* SNMP module - Fixed the SNMP generation errors and state machine flow
+* PHY driver -  Updated LAN9303, LAN9354 and KSZ8853 driver code for proper detection of the link
+* readme.md - Added missing entries for SAM9X7, SAMA7G5, PIC32CX SG41 and PIC32CK SG_GC net apps repos
+
+[Release of Net v3.14.4 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.14.4)
+
+[Release of Net v3.14.4 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.14.4)
+
+
 # PIC32WM_BZ6204 Wireless BLE Stack v1.5.0, Wireless BLE Application v1.1.0, Wireless Thread Stack v1.3.0, Wireless 15.4 MAC Stack v1.2.0 and Wireless 15.4 PHY Stack v1.4.0
 ## 2025/09/25
 
