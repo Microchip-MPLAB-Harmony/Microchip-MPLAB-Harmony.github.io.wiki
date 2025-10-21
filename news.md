@@ -1,3 +1,15 @@
+# NET Applications for SAMRH71 v3.10.0 Update
+## 2025/10/23
+
+TCP-IP application examples for SAMRH71 device has been updated with the following changes:
+
+* Update examples with NET library v3.14.4.
+* Update documentation links to online documentation.
+
+[Release of NET Applications for SAMRH71 v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net_apps_sam_rh71/tree/v3.10.0)
+
+[Release of NET Applications for SAMRH71 v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net_apps_sam_rh71/tree/v3.10.0/)
+
 # Net v3.14.4 Package Update
 ## 2025/10/06
 
