@@ -1,3 +1,49 @@
+# Microchip Graphics Suite (MGS) Harmony Package v3.16.3 update
+## 2025/10/20
+
+- **Microchip Graphics Suite (MGS) Harmony Package**
+
+Microchip Graphics Suite (MGS) for Harmony has been updated with the follow changes:
+
+**Issues Fixed**
+
+* maXTouch: Fix API to check driver status
+* maXTouch: Fixes wait state lock-up
+* maXTouch: Fix support with NVD TM5664 round display 
+* legato: maxScratchPixels calculation for Mono color mode is incorrect
+* legato: Fix byte-alignment padding for monochrome color mode
+* legato: Changing LE_MONOCHROME_ON does not invert the monochrome colors
+* Update "drv_gfx_disp_intf_parallel_portgroup_dma.c" for PIC32-BZ6
+* Address MISRA-C mandatory violations with parallel 8080
+* Fix `leColorSwap` inconsistent code
+* Fix SAMA7D65 LVDS driver build fail with DFP1.8.85
+* XLCDC driver: RGBA8888 mode for multi-layer is broken in v3.16.2
+
+**MGS Harmony Composer**
+
+* MGS Harmony Composer v3.2.6 (Windows)
+* MGS Harmony Composer v3.2.6 (Linux)
+* MGS Harmony Composer v3.1.0 (MacOS)
+
+* For more information about how to user the MGS Harmony Graphics Composer, visit the [MGS Harmony Composer User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/composer-ug/) at Microchip Develop Help.
+
+  **NOTE 1:** As of v3.16.2, MGS Harmony Composer UI/UX has been modernized for Windows, Linux and MacOS
+
+  **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll
+  
+  To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
+
+**MGS Simulator**
+
+* MGS Simulator v1.1.0
+
+* For information on how to download and install the Simulator as a productivity tools to shorten development time and reduce the overall cost of your embedded GUI designs, visit the [MGS Simulator User Guide](https://developerhelp.microchip.com/xwiki/bin/view/software-tools/mgs/mgs-harmony-guide/simulator/) at Microchip Develop Help.
+
+[Release of MGS Harmony v3.16.3 in GitHub](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/v3.16.3)
+
+[Release of MGS Harmony v3.16.3 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/gfx/tree/v3.16.3)
+
+
 # NET Applications for SAMRH71 v3.10.0 Update
 ## 2025/10/23
 
