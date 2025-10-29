@@ -1,3 +1,19 @@
+# Touch apps package v3.9.1 update
+## 2025/10/30
+
+* In all example projects, the MPLAB configuration has been updated to remove the 'Warnings as Errors' option to ensure compatibility with XC32 version 5.0.0.
+
+[Release of Touch Apps v3.9.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.9.1)
+[Release of Touch Apps v3.9.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.9.1)
+
+# Touch Host Driver Applications package v1.0.1 update
+## 2025/10/30
+
+* In all example projects, the MPLAB configuration has been updated to remove the 'Warnings as Errors' option to ensure compatibility with XC32 version 5.0.0.
+
+[Release of Touch Apps v1.0.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_host_driver_apps/tree/v1.0.1)
+[Release of Touch Apps v1.0.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_host_driver_apps/tree/v1.0.1)
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.16.3 update
 ## 2025/10/20
 
