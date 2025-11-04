@@ -1,3 +1,22 @@
+# AWS IoT and AWS IoT Apps SAM E5x v1.0.0 Package Support
+## 2025/11/04
+
+This release provides AWS IoT Features Support and Applications for SAME54 Xplained Pro.
+
+- **Applications** - The AWS IoT application examples are in the product family specific repository: <br>
+ [AWS IoT application examples for SAME5x family](https://github.com/Microchip-MPLAB-Harmony/aws_iot_apps_sam_e5x#readme)
+
+### New Features
+* Added support for AWS/FreeRTOS upstream libraries on SAME54 Xplained Pro. <br>
+    - Note: This repository supports wired connectivity only
+
+[Release of AWS IoT v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/aws_iot/tree/v1.0.0) <br>
+[Release of AWS IoT v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aws_iot/tree/v1.0.0)
+
+[Release of AWS IoT Applications for SAME5x v1.0.0 in Github](https://github.com/Microchip-MPLAB-Harmony/aws_iot_apps_sam_e5x/tree/v1.0.0) <br>
+[Release of AWS IoT Applications for SAME5x v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/aws_iot_apps_sam_e5x/tree/v1.0.0)
+
+
 # Touch apps package v3.9.1 update
 ## 2025/10/30
 
