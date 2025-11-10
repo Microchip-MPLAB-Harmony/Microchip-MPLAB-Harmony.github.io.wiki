@@ -1,3 +1,35 @@
+# PIC32CX-BZ3 and PIC32CX-BZ36 Wireless BLE Application v1.2.0, Wireless PIC32CXBZ System Service v1.8.1 and Wireless Zigbee Application v6.2.0
+## 2025/12/25
+
+**New Application Features**
+- BLE Peripheral Parallel8080 TRP UART
+- Thread CoAP FTD client demo application.
+- Thread CoAP FTD server demo application.
+- Thread CoAP MTD/SED client demo application.
+- Thread CoAP MTD/SED server demo application.
+- Thread CLI Application for full Thread device.
+- Thread CLI Application for minimal Thread device.
+- Thread UDP demo Application for full Thread device.
+- Thread UDP demo application for minimal Thread device.
+- Thread Radio Co-Processor Application(UART to communicate with the host).
+- IEEE 802.15.4 P2P Phy Application.
+- IEEE 802.15.4 MAC FFD Application.
+- IEEE 802.15.4 MAC RFD Application.
+
+This release includes the PIC32CX_BZ3 and PIC32CX-BZ36 device and BLE SW stacks,Standalone IEEE 802.15.4 MAC source component, Standalone IEEE 802.15.4 PHY Library component, Thread SDK component, Wireless Zigbee Component and PIC32CXBZ System Services libraries with Wireless BLE Applications. Also as part of the release few system service components were provided for developing advanced applications.
+
+[Wireless PIC32CXBZ3 Applications v1.2.0 in GitHub](https://GitHub.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz3_wbz35/tree/v1.2.0)
+
+[Wireless PIC32CXBZ3 Applications v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32cxbz3_wbz35/tree/v1.2.0)
+
+[Wireless PIC32CXBZ System Service v1.8.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.8.1)
+
+[Wireless PIC32CXBZ System Service v1.8.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_pic32cxbz_wbz/tree/v1.8.1)
+
+[Wireless Zigbee v6.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v6.2.0)
+
+[Wireless ZigBee v6.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_zigbee/tree/v6.2.0)
+
 # AWS IoT and AWS IoT Apps SAM E5x v1.0.0 Package Support
 ## 2025/11/04
 
