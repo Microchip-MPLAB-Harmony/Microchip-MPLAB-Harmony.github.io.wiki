@@ -2,7 +2,6 @@
 ## 2025/12/25
 
 **New Application Features**
-- BLE Peripheral Parallel8080 TRP UART
 - Thread CoAP FTD client demo application.
 - Thread CoAP FTD server demo application.
 - Thread CoAP MTD/SED client demo application.
