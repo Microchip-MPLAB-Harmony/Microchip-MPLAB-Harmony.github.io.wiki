@@ -24,6 +24,29 @@
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-B537FC45-9F42-4E7B-9BA8-949F5243B698-en-US-1/GUID-5E07BBB6-E013-4692-BAF7-9AFBF5610B83.html)
 
 
+# CSP v3.24.0 and Core v3.16.0 update
+## 2025/11/18
+
+These releases adds following new features:
+
+- **New features**
+    - I3C support for SAM A7D65
+    - Secure module support for creating secure applications on MPU devices
+    - Added following drivers and libraries for thermal management on MPU devices:
+      - Added PMIC (Power Management IC) driver
+      - Added PAC1934 driver
+      - Added PMU (Performance Monitor Unit) driver
+      - Added Temperature Sensor driver
+      - Added Thermal management driver - DVFS
+
+[Release of CSP v3.24.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.24.0)
+
+[Release of CSP v3.24.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.24.0)
+
+[Release of Core v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.16.0)
+
+[Release of Core v3.16.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/tree/v3.16.0)
+
 # PIC32CX-BZ3 and PIC32CX-BZ36 Wireless BLE Application v1.2.0, Wireless PIC32CXBZ System Service v1.8.1 and Wireless Zigbee Application v6.2.0
 ## 2025/12/25
 
