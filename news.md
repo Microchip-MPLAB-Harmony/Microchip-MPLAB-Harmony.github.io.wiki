@@ -1,3 +1,29 @@
+# Reference Apps for PIC32CM MCUs package v1.1.0  
+## 2025/11/25  
+- New demo applications on the following development boards are added.
+  - PIC32CM GV-Value Line Curiosity Nano + Touch Evaluation Kit
+  - PIC32CM JH-Value Line Curiosity Nano + Touch Evaluation Kit
+  - MCU Sample Kit 1
+  - PIC32CM LS60 Curiosity Pro Evaluation Kit
+  - PIC32CM LS00 Curiosity Nano+ Touch Evaluation Kit
+- For details Refer  
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/blob/master/release_notes.md)  
+	- [Release of Reference Apps for PIC32CM MCUs v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.1.0)  
+	- [Release of Reference Apps for PIC32CM MCUs v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.1.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-92B89873-2CDA-4404-B3B9-9496F37EA604-en-US-1/GUID-D17A4AA8-E397-453D-97C1-045FBB184975.html)
+
+
+# Reference Apps for PIC32CZ MCUs package v1.0.0  
+## 2025/11/25  
+- New demo applications on the following development boards are added.
+	-   PIC32CZ CA70 Curiosity Ultra Development Board
+- For details Refer 
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/blob/master/release_notes.md)  
+	- [Release of Reference Apps for PIC32CZ MCUs v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.1.0)  
+	- [Release of Reference Apps for PIC32CZ MCUs v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.1.0)  
+	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-B537FC45-9F42-4E7B-9BA8-949F5243B698-en-US-1/GUID-5E07BBB6-E013-4692-BAF7-9AFBF5610B83.html)
+
+
 # PIC32CX-BZ3 and PIC32CX-BZ36 Wireless BLE Application v1.2.0, Wireless PIC32CXBZ System Service v1.8.1 and Wireless Zigbee Application v6.2.0
 ## 2025/12/25
 
