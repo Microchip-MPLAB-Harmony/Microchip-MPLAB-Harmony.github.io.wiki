@@ -1,3 +1,26 @@
+# PIC32WM-BW1 Application v1.0.0 Release
+## 2025/12/02
+
+**New Application Features**
+- **Out-of-the-Box
+- **BLE peripheral Ext Adv
+- **BLE Peripheral Connection
+- **BLE peripheral transparent UART
+- **BLE Central Legacy Scan
+- **BLE Central Scan Ext Adv
+- **BLE Central Connection
+- **BLE Central transparent UART
+- **BLE Multirole
+- **Chip Peripherals
+- **Device Firmware Upgrade over BLE
+- **Device Firmware Upgrade over Wi-Fi
+
+This release includes the PIC32WM-BW1 device and Wireless BLE-WiFi Combo Applications, Standalone Wireless Wi-Fi Application and Standalone Wireless BLE Applications.
+
+[Wireless BLE Wi-Fi Combo Apps v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/wireless_apps_pic32_bw1/tree/v1.0.0)
+
+[Wireless BLE Wi-Fi Combo Apps v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_pic32_bw1/tree/v1.0.0)
+
 # CSP v3.25.0 update now available
 ## 2025/12/19
 
