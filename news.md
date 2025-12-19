@@ -1,3 +1,21 @@
+# CSP v3.25.0 update now available
+## 2025/12/19
+
+These releases add following new features:
+
+- **New part support**
+  - Added support for PIC32CM-PL10 family of devices
+  - Added support for PIC32WM_BZ6602 and PIC32CX_BZ66048 devices
+
+[Release of CSP v3.25.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.25.0)
+
+[Release of CSP v3.25.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.25.0)
+
+[Release of csp_apps_pic32cm_pl10 v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp_apps_pic32cm_pl10/tree/v1.0.0)
+
+[Release of csp_apps_pic32cm_pl10 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp_apps_pic32cm_pl10/tree/v1.0.0)
+
+
 # Reference Apps for PIC32CM MCUs package v1.1.0  
 ## 2025/11/25  
 - New demo applications on the following development boards are added.
