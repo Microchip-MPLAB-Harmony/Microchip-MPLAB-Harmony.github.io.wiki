@@ -1,3 +1,21 @@
+# touch v3.20.0 update now available
+## 2026/01/13
+
+These releases add following new features:
+
+- **New part support**
+  - Added support for PIC32CM-PL10 family of devices
+
+[Release of touch v3.20.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch/tree/v3.20.0)
+
+[Release of touch v3.20.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch/tree/v3.20.0)
+
+[Release of touch_apps v3.10.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.10.0)
+
+[Release of touch_apps v3.10.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.10.0)
+
+
+
 # PIC32WM-BW1 Application v1.0.0 Release
 ## 2025/12/02
 
