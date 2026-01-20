@@ -1,3 +1,32 @@
+# Harmony Smart Energy Metrology v2.0.0 Released
+## 2026/01/22
+
+**Introduction**
+
+The Harmony Smart Energy Metrology release provides solutions to evaluate the features and to test the high accuracy that can be achieved with the Microchip Smart Metering library based on PIC32CX-MTSH and PIC32CX-MTC devices.
+
+**New Features**
+  - Added support to new configurations using MCP devices connected to PIC32CXMTC:
+    - 1xMCP3912 (4 channels)
+    - 1xMCP3913 (6 channels)
+    - 1xMCP3914 (8 channels)
+  - Added support to per-cycle measurements, which provide measurement quantities every mains line cycle.
+  - Reverse power detection event now uses per-cycle measurements for improved detection.
+  - Added support for Phase Calibration Between Voltage Channels.
+  - Extended waveform capture process API coverage.
+  - Reviewed and fixed default registers configuration extracted from MCC configuration.
+  - Numerous code refactoring and cleanups for improved robustness and maintainability.
+  - Reviewed callback invocation context for different notifications:
+    - Half Cycle, Raw Zero Cross and Pulses notifications invoked from interrupt context, to increase timing accuracy.
+    - Full Cycle and Integration Period notifications invoked from main process context, to not block other interrupts.
+
+[Release of Harmony smartenergy_metrology v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metrology/releases/tag/v2.0.0)
+[Release of Harmony smartenergy_metrology v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metrology/tree/v2.0.0)
+
+[Release of Harmony smartenergy_metrology_apps v2.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metrology_apps/releases/tag/v2.0.0)
+[Release of Harmony smartenergy_metrology_apps v2.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metrology_apps/tree/v2.0.0)
+
+
 # touch v3.20.0 update now available
 ## 2026/01/13
 
