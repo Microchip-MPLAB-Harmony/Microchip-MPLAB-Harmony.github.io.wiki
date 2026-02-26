@@ -1,3 +1,35 @@
+# Bootloader Release v3.9.0 update
+## 2026/02/26
+
+The Harmony 3 Bootloader package has been updated with the following changes:
+
+**New Features**
+
+- This release includes support for
+    - **CAN, USB and OTA bootloaders** for SAM9X75 devices
+    - **CAN, USB and OTA bootloaders** for SAMA7D65 devices
+    - **UART, USB and Ethernet UDP live-update bootloaders** for PIC32CZ-CA80 devices
+
+[Release of Bootloader v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/bootloader/releases/tag/v3.9.0)
+
+[Release of Bootloader v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/bootloader/releases/v3.9.0)
+
+* Bootloader demo application are placed in below **GitHub repositories**
+    * [bootloader_apps_uart](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_can](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_ota](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+    * [bootloader_apps_pic32cz_ca70](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cz_ca70)
+
+* Bootloader demo application are placed in below **Gitee repositories**
+    * [bootloader_apps_uart](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_uart)
+    * [bootloader_apps_can](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_can)
+    * [bootloader_apps_usb](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_usb)
+    * [bootloader_apps_ethernet](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ethernet)
+    * [bootloader_apps_ota](https://gitee.com/Microchip-MPLAB-Harmony/bootloader_apps_ota)
+    * [bootloader_apps_pic32cz_ca70](https://github.com/Microchip-MPLAB-Harmony/bootloader_apps_pic32cz_ca70)
+
 # Harmony Smart Energy Metrology v2.0.0 Released
 ## 2026/01/22
 
