@@ -1,3 +1,44 @@
+# Harmony Smart Energy Stacks Released
+## 2026/03/23
+
+**Introduction**
+
+The Harmony Smart Energy Stacks have been updated to latest Tools and released.
+
+**Released Stacks**
+
+Three Smart Energy Communication Stacks are released in this version:
+  - G3 Hybrid (PLC & RF) Stack
+  - PRIME Hybrid (PLC & RF) Stack
+  - Meter And More PLC Stack
+
+They have their corresponding repositories as listed below.
+They share a common smartenergy repository containing common drivers and services, also listed below.
+
+For a detailed list of new features and changes, see Release Notes on each repository.
+
+[Release of Harmony smartenergy v1.5.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.5.0)
+[Release of Harmony smartenergy v1.5.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/tree/v1.5.0)
+
+[Release of Harmony smartenergy_g3 v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3/releases/tag/v1.1.0)
+[Release of Harmony smartenergy_g3 v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3/tree/v1.1.0)
+
+[Release of Harmony smartenergy_g3_apps v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/releases/tag/v1.2.0)
+[Release of Harmony smartenergy_g3_apps v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_g3_apps/tree/v1.2.0)
+
+[Release of Harmony smartenergy_prime v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_prime/releases/tag/v1.1.0)
+[Release of Harmony smartenergy_prime v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_prime/tree/v1.1.0)
+
+[Release of Harmony smartenergy_prime_apps v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/releases/tag/v1.2.0)
+[Release of Harmony smartenergy_prime_apps v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/tree/v1.2.0)
+
+[Release of Harmony smartenergy_metersandmore v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore/releases/tag/v1.2.0)
+[Release of Harmony smartenergy_metersandmore v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore/tree/v1.2.0)
+
+[Release of Harmony smartenergy_metersandmore_apps v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore_apps/releases/tag/v1.2.0)
+[Release of Harmony smartenergy_metersandmore_apps v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore_apps/tree/v1.2.0)
+
+
 # Bootloader Release v3.9.0 update
 ## 2026/02/26
 
