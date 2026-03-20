@@ -39,6 +39,30 @@ For a detailed list of new features and changes, see Release Notes on each repos
 [Release of Harmony smartenergy_metersandmore_apps v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_metersandmore_apps/tree/v1.2.0)
 
 
+# SHD (System Hardware Definition) v1.3.0 Package Update
+## 2026/03/23
+
+This release adds support for the following development kits and extension boards:
+
+- **New Host boards support**
+  - **MPU**
+    - SAMA7D65 Curiosity Pro
+    - SAM9X75 Curiosity Pro
+  - **PIC32CZ CA**
+    - PIC32CZ CA91 Curiosity Ultra
+
+- **New Click/Add-on boards support**
+  - **Click boards**
+    - PL460 Evaluation Kit v5 (G3 MAC RT)
+    - PL460 Evaluation Kit v5 (PLC PHY)
+ 
+- **Bug Fixes**
+  - Fixed configuration issues in template files for switch press/release definitions.
+
+[Release of SHD v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/shd/tree/v1.3.0)
+
+[Release of SHD v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/shd/tree/v1.3.0)
+
 # Bootloader Release v3.9.0 update
 ## 2026/02/26
 
