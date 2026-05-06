@@ -1,3 +1,21 @@
+# Net v3.14.6 Package Update
+## 2026/05/06
+
+This release provide the following updates:
+
+### Improvements and Bug Fixes
+
+* VSC8541 PHY - Enabled support for VSC8541 PHY driver
+* Multiple Modules - Fixed the MISRA C Violations
+* TELNET - Added missing #include directive
+* KSZ8863 PHY - Fixed a PHY symbol's name-case being incorrect in initialization.c
+* MAC drivers - Added extra parameter to the MAC retrieve function
+
+[Release of Net v3.14.6 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.14.6)
+
+[Release of Net v3.14.6 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.14.6)
+
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.17.0 update
 ## 2026/03/25
 
