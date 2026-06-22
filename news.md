@@ -35,6 +35,47 @@ This release includes improvements to the **WINCS02, PIC32MZW1 (WFI32), WINC1500
 [Release of Wireless WiFi v3.13.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_wifi/tree/v3.13.0)
 
 
+# Wireless System for RNWF v3.2.0 Update
+## 2026/06/22
+
+The Harmony 3 wireless system for RNWF package is updated with following changes:
+
+**Bug Fixes**
+
+- Net System Service (WINCS02): Fix peer disconnect handling, TLS server socket setup, socket cleanup on close, and recv error reporting
+- Wi-Fi System Service (WINCS02): Fix callback NULL safety, scan continuation, IPv6 link-local detection, and power-save handle usage
+- Wi-Fi System Service (RNWF02): Fix AT command error handling in STA/AP config, regulatory domain typo, and callback typedef
+- Wi-Fi System Service (RNWF11): Fix BSSID AT command, AP channel configuration, and parameter struct alignment
+- OTA System Service (RNWF02/RNWF11): Fix DFU flash write logic, HTTP request buffer overflow, Content-Length parsing, and add flash erase timeout and NULL guards
+- OTA System Service (WINCS02): Add NULL check for OTA callback handler
+
+[See release notes for Wireless System for RNWF v3.2.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_system_rnwf/release_notes.html)
+
+[See release notes for Wireless System for RNWF v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_system_rnwf/blob/v3.2.0/release_notes.md)
+
+
+# Wireless Application for RNWF v3.2.0 Update
+## 2026/06/22
+
+The Harmony 3 wireless application for RNWF package is updated with following changes:
+
+**New Features**
+
+- Updated RNWF02 and WINCS02 applications with latest wireless system rnwf v3.2.0 features.
+- Updated WINCS02 applications with latest wireless wifi v3.13.0 wifi driver.
+
+**Bug Fixes**
+
+- Fixed critical buffer overflow and null-termination vulnerabilities in socket receive handlers across multiple applications.
+- Fixed memory safety issues in OTA demo TLS configuration CLI handlers.
+- Improved robustness of Wi-Fi reconnection, download state management, and telemetry timing logic.
+- Corrected argument validation and control flow errors in OTA and cloud demo applications.
+
+[See release notes for Wireless Application for RNWF v3.2.0 in GitHub](https://microchip-mplab-harmony.github.io/wireless_apps_rnwf/release_notes.html)
+
+[See release notes for Wireless Application for RNWF v3.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/wireless_apps_rnwf/blob/v3.2.0/release_notes.md)
+
+
 # Net v3.14.6 Package Update
 ## 2026/05/06
 
