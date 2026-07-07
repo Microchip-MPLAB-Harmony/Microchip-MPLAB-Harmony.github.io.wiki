@@ -1,3 +1,25 @@
+# SHD (System Hardware Definition) v1.4.0 Package Update
+## 2026/07/07
+
+This release adds support for the following development kits:
+
+- **Host boards support**
+  - **MPU**
+    - SAMA7G54 Curiosity Pro
+  - **PIC32CX MT**
+    - PIC32CX MTC Multichannel EK
+
+- **Bug Fixes**
+  - Updated Part Number of PIC32CM SG Curiosity Pro Development Kit.
+  - Fixed default values for RST and PWM signals in the Flash2 Click board
+
+**Known issues**
+  - None.
+
+[Release of SHD v1.4.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/shd/tree/v1.4.0)
+
+[Release of SHD v1.4.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/shd/tree/v1.4.0)
+
 # Wireless WiFi v3.13.0 Package Update
 ## 2026/06/22
 
