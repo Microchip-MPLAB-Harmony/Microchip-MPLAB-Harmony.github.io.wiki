@@ -1,3 +1,46 @@
+# Harmony Smart Energy PRIME v1.2.0 Update
+## 2026/07/07
+
+**Introduction**
+
+The Harmony 3 Smart Energy PRIME stack has been updated. The main
+highlight of this version is support for the **SAM D20** (Cortex-M0+), a new
+low-resource Service Node platform.
+
+This release comprises the PRIME stack (smartenergy_prime), its application
+examples (smartenergy_prime_apps) and the shared common repository (smartenergy).
+
+**New Features**
+
+- **SAM D20 low-resource Service Node support**: added SAM D20 (Cortex-M0+)
+  support to the PRIME Service Node stack, including a new PRIME 1.4 Service Node
+  M0 library (optional features removed to fit the platform) and SAM D20 support.
+- **New application — PRIME 1.4 Service Modem (SAM D20)**: an integrated
+  application + stack modem for the SAM D20 Xplained Pro + PL460-EK + FLASH 2 Click.
+- **New application — PRIME Bootloader in External Memory**: a Service Node
+  bootloader that stores the firmware upgrade image in an external memory (SST26).
+- **Firmware Upgrade**: the firmware image can now be stored in an external
+  memory, and the ECDSA/SHA implementation (hardware or software) is selected
+  according to the crypto configuration.
+- **PHY applications**: PHY PLC and Go, PHY Tester Tool, PHY Sniffer Tool and
+  PHY Tx Test Console are now also available on the SAM D20 + PL460-EK.
+
+**Bug Fixes and Improvements**
+
+- On PIC32CX-MT, the ECDSA and SHA algorithms used by the Firmware Upgrade
+  service now run on the device hardware peripherals (crypto_v4-E5).
+
+For a detailed list of new features and changes, see the Release Notes on each repository.
+
+[Release of Harmony smartenergy v1.5.1 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy/releases/tag/v1.5.1)
+[Release of Harmony smartenergy v1.5.1 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy/tree/v1.5.1)
+
+[Release of Harmony smartenergy_prime v1.2.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_prime/releases/tag/v1.2.0)
+[Release of Harmony smartenergy_prime v1.2.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_prime/tree/v1.2.0)
+
+[Release of Harmony smartenergy_prime_apps v1.3.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/releases/tag/v1.3.0)
+[Release of Harmony smartenergy_prime_apps v1.3.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/smartenergy_prime_apps/tree/v1.3.0)
+
 # SHD (System Hardware Definition) v1.4.0 Package Update
 ## 2026/07/07
 
