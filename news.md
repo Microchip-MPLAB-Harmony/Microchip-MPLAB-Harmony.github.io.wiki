@@ -1,3 +1,25 @@
+# CSP v3.26.0 and CORE v3.17.0 update
+## 2026/07/09
+
+These releases add following new features:
+
+- **New Features**
+  - Added support for CMSIS_6 packs
+  - Added support for CMSIS-DSP packs
+  - Added support for CMSIS-NN packs
+  - Added support for PIC32CM-PL10 4KB/16KB parts
+  - Added support for PIC32CK1012 SG00 parts
+  - Added EEPROM Emulation library support for PIC32M devices
+  - Added SFDP Flash driver to support multiple vendor NOR Flash devices
+
+[Release of CSP v3.26.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/csp/tree/v3.26.0)
+
+[Release of CSP v3.26.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp/tree/v3.26.0)
+
+[Release of Core v3.17.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/core/tree/v3.17.0)
+
+[Release of Core v3.17.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/core/tree/v3.17.0)
+
 # Harmony Smart Energy PRIME v1.2.0 Update
 ## 2026/07/07
 
