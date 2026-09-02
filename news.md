@@ -1,3 +1,23 @@
+# Cryptographic Package v3.9.0 Update
+## 2026/09/02
+
+This release includes the following improvements and fixes:
+
+**Bug Fixes and Improvements**
+
+- Update files to integrate wolfssl v5.9.2
+- Fix MISRA compliance issues in the Crypto source files.
+- Fix MISRA compliance issues in the BA414E driver files.
+- Add TrustZone support for the SAM L11 Xplained Pro platform in speed test application.
+
+[Release of Crypto v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/crypto/tree/v3.9.0)
+
+[Release of Crypto v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/crypto/tree/v3.9.0)
+
+[Release of Crypto Speed Test Applications v3.9.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/crypto_apps_speed_test/tree/v3.9.0)
+
+[Release of Crypto Speed Test Applications v3.9.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/crypto_apps_speed_test/tree/v3.9.0)
+
 # Microchip Graphics Suite (MGS) Harmony Package v3.17.1 update
 ## 2026/08/24
 
@@ -371,7 +391,7 @@ This release adds support for the following development kits and extension board
   - **Click boards**
     - PL460 Evaluation Kit v5 (G3 MAC RT)
     - PL460 Evaluation Kit v5 (PLC PHY)
- 
+
 - **Bug Fixes**
   - Fixed configuration issues in template files for switch press/release definitions.
 
@@ -499,29 +519,29 @@ These releases add following new features:
 [Release of csp_apps_pic32cm_pl10 v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/csp_apps_pic32cm_pl10/tree/v1.0.0)
 
 
-# Reference Apps for PIC32CM MCUs package v1.1.0  
-## 2025/11/25  
+# Reference Apps for PIC32CM MCUs package v1.1.0
+## 2025/11/25
 - New demo applications on the following development boards are added.
   - PIC32CM GV-Value Line Curiosity Nano + Touch Evaluation Kit
   - PIC32CM JH-Value Line Curiosity Nano + Touch Evaluation Kit
   - MCU Sample Kit 1
   - PIC32CM LS60 Curiosity Pro Evaluation Kit
   - PIC32CM LS00 Curiosity Nano+ Touch Evaluation Kit
-- For details Refer  
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/blob/master/release_notes.md)  
-	- [Release of Reference Apps for PIC32CM MCUs v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.1.0)  
-	- [Release of Reference Apps for PIC32CM MCUs v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.1.0)  
+- For details Refer
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/blob/master/release_notes.md)
+	- [Release of Reference Apps for PIC32CM MCUs v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.1.0)
+	- [Release of Reference Apps for PIC32CM MCUs v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.1.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-92B89873-2CDA-4404-B3B9-9496F37EA604-en-US-1/GUID-D17A4AA8-E397-453D-97C1-045FBB184975.html)
 
 
-# Reference Apps for PIC32CZ MCUs package v1.0.0  
-## 2025/11/25  
+# Reference Apps for PIC32CZ MCUs package v1.0.0
+## 2025/11/25
 - New demo applications on the following development boards are added.
 	-   PIC32CZ CA70 Curiosity Ultra Development Board
-- For details Refer 
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/blob/master/release_notes.md)  
-	- [Release of Reference Apps for PIC32CZ MCUs v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.1.0)  
-	- [Release of Reference Apps for PIC32CZ MCUs v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.1.0)  
+- For details Refer
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/blob/master/release_notes.md)
+	- [Release of Reference Apps for PIC32CZ MCUs v1.1.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.1.0)
+	- [Release of Reference Apps for PIC32CZ MCUs v1.1.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.1.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-B537FC45-9F42-4E7B-9BA8-949F5243B698-en-US-1/GUID-5E07BBB6-E013-4692-BAF7-9AFBF5610B83.html)
 
 
@@ -625,7 +645,7 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
 
 * maXTouch: Fix API to check driver status
 * maXTouch: Fixes wait state lock-up
-* maXTouch: Fix support with NVD TM5664 round display 
+* maXTouch: Fix support with NVD TM5664 round display
 * legato: maxScratchPixels calculation for Mono color mode is incorrect
 * legato: Fix byte-alignment padding for monochrome color mode
 * legato: Changing LE_MONOCHROME_ON does not invert the monochrome colors
@@ -646,7 +666,7 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
   **NOTE 1:** As of v3.16.2, MGS Harmony Composer UI/UX has been modernized for Windows, Linux and MacOS
 
   **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll
-  
+
   To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 **MGS Simulator**
@@ -761,7 +781,7 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
 
 * Fixed XLCDC ARGB8888 support
 * Fixed function `leStringUtils_ToCStr`, setting `strSize` to `0` will cause the function to do nothing and return `LE_ERROR`. When `strSize == 0`, output a single null-terminator and return success
-* Dead comms with maXTouch: Added watch dog recover timer 
+* Dead comms with maXTouch: Added watch dog recover timer
 * MISRA Mandatory errors
 * Composer: Fixed load design issue if path has spaces (Windows)
 * Composer: Update MacOS build (MacOS)
@@ -777,7 +797,7 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
   **NOTE 1:** As of v3.16.2, MGS Harmony Composer UI/UX has been modernized for Windows, Linux and MacOS
 
   **NOTE 2:** MGS Harmony Composer users on Windows may have missing DLLs on launch: VCRUNTIME140.dll, VCRUNTIME140_1.dll and MSCVP140.dll
-  
+
   To remedy this, make sure to install the latest [Microsoft Visual C++ Redistributable](https://learn.microsoft.com/en-US/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version).
 
 **MGS Simulator**
@@ -1164,19 +1184,19 @@ Microchip Graphics Suite (MGS) for Harmony has been updated with the follow chan
 
 
 
-# USB Package v3.16.0 Update  
-## 2025/03/26  
+# USB Package v3.16.0 Update
+## 2025/03/26
 
-The Harmony 3 USB package has been updated with the following changes:  
+The Harmony 3 USB package has been updated with the following changes:
 
 **New Part Support**
-- USB support for **PIC32WM_BZ6204** part  
-- USB demo configurations for the **PIC32WM BZ6 Curiosity Board**  
+- USB support for **PIC32WM_BZ6204** part
+- USB demo configurations for the **PIC32WM BZ6 Curiosity Board**
 
 **New Features**
-- Additional USB device, host, and dual-role demos for:  
-  - **PIC32CM-GC Curiosity Pro Board**  
-  - **PIC32CZ-CA80 Curiosity Ultra Board**  
+- Additional USB device, host, and dual-role demos for:
+  - **PIC32CM-GC Curiosity Pro Board**
+  - **PIC32CZ-CA80 Curiosity Ultra Board**
   - **PIC32CK-GC01 Curiosity Ultra Board**
 
 [Release of USB v3.16.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/usb/tree/v3.16.0)
@@ -1357,93 +1377,93 @@ Harmony 3 Touch Apps package has been updated with the following changes:
 [Release of Touch Apps v3.8.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.8.0)
 [Release of Touch Apps v3.8.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/touch_apps/tree/v3.8.0)
 
-# Reference Apps for PIC32M MCUs package v1.0.0  
-## 2025/03/26  
+# Reference Apps for PIC32M MCUs package v1.0.0
+## 2025/03/26
 - New demo applications on the following development boards are added.
-	- Curiosity PIC32MZ EF Development Board  
-	- PIC32MZ DA Curiosity Development Kit	
-	- PIC32MK MCM Curiosity Pro Development Board	
-- 10 demo applications are moved in from the 'reference_apps' repo.  	
-- For details Refer to  
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/blob/master/release_notes.md)  
-	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)  
-	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)  
+	- Curiosity PIC32MZ EF Development Board
+	- PIC32MZ DA Curiosity Development Kit
+	- PIC32MK MCM Curiosity Pro Development Board
+- 10 demo applications are moved in from the 'reference_apps' repo.
+- For details Refer to
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/blob/master/release_notes.md)
+	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)
+	- [Release of Reference Apps for PIC32M MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32m/tree/v1.0.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-370F882E-0FF7-40A0-92E4-07483A0ABC80-en-US-1/GUID-8A63BA10-E39D-4BED-B99E-3A300D2B2037.html)
 
-# Reference Apps for SAM MCU package v1.0.0  
-## 2025/03/26  
+# Reference Apps for SAM MCU package v1.0.0
+## 2025/03/26
 - New demo applications on the following development boards are added.
-	-   SAM D21 Curiosity Nano Evaluation Kit  
-	-	SAM E70 Xplained Ultra Evaluation Kit  
-	-	SAM E51 Curiosity Nano Evaluation Kit  
-	-	SAM E51 Integrated Graphics and Touch (IGAT) Curiosity Evaluation Kit  
-	-	ATSAME54 Motor Control Plug In Module  
-- 69 demo applications are moved in from the 'reference_apps' repo.  
-- For details Refer to  
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/blob/master/release_notes.md)  
-	- [Release of Reference Apps for SAM MCU v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)  
-	- [Release of Reference Apps for SAM MCU v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)  
+	-   SAM D21 Curiosity Nano Evaluation Kit
+	-	SAM E70 Xplained Ultra Evaluation Kit
+	-	SAM E51 Curiosity Nano Evaluation Kit
+	-	SAM E51 Integrated Graphics and Touch (IGAT) Curiosity Evaluation Kit
+	-	ATSAME54 Motor Control Plug In Module
+- 69 demo applications are moved in from the 'reference_apps' repo.
+- For details Refer to
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/blob/master/release_notes.md)
+	- [Release of Reference Apps for SAM MCU v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)
+	- [Release of Reference Apps for SAM MCU v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_sam_mcu/tree/v1.0.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-CE82555C-559F-4226-A6DD-961D6B9737DE-en-US-1/GUID-07133C0C-CA66-4E5B-9900-EB881798AB39.html)
 
-# Reference Apps package v1.6.1  
-## 2025/03/26 
+# Reference Apps package v1.6.1
+## 2025/03/26
 - Moved the applications to product specific packages and provides redirection to the same.
 
-# Reference Apps for PIC32CK MCUs package v1.0.0  
-## 2025/03/13  
+# Reference Apps for PIC32CK MCUs package v1.0.0
+## 2025/03/13
 - New demo applications on the following development boards are added.
-	- PIC32CK GC Curiosity Ultra Development Board  
-	- PIC32CK SG Curiosity Ultra Development Board  
-- For details Refer  
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/blob/master/release_notes.md)  
-	- [Release of Reference Apps for PIC32CK MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/tree/v1.0.0)  
-	- [Release of Reference Apps for PIC32CK MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/tree/v1.0.0)  
+	- PIC32CK GC Curiosity Ultra Development Board
+	- PIC32CK SG Curiosity Ultra Development Board
+- For details Refer
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/blob/master/release_notes.md)
+	- [Release of Reference Apps for PIC32CK MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/tree/v1.0.0)
+	- [Release of Reference Apps for PIC32CK MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32ck/tree/v1.0.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-871C1A59-576B-4870-A6F2-F3B8DA604BD6-en-US-1/GUID-25B3425F-F22D-4ED9-9898-88B637EF23B8.html)
 
-# Reference Apps for PIC32CM MCUs package v1.0.0  
-## 2025/03/13  
+# Reference Apps for PIC32CM MCUs package v1.0.0
+## 2025/03/13
 - New demo applications on the following development boards are added.
-	-   PIC32CM JH01 Curiosity Nano+ Touch Evaluation Kit  
-	-	PIC32CM LE00 Curiosity Pro Evaluation Kit  
+	-   PIC32CM JH01 Curiosity Nano+ Touch Evaluation Kit
+	-	PIC32CM LE00 Curiosity Pro Evaluation Kit
 	-	PIC32CM LS00 Curiosity Nano+ Touch Evaluation Kit
-- 10 demo applications are moved in from the 'reference_apps' repo.  
-- For details Refer  
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/blob/master/release_notes.md)  
-	- [Release of Reference Apps for PIC32CM MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.0.0)  
-	- [Release of Reference Apps for PIC32CM MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.0.0)  
+- 10 demo applications are moved in from the 'reference_apps' repo.
+- For details Refer
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/blob/master/release_notes.md)
+	- [Release of Reference Apps for PIC32CM MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.0.0)
+	- [Release of Reference Apps for PIC32CM MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cm/tree/v1.0.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-92B89873-2CDA-4404-B3B9-9496F37EA604-en-US-1/GUID-D17A4AA8-E397-453D-97C1-045FBB184975.html)
 
-# Reference Apps for PIC32CX MCUs package v1.0.0  
-## 2025/03/13  
+# Reference Apps for PIC32CX MCUs package v1.0.0
+## 2025/03/13
 - New demo applications on the following development boards are added.
 	- PIC32CX SG61 Curiosity Ultra Evaluation Board
-- 2 demo applications are moved in from the 'reference_apps' repo.  
-- For details Refer 
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/blob/master/release_notes.md)  
-	- [Release of Reference Apps for PIC32CX MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/tree/v1.0.0)  
-	- [Release of Reference Apps for PIC32CX MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/tree/v1.0.0)  
+- 2 demo applications are moved in from the 'reference_apps' repo.
+- For details Refer
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/blob/master/release_notes.md)
+	- [Release of Reference Apps for PIC32CX MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/tree/v1.0.0)
+	- [Release of Reference Apps for PIC32CX MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cx/tree/v1.0.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-EB61C1CF-4E59-4370-9C01-253CFB9D29C5-en-US-1/GUID-E32895E3-0E25-4211-8798-B154526D1974.html)
 
-# Reference Apps for PIC32CZ MCUs package v1.0.0  
-## 2025/03/13  
+# Reference Apps for PIC32CZ MCUs package v1.0.0
+## 2025/03/13
 - New demo applications on the following development boards are added.
 	-   PIC32CZ CA90 Curiosity Ultra Development Board
-- 2 demo applications are moved in from the 'reference_apps' repo.  
-- For details Refer 
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/blob/master/release_notes.md)  
-	- [Release of Reference Apps for PIC32CZ MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.0.0)  
-	- [Release of Reference Apps for PIC32CZ MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.0.0)  
+- 2 demo applications are moved in from the 'reference_apps' repo.
+- For details Refer
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/blob/master/release_notes.md)
+	- [Release of Reference Apps for PIC32CZ MCUs v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.0.0)
+	- [Release of Reference Apps for PIC32CZ MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_pic32cz/tree/v1.0.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-B537FC45-9F42-4E7B-9BA8-949F5243B698-en-US-1/GUID-5E07BBB6-E013-4692-BAF7-9AFBF5610B83.html)
 
-# Reference Apps for SAM MPU package v1.0.0  
-## 2025/03/13  
+# Reference Apps for SAM MPU package v1.0.0
+## 2025/03/13
 - New demo applications on the following development boards are added.
 	-   SAMA5D29 Curiosity Development Board
-- 6 demo applications are moved in from the 'reference_apps' repo.  
-- For details Refer 
-	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/blob/master/release_notes.md)  
-	- [Release of Reference Apps for SAM MPU v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/tree/v1.0.0)  
-	- [Release of Reference Apps for SAM MPU MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/tree/v1.0.0)  
+- 6 demo applications are moved in from the 'reference_apps' repo.
+- For details Refer
+	- [Release Notes](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/blob/master/release_notes.md)
+	- [Release of Reference Apps for SAM MPU v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/tree/v1.0.0)
+	- [Release of Reference Apps for SAM MPU MCUs v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/reference_apps_sam_mpu/tree/v1.0.0)
 	- [Online Docs](https://onlinedocs.microchip.com/oxy/GUID-DFBAF837-9C25-4BC4-9941-0FD4C883B12C-en-US-1/GUID-7B2622CC-BDFB-4653-A576-23CD55C485B4.html)
 
 # SHD v1.1.0 update now available
