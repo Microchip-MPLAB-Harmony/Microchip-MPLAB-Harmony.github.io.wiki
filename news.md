@@ -1,3 +1,20 @@
+# Net v3.14.7 Package Update
+## 2026/09/29
+
+This release provide the following updates:
+
+### Improvements and Bug Fixes
+
+#### This release primarily updates the net library's dependency version of crypto (v3.9.0) and wolfSSL (v5.9.2) library
+* Ethernet MAC Drivers - GMAC and EMAC - Fixed the cache synchronization issue in the RX path and added ACK error trace
+* Ethernet MAC Drivers - EMAC - Updated the driver to be in-synch with the DFP
+* ZEROCONF (mDNS) - Bug fixes and enabled debugging features
+
+[Release of Net v3.14.7 in GitHub](https://github.com/Microchip-MPLAB-Harmony/net/tree/v3.14.7)
+
+[Release of Net v3.14.7 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/net/tree/v3.14.7)
+
+
 # Cryptographic Package v3.9.0 Update
 ## 2026/09/02
 
