@@ -1,3 +1,15 @@
+# PIC32CM PL10 Class B package v1.0.0 is released
+## 2026/11/17
+
+The Harmony 3 'PIC32CM PL10 Class B' package is released.
+
+This is the initial release to support PIC32CM PL10 devices.
+
+[Release of PIC32CM PL10 Class B v1.0.0 in GitHub](https://github.com/Microchip-MPLAB-Harmony/classb_pic32cm_pl10/releases/tag/v1.0.0)
+
+[Release of PIC32CM PL10 Class B v1.0.0 in Gitee](https://gitee.com/Microchip-MPLAB-Harmony/classb_pic32cm_pl10/releases/v1.0.0)
+
+
 # Net v3.14.7 Package Update
 ## 2026/09/29
 
